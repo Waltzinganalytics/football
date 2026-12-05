@@ -1,0 +1,6 @@
+Situation forecast (pre), same for every landing spot: 76.0%
+
+Landing spot          length    post   execution
+Short, central          15 m   58.7%     -17.3 pts
+Long, half-space        32 m   91.2%     +15.3 pts
+Long, wide              36 m   92.1%     +16.2 pts
