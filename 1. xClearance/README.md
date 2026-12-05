@@ -81,6 +81,7 @@ python code/opta_perf_charts.py   # model diagnostics
 python code/pitch_averages.py     # average clearance vectors
 python code/article_figs.py       # article figures
 python code/section4_figs.py      # methods figures
+python code/article_pitch_figs.py # pitch maps used in the article
 ```
 
 All charts use the Waltzing Analytics house style in `code/wa_style.py`.
@@ -112,7 +113,7 @@ Every pitch map averages all four leagues together. No club or league is singled
 | ![](visuals/pitch/01_pitch_zone_relief.png) | ![](visuals/pitch/25_pitch_bin_value_shot_risk.png) |
 | ![](visuals/article/12_length_relief_shot.png) | ![](visuals/article/02_decomposition.png) |
 
-- [`visuals/article/`](visuals/article): the 17 figures and tables from the article, in reading order
+- [`visuals/article/`](visuals/article): the figures, pitch maps and tables from the article, in reading order
 - [`visuals/pitch/`](visuals/pitch): pitch maps (relief by zone, landing density, average vectors, landing-bin value and shot risk, second balls, delivery threat)
 - [`visuals/model/`](visuals/model): calibration, ROC curves, Brier skill, feature importance, lanes, angles and the 10 s vs 25 s check
 

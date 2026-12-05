@@ -138,9 +138,9 @@ All five models are well calibrated, with average errors under one percentage po
 
 The first research question has a clear answer. The situation explains 1.3% of the variance in relief, and adding the landing spot raises that to 14.2%, about ten times as much. Before the strike, the middle 80% of forecasts sit between 70% and 83%. After it, they span 62% to 92%. The cross, the pressure, the score and the minute move the forecast by a handful of points. Where the ball lands moves it by thirty.
 
-Even the starting zone, the most visible part of the situation, moves relief by ten points at most, as the table below shows.
+Even the starting zone, the most visible part of the situation, moves relief by ten points at most, as you can see in the image below.
 
-![Relief by starting zone](visuals/article/11_starting_zones.png)
+![Relief by starting zone](visuals/article/11_starting_zones_pitch.png)
 
 The closer to the goal line, the harder the clearance, as you'd expect. But within the central zone alone, clearances under 15 metres bring relief 61% of the time and those of 25 to 30 metres 79%. Length matters more than where you start.
 
@@ -154,7 +154,17 @@ So what does a good clearance look like? Length is the clearest answer. In the i
 
 ![Relief and shot rate by clearance length](visuals/article/12_length_relief_shot.png)
 
-Part of the relief curve is definitional, because a ball that lands beyond our third can hardly fail within ten seconds. The shot curve isn't: shots count wherever the ball went, and they fall just as steeply. Long clearances really do lead to fewer shots. The other execution features matter less, but each carries a clear signal, as the table below shows.
+Part of the relief curve is definitional, because a ball that lands beyond our third can hardly fail within ten seconds. The shot curve isn't: shots count wherever the ball went, and they fall just as steeply. Long clearances really do lead to fewer shots.
+
+The image below puts that on the pitch. For every starting zone, the arrow runs from the average contact point to the average landing spot. From every zone, the clearances that bring relief go further than the ones that fail, usually by four to six metres.
+
+![Average clearance vectors](visuals/article/12a_average_vectors.png)
+
+The next image shows what that does to execution value. A landing just outside our box, centrally, costs about 12 points of relief compared with the situation forecast. A landing past our own third adds 10 to 17, and the wide channels beat the middle in almost every row.
+
+![Execution value by landing spot](visuals/article/12b_bin_value_relief.png)
+
+The other execution features matter less, but each carries a clear signal, as the table below shows.
 
 ![Relief and shot rate by execution feature](visuals/article/13_execution_features.png)
 
@@ -179,6 +189,10 @@ Two more things stand out in the image above. Possession matters more than locat
 A fifth of clearances bring relief straight away. The rest split almost evenly between us keeping the ball in our third (27%) and the opponent winning it back there (29%), and the second is more than twice as dangerous. The worst case is rare, 4.3%, but a third of those end in a shot.
 
 This also exposes the weakness of the ten-second definition. A shot follows 48.6% of failed clearances, but that hides a big spread: 42% after box re-entries, 9.6% after throw-ins and 4.0% after corners. Ten seconds treats them all as equal failures, which is why I report the 25-second shot view next to relief.
+
+The image below brings that 25-second view back to the landing spot. A clearance that drops centrally just outside our box is followed by a shot almost a third of the time (32.5%). Once the ball lands beyond our own third, that falls to between 4% and 13%, wherever it lands.
+
+![Shot risk by landing spot](visuals/article/15a_bin_shot_risk.png)
 
 ### 4.5 Is it a skill?
 
