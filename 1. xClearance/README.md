@@ -120,6 +120,10 @@ Every pitch map averages all four leagues together. No club or league is singled
 
 Event data sees the ball, not the players, so nobody's position at the landing spot is known. The 10, 12 and 25 second windows are choices. Only clearances that leave the danger area are judged. Player samples are small (median 29 qualifying clearances). And it covers open play only, in four leagues, from one provider's definition of a clearance.
 
+## License
+
+Code, trained models and visuals are released under the [MIT License](../LICENSE). The underlying event data belongs to Opta and is not included or covered by this license.
+
 ## Credits
 
 Data: Opta. All modelled values (relief forecasts, execution value, second-ball and shot probabilities, Markov absorption, ratings and the composite score) are Waltzing Analytics computations.
