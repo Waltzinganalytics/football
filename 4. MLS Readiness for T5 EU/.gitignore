@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+._*
+player_level/impect/
+player_level/skillcorner/
+*.parquet
