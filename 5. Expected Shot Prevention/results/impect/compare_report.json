@@ -3,60 +3,60 @@
  "split_half_n": 42,
  "same_matches": {
   "pae": [
-   0.84,
+   0.87,
    [
-    0.7,
+    0.77,
     0.92
    ]
   ],
   "pae_crosses": [
-   0.78,
+   0.77,
    [
-    0.62,
-    0.87
+    0.58,
+    0.88
    ]
   ],
   "pae_set_pieces": [
    0.87,
    [
-    0.75,
+    0.74,
     0.95
    ]
   ],
   "pae_deep": [
-   0.43,
+   0.77,
    [
-    0.1,
-    0.66
+    0.59,
+    0.88
    ]
   ],
   "pae_loose": [
-   0.44,
+   0.48,
    [
-    0.2,
+    0.29,
     0.66
    ]
   ],
   "taken": [
    0.96,
    [
-    0.92,
+    0.93,
     0.98
    ]
   ],
   "prevented": [
-   0.94,
+   0.95,
    [
-    0.88,
+    0.91,
     0.97
    ]
   ]
  },
  "split_half": {
   "pae": {
-   "opta": 0.35,
+   "opta": 0.5,
    "impect": 0.6,
-   "opta_to_impect": 0.43
+   "opta_to_impect": 0.5
   },
   "pae_crosses": {
    "opta": 0.25,
@@ -69,25 +69,25 @@
    "opta_to_impect": 0.33
   },
   "pae_deep": {
-   "opta": -0.14,
+   "opta": 0.01,
    "impect": 0.31,
-   "opta_to_impect": 0.14
+   "opta_to_impect": 0.18
   },
   "pae_loose": {
-   "opta": 0.2,
+   "opta": 0.08,
    "impect": 0.05,
-   "opta_to_impect": -0.01
+   "opta_to_impect": -0.06
   },
   "taken": {
-   "opta": 0.5,
+   "opta": 0.51,
    "impect": 0.6,
    "opta_to_impect": 0.54
   },
   "prevented": {
-   "opta": 0.41,
+   "opta": 0.57,
    "impect": 0.6,
-   "opta_to_impect": 0.53
+   "opta_to_impect": 0.6
   }
  },
- "both_above_or_below": 0.79
+ "both_above_or_below": 0.76
 }
