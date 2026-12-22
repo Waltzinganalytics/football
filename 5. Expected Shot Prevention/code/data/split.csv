@@ -1,0 +1,3171 @@
+match_id,test,fold
+2016-08-05_NEC - PEC Zwolle,1,0
+2016-08-06_ADO Den Haag - Go Ahead Eagles,1,4
+2016-08-06_FC Twente - Excelsior Rotterdam,0,3
+2016-08-06_FC Utrecht - PSV Eindhoven,0,1
+2016-08-06_Willem II Tilburg - Vitesse,0,0
+2016-08-07_AZ - SC Heerenveen,0,4
+2016-08-07_FC Groningen - Feyenoord Rotterdam,0,3
+2016-08-07_Roda JC Kerkrade - Heracles Almelo,0,2
+2016-08-07_Sparta Rotterdam - AFC Ajax,0,1
+2016-08-12_SC Heerenveen - FC Utrecht,0,4
+2016-08-13_AFC Ajax - Roda JC Kerkrade,0,1
+2016-08-13_Excelsior Rotterdam - FC Groningen,0,4
+2016-08-13_PEC Zwolle - Sparta Rotterdam,1,0
+2016-08-13_Vitesse - ADO Den Haag,0,2
+2016-08-14_Feyenoord Rotterdam - FC Twente,0,1
+2016-08-14_Go Ahead Eagles - NEC,1,4
+2016-08-14_Heracles Almelo - Willem II Tilburg,0,2
+2016-08-14_PSV Eindhoven - AZ,0,0
+2016-08-19_Excelsior Rotterdam - ADO Den Haag,0,4
+2016-08-20_AFC Ajax - Willem II Tilburg,0,1
+2016-08-20_NEC - SC Heerenveen,0,0
+2016-08-20_PEC Zwolle - PSV Eindhoven,1,2
+2016-08-20_Roda JC Kerkrade - Vitesse,0,1
+2016-08-21_FC Groningen - FC Twente,0,1
+2016-08-21_FC Utrecht - AZ,0,1
+2016-08-21_Heracles Almelo - Feyenoord Rotterdam,0,0
+2016-08-21_Sparta Rotterdam - Go Ahead Eagles,0,0
+2016-08-26_Vitesse - FC Utrecht,0,2
+2016-08-27_FC Twente - Sparta Rotterdam,1,2
+2016-08-27_Feyenoord Rotterdam - Excelsior Rotterdam,0,3
+2016-08-27_SC Heerenveen - PEC Zwolle,1,3
+2016-08-27_Willem II Tilburg - Roda JC Kerkrade,0,3
+2016-08-28_ADO Den Haag - Heracles Almelo,1,2
+2016-08-28_AZ - NEC,0,1
+2016-08-28_Go Ahead Eagles - AFC Ajax,0,4
+2016-08-28_PSV Eindhoven - FC Groningen,1,3
+2016-09-10_AZ - Willem II Tilburg,0,4
+2016-09-10_Excelsior Rotterdam - Heracles Almelo,0,3
+2016-09-10_NEC - PSV Eindhoven,0,3
+2016-09-10_PEC Zwolle - FC Utrecht,0,2
+2016-09-10_SC Heerenveen - FC Twente,0,1
+2016-09-11_AFC Ajax - Vitesse,0,4
+2016-09-11_FC Groningen - Sparta Rotterdam,0,2
+2016-09-11_Feyenoord Rotterdam - ADO Den Haag,0,2
+2016-09-11_Go Ahead Eagles - Roda JC Kerkrade,1,0
+2016-09-16_FC Utrecht - FC Groningen,0,2
+2016-09-17_FC Twente - ADO Den Haag,0,0
+2016-09-17_Roda JC Kerkrade - SC Heerenveen,0,3
+2016-09-17_Vitesse - Go Ahead Eagles,1,3
+2016-09-17_Willem II Tilburg - Excelsior Rotterdam,0,1
+2016-09-18_Heracles Almelo - AFC Ajax,0,4
+2016-09-18_PEC Zwolle - AZ,0,0
+2016-09-18_PSV Eindhoven - Feyenoord Rotterdam,0,1
+2016-09-18_Sparta Rotterdam - NEC,1,3
+2016-09-24_ADO Den Haag - SC Heerenveen,0,1
+2016-09-24_AFC Ajax - PEC Zwolle,1,3
+2016-09-24_AZ - Go Ahead Eagles,0,1
+2016-09-24_Excelsior Rotterdam - PSV Eindhoven,1,1
+2016-09-24_FC Groningen - Heracles Almelo,0,0
+2016-09-25_FC Twente - Vitesse,0,4
+2016-09-25_FC Utrecht - Sparta Rotterdam,0,4
+2016-09-25_Feyenoord Rotterdam - Roda JC Kerkrade,1,4
+2016-09-25_NEC - Willem II Tilburg,1,4
+2016-09-30_PEC Zwolle - ADO Den Haag,0,1
+2016-10-01_Go Ahead Eagles - Excelsior Rotterdam,1,0
+2016-10-01_Roda JC Kerkrade - NEC,0,4
+2016-10-01_SC Heerenveen - PSV Eindhoven,0,0
+2016-10-01_Vitesse - FC Groningen,1,2
+2016-10-02_AFC Ajax - FC Utrecht,0,3
+2016-10-02_Heracles Almelo - FC Twente,0,1
+2016-10-02_Sparta Rotterdam - AZ,0,4
+2016-10-02_Willem II Tilburg - Feyenoord Rotterdam,1,2
+2016-10-15_AZ - Vitesse,0,3
+2016-10-15_FC Groningen - SC Heerenveen,0,2
+2016-10-15_FC Utrecht - Go Ahead Eagles,0,4
+2016-10-15_PSV Eindhoven - Heracles Almelo,0,3
+2016-10-15_Sparta Rotterdam - Willem II Tilburg,1,4
+2016-10-16_ADO Den Haag - AFC Ajax,0,0
+2016-10-16_Excelsior Rotterdam - Roda JC Kerkrade,1,4
+2016-10-16_FC Twente - PEC Zwolle,0,3
+2016-10-16_NEC - Feyenoord Rotterdam,0,0
+2016-10-21_Excelsior Rotterdam - PEC Zwolle,0,2
+2016-10-22_Go Ahead Eagles - FC Twente,0,2
+2016-10-22_PSV Eindhoven - Sparta Rotterdam,0,1
+2016-10-22_Roda JC Kerkrade - ADO Den Haag,0,0
+2016-10-22_Willem II Tilburg - FC Utrecht,0,1
+2016-10-23_FC Groningen - AZ,0,4
+2016-10-23_Feyenoord Rotterdam - AFC Ajax,0,3
+2016-10-23_NEC - Vitesse,0,2
+2016-10-23_SC Heerenveen - Heracles Almelo,0,0
+2016-10-28_FC Twente - Roda JC Kerkrade,1,3
+2016-10-29_AFC Ajax - Excelsior Rotterdam,0,1
+2016-10-29_Heracles Almelo - Sparta Rotterdam,0,4
+2016-10-29_Vitesse - PSV Eindhoven,0,3
+2016-10-29_Willem II Tilburg - FC Groningen,0,4
+2016-10-30_ADO Den Haag - AZ,0,1
+2016-10-30_FC Utrecht - NEC,1,1
+2016-10-30_Feyenoord Rotterdam - SC Heerenveen,0,3
+2016-10-30_PEC Zwolle - Go Ahead Eagles,0,0
+2016-11-04_Sparta Rotterdam - SC Heerenveen,0,1
+2016-11-05_ADO Den Haag - Willem II Tilburg,0,3
+2016-11-05_NEC - FC Groningen,1,3
+2016-11-05_PEC Zwolle - Roda JC Kerkrade,0,1
+2016-11-05_PSV Eindhoven - FC Twente,0,4
+2016-11-06_AZ - AFC Ajax,1,3
+2016-11-06_FC Utrecht - Excelsior Rotterdam,1,1
+2016-11-06_Go Ahead Eagles - Feyenoord Rotterdam,0,4
+2016-11-06_Vitesse - Heracles Almelo,0,0
+2016-11-19_Excelsior Rotterdam - Sparta Rotterdam,0,4
+2016-11-19_FC Groningen - ADO Den Haag,1,1
+2016-11-19_Heracles Almelo - Go Ahead Eagles,0,2
+2016-11-19_SC Heerenveen - Vitesse,0,2
+2016-11-19_Willem II Tilburg - PSV Eindhoven,0,3
+2016-11-20_AFC Ajax - NEC,0,2
+2016-11-20_FC Twente - FC Utrecht,0,0
+2016-11-20_Feyenoord Rotterdam - PEC Zwolle,0,4
+2016-11-20_Roda JC Kerkrade - AZ,0,0
+2016-11-25_Go Ahead Eagles - Willem II Tilburg,1,4
+2016-11-26_NEC - FC Twente,1,1
+2016-11-26_PEC Zwolle - FC Groningen,0,3
+2016-11-26_PSV Eindhoven - ADO Den Haag,1,0
+2016-11-26_Vitesse - Excelsior Rotterdam,0,1
+2016-11-27_AZ - Heracles Almelo,1,4
+2016-11-27_FC Utrecht - Feyenoord Rotterdam,0,2
+2016-11-27_SC Heerenveen - AFC Ajax,0,2
+2016-11-27_Sparta Rotterdam - Roda JC Kerkrade,0,1
+2016-12-02_Heracles Almelo - NEC,1,1
+2016-12-03_Excelsior Rotterdam - AZ,0,4
+2016-12-03_Go Ahead Eagles - SC Heerenveen,0,1
+2016-12-03_Roda JC Kerkrade - PSV Eindhoven,1,0
+2016-12-03_Vitesse - PEC Zwolle,0,2
+2016-12-04_ADO Den Haag - FC Utrecht,0,0
+2016-12-04_AFC Ajax - FC Groningen,0,4
+2016-12-04_Feyenoord Rotterdam - Sparta Rotterdam,0,0
+2016-12-04_Willem II Tilburg - FC Twente,1,1
+2016-12-09_FC Groningen - Roda JC Kerkrade,0,2
+2016-12-10_NEC - ADO Den Haag,0,4
+2016-12-10_PEC Zwolle - Willem II Tilburg,1,3
+2016-12-10_PSV Eindhoven - Go Ahead Eagles,0,3
+2016-12-10_SC Heerenveen - Excelsior Rotterdam,0,4
+2016-12-11_AZ - Feyenoord Rotterdam,0,4
+2016-12-11_FC Twente - AFC Ajax,0,3
+2016-12-11_FC Utrecht - Heracles Almelo,1,1
+2016-12-11_Sparta Rotterdam - Vitesse,0,4
+2016-12-16_Willem II Tilburg - SC Heerenveen,0,0
+2016-12-17_FC Twente - AZ,1,2
+2016-12-17_Feyenoord Rotterdam - Vitesse,0,1
+2016-12-17_Roda JC Kerkrade - FC Utrecht,0,1
+2016-12-18_ADO Den Haag - Sparta Rotterdam,0,4
+2016-12-18_AFC Ajax - PSV Eindhoven,1,1
+2016-12-18_Excelsior Rotterdam - NEC,0,0
+2016-12-18_FC Groningen - Go Ahead Eagles,0,3
+2016-12-18_Heracles Almelo - PEC Zwolle,0,2
+2017-01-13_Go Ahead Eagles - AZ,0,4
+2017-01-14_Heracles Almelo - FC Groningen,1,3
+2017-01-14_PSV Eindhoven - Excelsior Rotterdam,0,2
+2017-01-14_SC Heerenveen - ADO Den Haag,0,4
+2017-01-14_Sparta Rotterdam - FC Utrecht,0,4
+2017-01-15_PEC Zwolle - AFC Ajax,0,4
+2017-01-15_Roda JC Kerkrade - Feyenoord Rotterdam,0,2
+2017-01-15_Vitesse - FC Twente,0,0
+2017-01-15_Willem II Tilburg - NEC,0,2
+2017-01-20_FC Twente - Heracles Almelo,0,4
+2017-01-21_ADO Den Haag - PEC Zwolle,0,2
+2017-01-21_AZ - Sparta Rotterdam,0,1
+2017-01-21_FC Groningen - Vitesse,0,4
+2017-01-21_Feyenoord Rotterdam - Willem II Tilburg,0,3
+2017-01-22_Excelsior Rotterdam - Go Ahead Eagles,0,0
+2017-01-22_FC Utrecht - AFC Ajax,0,2
+2017-01-22_NEC - Roda JC Kerkrade,0,1
+2017-01-22_PSV Eindhoven - SC Heerenveen,0,4
+2017-01-27_Willem II Tilburg - Sparta Rotterdam,1,1
+2017-01-28_Go Ahead Eagles - FC Utrecht,0,2
+2017-01-28_Heracles Almelo - PSV Eindhoven,0,4
+2017-01-28_Roda JC Kerkrade - Excelsior Rotterdam,0,4
+2017-01-29_AFC Ajax - ADO Den Haag,0,2
+2017-01-29_Feyenoord Rotterdam - NEC,0,1
+2017-01-29_PEC Zwolle - FC Twente,0,2
+2017-01-29_SC Heerenveen - FC Groningen,0,0
+2017-01-29_Vitesse - AZ,1,2
+2017-02-03_ADO Den Haag - Vitesse,0,3
+2017-02-04_AZ - PSV Eindhoven,0,4
+2017-02-04_FC Groningen - Excelsior Rotterdam,1,2
+2017-02-04_NEC - Go Ahead Eagles,0,3
+2017-02-04_Willem II Tilburg - Heracles Almelo,0,1
+2017-02-05_FC Twente - Feyenoord Rotterdam,1,1
+2017-02-05_FC Utrecht - SC Heerenveen,0,3
+2017-02-05_Roda JC Kerkrade - AFC Ajax,1,1
+2017-02-05_Sparta Rotterdam - PEC Zwolle,0,2
+2017-02-10_PEC Zwolle - NEC,0,4
+2017-02-11_Feyenoord Rotterdam - FC Groningen,1,3
+2017-02-11_Go Ahead Eagles - ADO Den Haag,0,2
+2017-02-11_Heracles Almelo - Roda JC Kerkrade,0,1
+2017-02-11_Vitesse - Willem II Tilburg,0,4
+2017-02-12_AFC Ajax - Sparta Rotterdam,0,2
+2017-02-12_Excelsior Rotterdam - FC Twente,0,1
+2017-02-12_PSV Eindhoven - FC Utrecht,0,4
+2017-02-12_SC Heerenveen - AZ,0,2
+2017-02-17_Roda JC Kerkrade - Go Ahead Eagles,0,2
+2017-02-18_FC Twente - SC Heerenveen,0,4
+2017-02-18_FC Utrecht - PEC Zwolle,0,0
+2017-02-18_Heracles Almelo - Excelsior Rotterdam,0,2
+2017-02-18_PSV Eindhoven - NEC,0,2
+2017-02-19_ADO Den Haag - Feyenoord Rotterdam,0,0
+2017-02-19_Sparta Rotterdam - FC Groningen,0,1
+2017-02-19_Vitesse - AFC Ajax,0,0
+2017-02-19_Willem II Tilburg - AZ,1,1
+2017-02-24_ADO Den Haag - FC Twente,0,1
+2017-02-25_Excelsior Rotterdam - Willem II Tilburg,0,4
+2017-02-25_FC Groningen - FC Utrecht,0,3
+2017-02-25_NEC - Sparta Rotterdam,0,4
+2017-02-25_SC Heerenveen - Roda JC Kerkrade,1,0
+2017-02-26_AFC Ajax - Heracles Almelo,1,3
+2017-02-26_AZ - PEC Zwolle,0,1
+2017-02-26_Feyenoord Rotterdam - PSV Eindhoven,0,1
+2017-02-26_Go Ahead Eagles - Vitesse,0,1
+2017-03-03_SC Heerenveen - Go Ahead Eagles,0,3
+2017-03-04_FC Twente - Willem II Tilburg,0,2
+2017-03-04_PEC Zwolle - Vitesse,0,4
+2017-03-04_PSV Eindhoven - Roda JC Kerkrade,0,1
+2017-03-05_AZ - Excelsior Rotterdam,0,3
+2017-03-05_FC Groningen - AFC Ajax,0,2
+2017-03-05_FC Utrecht - ADO Den Haag,0,4
+2017-03-05_NEC - Heracles Almelo,0,0
+2017-03-05_Sparta Rotterdam - Feyenoord Rotterdam,0,3
+2017-03-10_Vitesse - Sparta Rotterdam,0,2
+2017-03-11_ADO Den Haag - NEC,1,3
+2017-03-11_Excelsior Rotterdam - SC Heerenveen,0,4
+2017-03-11_Go Ahead Eagles - PSV Eindhoven,0,0
+2017-03-11_Heracles Almelo - FC Utrecht,0,4
+2017-03-12_AFC Ajax - FC Twente,0,0
+2017-03-12_Feyenoord Rotterdam - AZ,1,4
+2017-03-12_Roda JC Kerkrade - FC Groningen,0,3
+2017-03-12_Willem II Tilburg - PEC Zwolle,0,0
+2017-03-17_Roda JC Kerkrade - FC Twente,0,0
+2017-03-18_FC Groningen - Willem II Tilburg,0,3
+2017-03-18_NEC - FC Utrecht,1,3
+2017-03-18_PSV Eindhoven - Vitesse,0,1
+2017-03-18_Sparta Rotterdam - Heracles Almelo,0,1
+2017-03-19_AZ - ADO Den Haag,0,0
+2017-03-19_Excelsior Rotterdam - AFC Ajax,0,0
+2017-03-19_Go Ahead Eagles - PEC Zwolle,0,2
+2017-03-19_SC Heerenveen - Feyenoord Rotterdam,0,3
+2017-04-01_AZ - FC Groningen,0,2
+2017-04-01_FC Utrecht - Willem II Tilburg,0,4
+2017-04-01_Heracles Almelo - SC Heerenveen,0,4
+2017-04-01_PEC Zwolle - Excelsior Rotterdam,0,2
+2017-04-01_Sparta Rotterdam - PSV Eindhoven,0,3
+2017-04-02_ADO Den Haag - Roda JC Kerkrade,0,0
+2017-04-02_AFC Ajax - Feyenoord Rotterdam,0,0
+2017-04-02_FC Twente - Go Ahead Eagles,0,3
+2017-04-02_Vitesse - NEC,0,3
+2017-04-04_Excelsior Rotterdam - FC Utrecht,0,2
+2017-04-04_SC Heerenveen - Sparta Rotterdam,0,1
+2017-04-05_AFC Ajax - AZ,0,0
+2017-04-05_FC Groningen - NEC,1,3
+2017-04-05_Feyenoord Rotterdam - Go Ahead Eagles,1,4
+2017-04-05_Heracles Almelo - Vitesse,1,0
+2017-04-05_Willem II Tilburg - ADO Den Haag,0,2
+2017-04-06_FC Twente - PSV Eindhoven,0,3
+2017-04-06_Roda JC Kerkrade - PEC Zwolle,0,2
+2017-04-07_Sparta Rotterdam - Excelsior Rotterdam,0,3
+2017-04-08_ADO Den Haag - FC Groningen,0,1
+2017-04-08_Go Ahead Eagles - Heracles Almelo,1,1
+2017-04-08_NEC - AFC Ajax,0,1
+2017-04-08_Vitesse - SC Heerenveen,0,1
+2017-04-09_AZ - Roda JC Kerkrade,0,0
+2017-04-09_FC Utrecht - FC Twente,1,1
+2017-04-09_PEC Zwolle - Feyenoord Rotterdam,0,1
+2017-04-09_PSV Eindhoven - Willem II Tilburg,0,0
+2017-04-14_Heracles Almelo - AZ,0,2
+2017-04-15_ADO Den Haag - PSV Eindhoven,1,2
+2017-04-15_Excelsior Rotterdam - Vitesse,0,0
+2017-04-15_FC Twente - NEC,0,0
+2017-04-15_Roda JC Kerkrade - Sparta Rotterdam,1,1
+2017-04-16_AFC Ajax - SC Heerenveen,0,0
+2017-04-16_FC Groningen - PEC Zwolle,0,0
+2017-04-16_Feyenoord Rotterdam - FC Utrecht,0,2
+2017-04-16_Willem II Tilburg - Go Ahead Eagles,0,0
+2017-04-21_SC Heerenveen - Willem II Tilburg,0,4
+2017-04-22_AZ - FC Twente,0,1
+2017-04-22_Go Ahead Eagles - FC Groningen,0,0
+2017-04-22_NEC - Excelsior Rotterdam,0,1
+2017-04-22_PEC Zwolle - Heracles Almelo,0,3
+2017-04-23_FC Utrecht - Roda JC Kerkrade,0,3
+2017-04-23_PSV Eindhoven - AFC Ajax,1,3
+2017-04-23_Sparta Rotterdam - ADO Den Haag,0,0
+2017-04-23_Vitesse - Feyenoord Rotterdam,0,1
+2017-05-07_AFC Ajax - Go Ahead Eagles,0,0
+2017-05-07_Excelsior Rotterdam - Feyenoord Rotterdam,0,2
+2017-05-07_FC Groningen - PSV Eindhoven,0,3
+2017-05-07_FC Utrecht - Vitesse,0,0
+2017-05-07_Heracles Almelo - ADO Den Haag,1,4
+2017-05-07_NEC - AZ,0,1
+2017-05-07_PEC Zwolle - SC Heerenveen,0,2
+2017-05-07_Roda JC Kerkrade - Willem II Tilburg,1,4
+2017-05-07_Sparta Rotterdam - FC Twente,1,2
+2017-05-14_ADO Den Haag - Excelsior Rotterdam,1,0
+2017-05-14_AZ - FC Utrecht,0,2
+2017-05-14_FC Twente - FC Groningen,0,0
+2017-05-14_Feyenoord Rotterdam - Heracles Almelo,0,4
+2017-05-14_Go Ahead Eagles - Sparta Rotterdam,0,1
+2017-05-14_PSV Eindhoven - PEC Zwolle,0,4
+2017-05-14_SC Heerenveen - NEC,0,3
+2017-05-14_Vitesse - Roda JC Kerkrade,0,4
+2017-05-14_Willem II Tilburg - AFC Ajax,0,3
+2017-05-17_FC Groningen - AZ,0,1
+2017-05-17_SC Heerenveen - FC Utrecht,0,0
+2017-05-20_AZ - FC Groningen,1,2
+2017-05-20_FC Utrecht - SC Heerenveen,0,3
+2017-05-25_AZ - FC Utrecht,0,4
+2017-05-28_FC Utrecht - AZ,0,3
+2017-08-11_ADO Den Haag - FC Utrecht,0,4
+2017-08-12_Heracles Almelo - AFC Ajax,0,2
+2017-08-12_PSV Eindhoven - AZ,0,4
+2017-08-12_VVV Venlo - Sparta Rotterdam,1,0
+2017-08-12_Vitesse - NAC Breda,0,3
+2017-08-13_FC Groningen - SC Heerenveen,0,0
+2017-08-13_Feyenoord Rotterdam - FC Twente,0,4
+2017-08-13_PEC Zwolle - Roda JC Kerkrade,0,2
+2017-08-13_Willem II Tilburg - Excelsior Rotterdam,0,3
+2017-08-18_Roda JC Kerkrade - Vitesse,0,1
+2017-08-19_AZ - ADO Den Haag,0,0
+2017-08-19_FC Twente - VVV Venlo,0,0
+2017-08-19_SC Heerenveen - Heracles Almelo,0,4
+2017-08-20_AFC Ajax - FC Groningen,0,2
+2017-08-20_Excelsior Rotterdam - Feyenoord Rotterdam,0,0
+2017-08-20_FC Utrecht - Willem II Tilburg,0,3
+2017-08-20_NAC Breda - PSV Eindhoven,0,4
+2017-08-20_Sparta Rotterdam - PEC Zwolle,1,2
+2017-08-25_NAC Breda - Sparta Rotterdam,0,2
+2017-08-26_ADO Den Haag - SC Heerenveen,0,1
+2017-08-26_Heracles Almelo - Excelsior Rotterdam,0,1
+2017-08-26_PEC Zwolle - FC Twente,0,4
+2017-08-26_Vitesse - AZ,0,4
+2017-08-27_FC Groningen - FC Utrecht,0,3
+2017-08-27_Feyenoord Rotterdam - Willem II Tilburg,0,3
+2017-08-27_PSV Eindhoven - Roda JC Kerkrade,0,3
+2017-08-27_VVV Venlo - AFC Ajax,1,3
+2017-09-09_AFC Ajax - PEC Zwolle,0,1
+2017-09-09_Excelsior Rotterdam - Vitesse,1,2
+2017-09-09_Heracles Almelo - Feyenoord Rotterdam,0,3
+2017-09-09_Willem II Tilburg - ADO Den Haag,0,2
+2017-09-10_AZ - NAC Breda,1,3
+2017-09-10_FC Groningen - VVV Venlo,0,3
+2017-09-10_FC Utrecht - Roda JC Kerkrade,0,2
+2017-09-10_SC Heerenveen - PSV Eindhoven,0,4
+2017-09-10_Sparta Rotterdam - FC Twente,0,1
+2017-09-15_Sparta Rotterdam - AZ,0,3
+2017-09-16_Excelsior Rotterdam - SC Heerenveen,0,1
+2017-09-16_NAC Breda - FC Groningen,0,1
+2017-09-16_PEC Zwolle - Heracles Almelo,0,2
+2017-09-16_Roda JC Kerkrade - Willem II Tilburg,0,3
+2017-09-17_ADO Den Haag - AFC Ajax,0,3
+2017-09-17_FC Twente - FC Utrecht,0,3
+2017-09-17_PSV Eindhoven - Feyenoord Rotterdam,1,2
+2017-09-17_Vitesse - VVV Venlo,0,2
+2017-09-23_ADO Den Haag - Sparta Rotterdam,0,1
+2017-09-23_Feyenoord Rotterdam - NAC Breda,0,3
+2017-09-23_Heracles Almelo - Roda JC Kerkrade,1,3
+2017-09-23_Willem II Tilburg - SC Heerenveen,1,0
+2017-09-24_AFC Ajax - Vitesse,0,0
+2017-09-24_AZ - Excelsior Rotterdam,0,2
+2017-09-24_FC Groningen - FC Twente,0,2
+2017-09-24_FC Utrecht - PSV Eindhoven,0,2
+2017-09-24_VVV Venlo - PEC Zwolle,0,4
+2017-09-29_FC Twente - Heracles Almelo,1,3
+2017-09-30_Excelsior Rotterdam - VVV Venlo,0,2
+2017-09-30_NAC Breda - ADO Den Haag,0,3
+2017-09-30_PEC Zwolle - FC Groningen,0,1
+2017-09-30_PSV Eindhoven - Willem II Tilburg,1,3
+2017-10-01_AZ - Feyenoord Rotterdam,0,1
+2017-10-01_SC Heerenveen - AFC Ajax,0,4
+2017-10-01_Sparta Rotterdam - Roda JC Kerkrade,0,3
+2017-10-01_Vitesse - FC Utrecht,0,3
+2017-10-14_AFC Ajax - Sparta Rotterdam,0,3
+2017-10-14_FC Utrecht - SC Heerenveen,1,2
+2017-10-14_Feyenoord Rotterdam - PEC Zwolle,0,3
+2017-10-14_Roda JC Kerkrade - NAC Breda,0,2
+2017-10-15_ADO Den Haag - Excelsior Rotterdam,0,4
+2017-10-15_FC Groningen - AZ,0,4
+2017-10-15_Heracles Almelo - Vitesse,0,3
+2017-10-15_VVV Venlo - PSV Eindhoven,0,2
+2017-10-15_Willem II Tilburg - FC Twente,0,3
+2017-10-20_FC Groningen - Willem II Tilburg,0,4
+2017-10-21_Excelsior Rotterdam - Sparta Rotterdam,1,0
+2017-10-21_FC Twente - Roda JC Kerkrade,0,3
+2017-10-21_NAC Breda - PEC Zwolle,0,1
+2017-10-21_VVV Venlo - ADO Den Haag,0,0
+2017-10-22_AZ - FC Utrecht,1,1
+2017-10-22_Feyenoord Rotterdam - AFC Ajax,0,1
+2017-10-22_PSV Eindhoven - Heracles Almelo,1,4
+2017-10-22_SC Heerenveen - Vitesse,0,3
+2017-10-27_FC Twente - Excelsior Rotterdam,0,1
+2017-10-28_Heracles Almelo - VVV Venlo,0,1
+2017-10-28_PEC Zwolle - ADO Den Haag,0,3
+2017-10-28_Roda JC Kerkrade - Feyenoord Rotterdam,0,4
+2017-10-28_Willem II Tilburg - AFC Ajax,0,2
+2017-10-29_FC Utrecht - NAC Breda,1,1
+2017-10-29_SC Heerenveen - AZ,0,4
+2017-10-29_Sparta Rotterdam - FC Groningen,1,0
+2017-10-29_Vitesse - PSV Eindhoven,0,4
+2017-11-03_Sparta Rotterdam - SC Heerenveen,0,2
+2017-11-04_AZ - Willem II Tilburg,1,4
+2017-11-04_Excelsior Rotterdam - Roda JC Kerkrade,1,3
+2017-11-04_Heracles Almelo - FC Groningen,1,2
+2017-11-04_VVV Venlo - NAC Breda,0,4
+2017-11-05_ADO Den Haag - Feyenoord Rotterdam,0,4
+2017-11-05_AFC Ajax - FC Utrecht,1,1
+2017-11-05_PSV Eindhoven - FC Twente,1,4
+2017-11-05_Vitesse - PEC Zwolle,0,0
+2017-11-18_FC Twente - SC Heerenveen,0,3
+2017-11-18_Feyenoord Rotterdam - VVV Venlo,0,1
+2017-11-18_NAC Breda - AFC Ajax,0,3
+2017-11-18_Willem II Tilburg - Sparta Rotterdam,0,2
+2017-11-19_ADO Den Haag - Heracles Almelo,0,3
+2017-11-19_FC Groningen - Vitesse,0,4
+2017-11-19_FC Utrecht - Excelsior Rotterdam,1,1
+2017-11-19_PEC Zwolle - PSV Eindhoven,0,2
+2017-11-19_Roda JC Kerkrade - AZ,0,2
+2017-11-24_AZ - FC Twente,0,2
+2017-11-25_FC Groningen - Feyenoord Rotterdam,0,1
+2017-11-25_Heracles Almelo - NAC Breda,0,1
+2017-11-25_SC Heerenveen - PEC Zwolle,0,3
+2017-11-25_VVV Venlo - Willem II Tilburg,0,3
+2017-11-26_AFC Ajax - Roda JC Kerkrade,0,4
+2017-11-26_Excelsior Rotterdam - PSV Eindhoven,0,4
+2017-11-26_Sparta Rotterdam - FC Utrecht,0,2
+2017-11-26_Vitesse - ADO Den Haag,0,3
+2017-12-01_PEC Zwolle - FC Utrecht,0,0
+2017-12-02_ADO Den Haag - FC Groningen,0,2
+2017-12-02_FC Twente - AFC Ajax,0,0
+2017-12-02_Feyenoord Rotterdam - Vitesse,1,1
+2017-12-02_Willem II Tilburg - Heracles Almelo,0,1
+2017-12-03_NAC Breda - Excelsior Rotterdam,1,0
+2017-12-03_PSV Eindhoven - Sparta Rotterdam,0,2
+2017-12-03_Roda JC Kerkrade - SC Heerenveen,0,2
+2017-12-03_VVV Venlo - AZ,1,3
+2017-12-08_Willem II Tilburg - NAC Breda,0,2
+2017-12-09_AZ - Heracles Almelo,0,1
+2017-12-09_Excelsior Rotterdam - PEC Zwolle,1,0
+2017-12-09_FC Twente - ADO Den Haag,0,2
+2017-12-09_SC Heerenveen - VVV Venlo,0,2
+2017-12-10_AFC Ajax - PSV Eindhoven,0,2
+2017-12-10_Roda JC Kerkrade - FC Groningen,1,1
+2017-12-12_NAC Breda - FC Twente,0,3
+2017-12-12_PEC Zwolle - AZ,1,0
+2017-12-13_ADO Den Haag - Roda JC Kerkrade,0,4
+2017-12-13_FC Groningen - PSV Eindhoven,0,2
+2017-12-13_Feyenoord Rotterdam - SC Heerenveen,0,1
+2017-12-13_VVV Venlo - FC Utrecht,0,4
+2017-12-13_Vitesse - Willem II Tilburg,0,2
+2017-12-14_AFC Ajax - Excelsior Rotterdam,1,3
+2017-12-14_Heracles Almelo - Sparta Rotterdam,0,0
+2017-12-16_FC Twente - Vitesse,0,1
+2017-12-16_PSV Eindhoven - ADO Den Haag,1,1
+2017-12-16_Roda JC Kerkrade - VVV Venlo,1,3
+2017-12-16_SC Heerenveen - NAC Breda,0,4
+2017-12-16_Willem II Tilburg - PEC Zwolle,0,1
+2017-12-17_AZ - AFC Ajax,0,3
+2017-12-17_Excelsior Rotterdam - FC Groningen,0,3
+2017-12-17_FC Utrecht - Heracles Almelo,0,0
+2017-12-17_Sparta Rotterdam - Feyenoord Rotterdam,0,2
+2017-12-22_ADO Den Haag - PEC Zwolle,0,3
+2017-12-23_AZ - SC Heerenveen,1,2
+2017-12-23_Excelsior Rotterdam - FC Twente,0,4
+2017-12-23_NAC Breda - FC Utrecht,0,3
+2017-12-23_PSV Eindhoven - Vitesse,0,0
+2017-12-24_AFC Ajax - Willem II Tilburg,1,1
+2017-12-24_FC Groningen - Sparta Rotterdam,0,3
+2017-12-24_Feyenoord Rotterdam - Roda JC Kerkrade,0,4
+2017-12-24_VVV Venlo - Heracles Almelo,0,3
+2018-01-16_Sparta Rotterdam - Vitesse,0,0
+2018-01-19_FC Utrecht - AZ,0,4
+2018-01-20_ADO Den Haag - VVV Venlo,1,1
+2018-01-20_PEC Zwolle - NAC Breda,0,3
+2018-01-20_Roda JC Kerkrade - FC Twente,1,4
+2018-01-20_Vitesse - SC Heerenveen,0,1
+2018-01-21_AFC Ajax - Feyenoord Rotterdam,0,3
+2018-01-21_Heracles Almelo - PSV Eindhoven,0,4
+2018-01-21_Sparta Rotterdam - Excelsior Rotterdam,0,0
+2018-01-21_Willem II Tilburg - FC Groningen,0,4
+2018-01-24_FC Utrecht - Feyenoord Rotterdam,0,1
+2018-01-26_SC Heerenveen - Sparta Rotterdam,0,3
+2018-01-27_FC Groningen - Heracles Almelo,0,3
+2018-01-27_FC Twente - PSV Eindhoven,0,2
+2018-01-27_NAC Breda - VVV Venlo,0,0
+2018-01-27_PEC Zwolle - Vitesse,1,3
+2018-01-28_FC Utrecht - AFC Ajax,0,0
+2018-01-28_Feyenoord Rotterdam - ADO Den Haag,0,2
+2018-01-28_Roda JC Kerkrade - Excelsior Rotterdam,1,0
+2018-01-28_Willem II Tilburg - AZ,0,4
+2018-02-02_Vitesse - FC Groningen,1,2
+2018-02-03_Heracles Almelo - ADO Den Haag,0,2
+2018-02-03_PSV Eindhoven - PEC Zwolle,0,2
+2018-02-03_SC Heerenveen - FC Twente,0,0
+2018-02-04_AFC Ajax - NAC Breda,0,4
+2018-02-04_AZ - Roda JC Kerkrade,0,2
+2018-02-04_Excelsior Rotterdam - FC Utrecht,0,2
+2018-02-04_Sparta Rotterdam - Willem II Tilburg,1,1
+2018-02-04_VVV Venlo - Feyenoord Rotterdam,1,3
+2018-02-06_PEC Zwolle - SC Heerenveen,0,1
+2018-02-07_FC Twente - AZ,1,2
+2018-02-07_FC Utrecht - Sparta Rotterdam,0,1
+2018-02-07_NAC Breda - Heracles Almelo,1,1
+2018-02-07_PSV Eindhoven - Excelsior Rotterdam,0,1
+2018-02-07_Roda JC Kerkrade - AFC Ajax,0,3
+2018-02-07_Willem II Tilburg - VVV Venlo,0,2
+2018-02-08_ADO Den Haag - Vitesse,1,4
+2018-02-08_Feyenoord Rotterdam - FC Groningen,0,1
+2018-02-10_AZ - VVV Venlo,0,1
+2018-02-10_FC Utrecht - PEC Zwolle,0,0
+2018-02-10_Heracles Almelo - Willem II Tilburg,0,0
+2018-02-10_SC Heerenveen - Roda JC Kerkrade,0,2
+2018-02-10_Sparta Rotterdam - PSV Eindhoven,1,2
+2018-02-11_AFC Ajax - FC Twente,0,3
+2018-02-11_Excelsior Rotterdam - NAC Breda,0,4
+2018-02-11_FC Groningen - ADO Den Haag,0,0
+2018-02-11_Vitesse - Feyenoord Rotterdam,0,0
+2018-02-16_VVV Venlo - FC Groningen,0,2
+2018-02-17_ADO Den Haag - Willem II Tilburg,0,2
+2018-02-17_NAC Breda - AZ,0,4
+2018-02-17_PSV Eindhoven - SC Heerenveen,1,1
+2018-02-17_Vitesse - Excelsior Rotterdam,0,0
+2018-02-18_FC Twente - Sparta Rotterdam,0,1
+2018-02-18_Feyenoord Rotterdam - Heracles Almelo,0,3
+2018-02-18_PEC Zwolle - AFC Ajax,1,0
+2018-02-18_Roda JC Kerkrade - FC Utrecht,0,4
+2018-02-23_FC Groningen - NAC Breda,0,2
+2018-02-24_AZ - Sparta Rotterdam,0,0
+2018-02-24_Heracles Almelo - PEC Zwolle,0,1
+2018-02-24_SC Heerenveen - Excelsior Rotterdam,1,4
+2018-02-24_VVV Venlo - Vitesse,0,2
+2018-02-25_AFC Ajax - ADO Den Haag,0,3
+2018-02-25_FC Utrecht - FC Twente,1,3
+2018-02-25_Feyenoord Rotterdam - PSV Eindhoven,1,2
+2018-02-25_Willem II Tilburg - Roda JC Kerkrade,1,0
+2018-03-02_Roda JC Kerkrade - Heracles Almelo,1,2
+2018-03-03_Excelsior Rotterdam - AZ,0,4
+2018-03-03_NAC Breda - Feyenoord Rotterdam,0,1
+2018-03-03_PSV Eindhoven - FC Utrecht,0,1
+2018-03-03_SC Heerenveen - Willem II Tilburg,0,1
+2018-03-04_FC Twente - FC Groningen,0,2
+2018-03-04_PEC Zwolle - VVV Venlo,1,4
+2018-03-04_Sparta Rotterdam - ADO Den Haag,0,1
+2018-03-04_Vitesse - AFC Ajax,0,2
+2018-03-09_Heracles Almelo - FC Twente,0,4
+2018-03-10_ADO Den Haag - NAC Breda,1,2
+2018-03-10_Roda JC Kerkrade - Sparta Rotterdam,0,4
+2018-03-10_VVV Venlo - Excelsior Rotterdam,0,3
+2018-03-10_Willem II Tilburg - PSV Eindhoven,1,1
+2018-03-11_AFC Ajax - SC Heerenveen,0,2
+2018-03-11_FC Groningen - PEC Zwolle,0,1
+2018-03-11_FC Utrecht - Vitesse,0,3
+2018-03-11_Feyenoord Rotterdam - AZ,1,1
+2018-03-16_Excelsior Rotterdam - ADO Den Haag,0,3
+2018-03-17_FC Twente - Willem II Tilburg,0,1
+2018-03-17_PSV Eindhoven - VVV Venlo,0,0
+2018-03-17_SC Heerenveen - FC Utrecht,1,1
+2018-03-17_Vitesse - Heracles Almelo,0,0
+2018-03-18_AZ - FC Groningen,0,0
+2018-03-18_NAC Breda - Roda JC Kerkrade,0,3
+2018-03-18_PEC Zwolle - Feyenoord Rotterdam,0,0
+2018-03-18_Sparta Rotterdam - AFC Ajax,0,0
+2018-03-31_ADO Den Haag - AZ,0,4
+2018-03-31_PEC Zwolle - Sparta Rotterdam,0,1
+2018-03-31_PSV Eindhoven - NAC Breda,0,0
+2018-03-31_Vitesse - Roda JC Kerkrade,0,0
+2018-03-31_Willem II Tilburg - FC Utrecht,1,1
+2018-04-01_FC Groningen - AFC Ajax,0,3
+2018-04-01_Feyenoord Rotterdam - Excelsior Rotterdam,1,1
+2018-04-01_Heracles Almelo - SC Heerenveen,0,0
+2018-04-01_VVV Venlo - FC Twente,1,0
+2018-04-06_Excelsior Rotterdam - Willem II Tilburg,0,3
+2018-04-07_AZ - PSV Eindhoven,0,4
+2018-04-07_NAC Breda - Vitesse,0,2
+2018-04-07_Roda JC Kerkrade - PEC Zwolle,0,4
+2018-04-07_Sparta Rotterdam - VVV Venlo,0,3
+2018-04-08_AFC Ajax - Heracles Almelo,1,4
+2018-04-08_FC Twente - Feyenoord Rotterdam,0,2
+2018-04-08_FC Utrecht - ADO Den Haag,0,1
+2018-04-08_SC Heerenveen - FC Groningen,0,3
+2018-04-13_Heracles Almelo - AZ,0,1
+2018-04-14_ADO Den Haag - FC Twente,1,1
+2018-04-14_PEC Zwolle - Excelsior Rotterdam,0,3
+2018-04-14_VVV Venlo - SC Heerenveen,0,3
+2018-04-14_Vitesse - Sparta Rotterdam,0,2
+2018-04-15_FC Groningen - Roda JC Kerkrade,0,2
+2018-04-15_Feyenoord Rotterdam - FC Utrecht,0,1
+2018-04-15_NAC Breda - Willem II Tilburg,0,1
+2018-04-15_PSV Eindhoven - AFC Ajax,0,2
+2018-04-17_FC Twente - PEC Zwolle,1,1
+2018-04-17_SC Heerenveen - ADO Den Haag,0,1
+2018-04-18_AZ - Vitesse,0,2
+2018-04-18_Excelsior Rotterdam - Heracles Almelo,0,2
+2018-04-18_Roda JC Kerkrade - PSV Eindhoven,0,0
+2018-04-18_Sparta Rotterdam - NAC Breda,0,4
+2018-04-18_Willem II Tilburg - Feyenoord Rotterdam,1,4
+2018-04-19_AFC Ajax - VVV Venlo,1,1
+2018-04-19_FC Utrecht - FC Groningen,0,3
+2018-04-29_ADO Den Haag - PSV Eindhoven,0,3
+2018-04-29_AFC Ajax - AZ,0,3
+2018-04-29_FC Groningen - Excelsior Rotterdam,1,0
+2018-04-29_Feyenoord Rotterdam - Sparta Rotterdam,0,2
+2018-04-29_Heracles Almelo - FC Utrecht,0,1
+2018-04-29_NAC Breda - SC Heerenveen,0,1
+2018-04-29_PEC Zwolle - Willem II Tilburg,0,0
+2018-04-29_VVV Venlo - Roda JC Kerkrade,1,4
+2018-04-29_Vitesse - FC Twente,0,1
+2018-05-06_AZ - PEC Zwolle,0,2
+2018-05-06_Excelsior Rotterdam - AFC Ajax,0,4
+2018-05-06_FC Twente - NAC Breda,0,4
+2018-05-06_FC Utrecht - VVV Venlo,0,0
+2018-05-06_PSV Eindhoven - FC Groningen,0,1
+2018-05-06_Roda JC Kerkrade - ADO Den Haag,1,2
+2018-05-06_SC Heerenveen - Feyenoord Rotterdam,1,3
+2018-05-06_Sparta Rotterdam - Heracles Almelo,1,3
+2018-05-06_Willem II Tilburg - Vitesse,0,3
+2018-05-09_ADO Den Haag - Vitesse,0,3
+2018-05-09_SC Heerenveen - FC Utrecht,0,2
+2018-05-12_FC Utrecht - SC Heerenveen,0,0
+2018-05-12_Vitesse - ADO Den Haag,0,1
+2018-05-15_Vitesse - FC Utrecht,0,4
+2018-05-19_FC Utrecht - Vitesse,0,1
+2018-08-10_PEC Zwolle - SC Heerenveen,0,3
+2018-08-11_AFC Ajax - Heracles Almelo,0,3
+2018-08-11_Excelsior Rotterdam - Fortuna Sittard,1,4
+2018-08-11_PSV Eindhoven - FC Utrecht,0,2
+2018-08-11_Willem II Tilburg - VVV Venlo,0,2
+2018-08-12_ADO Den Haag - FC Emmen,0,2
+2018-08-12_AZ - NAC Breda,0,2
+2018-08-12_De Graafschap - Feyenoord Rotterdam,0,3
+2018-08-12_Vitesse - FC Groningen,0,1
+2018-08-17_FC Groningen - Willem II Tilburg,0,4
+2018-08-18_Fortuna Sittard - PSV Eindhoven,1,1
+2018-08-18_Heracles Almelo - ADO Den Haag,1,3
+2018-08-18_NAC Breda - De Graafschap,0,1
+2018-08-18_VVV Venlo - AFC Ajax,0,3
+2018-08-19_FC Emmen - AZ,0,3
+2018-08-19_FC Utrecht - PEC Zwolle,0,4
+2018-08-19_Feyenoord Rotterdam - Excelsior Rotterdam,0,2
+2018-08-19_SC Heerenveen - Vitesse,0,1
+2018-08-24_ADO Den Haag - Fortuna Sittard,1,1
+2018-08-25_AFC Ajax - FC Emmen,0,3
+2018-08-25_De Graafschap - FC Groningen,0,2
+2018-08-25_NAC Breda - Excelsior Rotterdam,1,3
+2018-08-25_PEC Zwolle - PSV Eindhoven,0,0
+2018-08-26_AZ - Vitesse,0,1
+2018-08-26_FC Utrecht - VVV Venlo,0,3
+2018-08-26_SC Heerenveen - Feyenoord Rotterdam,0,4
+2018-08-26_Willem II Tilburg - Heracles Almelo,0,1
+2018-08-31_FC Emmen - De Graafschap,0,1
+2018-09-01_Excelsior Rotterdam - ADO Den Haag,0,4
+2018-09-01_Fortuna Sittard - FC Utrecht,0,1
+2018-09-01_PSV Eindhoven - Willem II Tilburg,0,1
+2018-09-01_VVV Venlo - SC Heerenveen,0,1
+2018-09-02_FC Groningen - PEC Zwolle,0,2
+2018-09-02_Feyenoord Rotterdam - NAC Breda,0,0
+2018-09-02_Heracles Almelo - AZ,0,0
+2018-09-02_Vitesse - AFC Ajax,0,1
+2018-09-15_ADO Den Haag - PSV Eindhoven,1,0
+2018-09-15_AFC Ajax - FC Groningen,1,3
+2018-09-15_De Graafschap - VVV Venlo,0,2
+2018-09-15_Willem II Tilburg - Excelsior Rotterdam,0,3
+2018-09-16_AZ - Feyenoord Rotterdam,0,0
+2018-09-16_FC Utrecht - FC Emmen,1,2
+2018-09-16_NAC Breda - Fortuna Sittard,0,1
+2018-09-16_PEC Zwolle - Vitesse,0,1
+2018-09-16_SC Heerenveen - Heracles Almelo,0,3
+2018-09-21_Heracles Almelo - De Graafschap,0,1
+2018-09-22_Excelsior Rotterdam - SC Heerenveen,0,2
+2018-09-22_Fortuna Sittard - Willem II Tilburg,1,3
+2018-09-22_VVV Venlo - NAC Breda,0,3
+2018-09-22_Vitesse - ADO Den Haag,0,0
+2018-09-23_FC Emmen - PEC Zwolle,0,3
+2018-09-23_FC Groningen - AZ,0,0
+2018-09-23_Feyenoord Rotterdam - FC Utrecht,1,1
+2018-09-23_PSV Eindhoven - AFC Ajax,0,3
+2018-09-29_Excelsior Rotterdam - VVV Venlo,1,4
+2018-09-29_Fortuna Sittard - AFC Ajax,0,4
+2018-09-29_NAC Breda - PSV Eindhoven,0,3
+2018-09-29_SC Heerenveen - ADO Den Haag,0,1
+2018-09-30_AZ - PEC Zwolle,1,2
+2018-09-30_De Graafschap - Willem II Tilburg,0,2
+2018-09-30_FC Groningen - FC Utrecht,0,0
+2018-09-30_Feyenoord Rotterdam - Vitesse,1,0
+2018-09-30_Heracles Almelo - FC Emmen,0,1
+2018-10-05_FC Utrecht - NAC Breda,1,2
+2018-10-06_ADO Den Haag - FC Groningen,0,1
+2018-10-06_De Graafschap - SC Heerenveen,0,0
+2018-10-06_PEC Zwolle - Excelsior Rotterdam,1,3
+2018-10-06_PSV Eindhoven - VVV Venlo,1,2
+2018-10-07_AFC Ajax - AZ,0,1
+2018-10-07_FC Emmen - Fortuna Sittard,1,0
+2018-10-07_Vitesse - Heracles Almelo,0,1
+2018-10-07_Willem II Tilburg - Feyenoord Rotterdam,0,1
+2018-10-20_Excelsior Rotterdam - Vitesse,1,3
+2018-10-20_FC Utrecht - AZ,0,4
+2018-10-20_PSV Eindhoven - FC Emmen,1,1
+2018-10-20_SC Heerenveen - AFC Ajax,0,2
+2018-10-21_Feyenoord Rotterdam - PEC Zwolle,0,3
+2018-10-21_Fortuna Sittard - De Graafschap,0,4
+2018-10-21_Heracles Almelo - FC Groningen,0,2
+2018-10-21_NAC Breda - Willem II Tilburg,0,4
+2018-10-21_VVV Venlo - ADO Den Haag,0,2
+2018-10-26_FC Emmen - VVV Venlo,1,0
+2018-10-27_ADO Den Haag - NAC Breda,0,3
+2018-10-27_De Graafschap - Excelsior Rotterdam,0,1
+2018-10-27_FC Groningen - PSV Eindhoven,0,4
+2018-10-27_PEC Zwolle - Heracles Almelo,0,1
+2018-10-28_AFC Ajax - Feyenoord Rotterdam,1,1
+2018-10-28_AZ - SC Heerenveen,0,1
+2018-10-28_Vitesse - Fortuna Sittard,0,1
+2018-10-28_Willem II Tilburg - FC Utrecht,0,0
+2018-11-02_Excelsior Rotterdam - FC Groningen,1,4
+2018-11-03_AFC Ajax - Willem II Tilburg,0,0
+2018-11-03_AZ - De Graafschap,1,2
+2018-11-03_NAC Breda - Heracles Almelo,0,4
+2018-11-03_PSV Eindhoven - Vitesse,0,0
+2018-11-04_FC Utrecht - ADO Den Haag,0,3
+2018-11-04_Fortuna Sittard - PEC Zwolle,0,3
+2018-11-04_SC Heerenveen - FC Emmen,0,0
+2018-11-09_PEC Zwolle - Willem II Tilburg,0,4
+2018-11-10_De Graafschap - PSV Eindhoven,1,3
+2018-11-10_FC Emmen - NAC Breda,0,4
+2018-11-10_VVV Venlo - Fortuna Sittard,0,1
+2018-11-10_Vitesse - FC Utrecht,1,0
+2018-11-11_ADO Den Haag - AZ,0,2
+2018-11-11_Excelsior Rotterdam - AFC Ajax,0,3
+2018-11-11_FC Groningen - SC Heerenveen,0,1
+2018-11-11_Heracles Almelo - Feyenoord Rotterdam,0,1
+2018-11-24_Fortuna Sittard - Heracles Almelo,1,4
+2018-11-24_NAC Breda - AFC Ajax,0,2
+2018-11-24_PEC Zwolle - ADO Den Haag,0,4
+2018-11-24_PSV Eindhoven - SC Heerenveen,0,0
+2018-11-25_FC Emmen - Excelsior Rotterdam,0,0
+2018-11-25_FC Utrecht - De Graafschap,0,3
+2018-11-25_Feyenoord Rotterdam - FC Groningen,0,3
+2018-11-25_VVV Venlo - AZ,0,0
+2018-11-25_Willem II Tilburg - Vitesse,0,3
+2018-11-30_Excelsior Rotterdam - FC Utrecht,0,0
+2018-12-01_AZ - Willem II Tilburg,0,3
+2018-12-01_De Graafschap - PEC Zwolle,0,4
+2018-12-01_SC Heerenveen - Fortuna Sittard,0,2
+2018-12-01_Vitesse - FC Emmen,0,3
+2018-12-02_AFC Ajax - ADO Den Haag,0,0
+2018-12-02_FC Groningen - NAC Breda,0,1
+2018-12-02_Feyenoord Rotterdam - PSV Eindhoven,0,3
+2018-12-02_Heracles Almelo - VVV Venlo,1,0
+2018-12-06_Feyenoord Rotterdam - VVV Venlo,0,0
+2018-12-07_Fortuna Sittard - AZ,0,3
+2018-12-07_PSV Eindhoven - Excelsior Rotterdam,1,0
+2018-12-08_ADO Den Haag - De Graafschap,0,1
+2018-12-08_PEC Zwolle - AFC Ajax,0,4
+2018-12-08_Willem II Tilburg - SC Heerenveen,0,2
+2018-12-09_FC Emmen - Feyenoord Rotterdam,1,4
+2018-12-09_FC Utrecht - Heracles Almelo,0,3
+2018-12-09_NAC Breda - Vitesse,0,0
+2018-12-09_VVV Venlo - FC Groningen,0,0
+2018-12-14_Willem II Tilburg - ADO Den Haag,0,4
+2018-12-15_AZ - Excelsior Rotterdam,0,4
+2018-12-15_Heracles Almelo - PSV Eindhoven,1,0
+2018-12-15_PEC Zwolle - NAC Breda,0,4
+2018-12-15_Vitesse - VVV Venlo,1,3
+2018-12-16_AFC Ajax - De Graafschap,0,1
+2018-12-16_FC Groningen - FC Emmen,0,3
+2018-12-16_Feyenoord Rotterdam - Fortuna Sittard,0,2
+2018-12-16_SC Heerenveen - FC Utrecht,0,0
+2018-12-21_VVV Venlo - PEC Zwolle,0,0
+2018-12-22_Excelsior Rotterdam - Heracles Almelo,0,0
+2018-12-22_Fortuna Sittard - FC Groningen,0,0
+2018-12-22_NAC Breda - SC Heerenveen,0,1
+2018-12-22_PSV Eindhoven - AZ,1,1
+2018-12-23_ADO Den Haag - Feyenoord Rotterdam,0,2
+2018-12-23_De Graafschap - Vitesse,1,1
+2018-12-23_FC Emmen - Willem II Tilburg,1,1
+2018-12-23_FC Utrecht - AFC Ajax,1,0
+2019-01-18_Vitesse - Excelsior Rotterdam,0,2
+2019-01-19_ADO Den Haag - VVV Venlo,0,1
+2019-01-19_AZ - FC Utrecht,0,4
+2019-01-19_FC Groningen - Heracles Almelo,0,0
+2019-01-19_PEC Zwolle - Feyenoord Rotterdam,0,4
+2019-01-20_AFC Ajax - SC Heerenveen,0,0
+2019-01-20_De Graafschap - Fortuna Sittard,0,2
+2019-01-20_FC Emmen - PSV Eindhoven,0,0
+2019-01-20_Willem II Tilburg - NAC Breda,1,4
+2019-01-25_NAC Breda - ADO Den Haag,0,0
+2019-01-26_Excelsior Rotterdam - De Graafschap,0,2
+2019-01-26_Heracles Almelo - PEC Zwolle,0,4
+2019-01-26_PSV Eindhoven - FC Groningen,0,0
+2019-01-26_VVV Venlo - FC Emmen,0,4
+2019-01-27_FC Utrecht - Willem II Tilburg,0,0
+2019-01-27_Feyenoord Rotterdam - AFC Ajax,0,1
+2019-01-27_Fortuna Sittard - Vitesse,0,3
+2019-01-27_SC Heerenveen - AZ,0,4
+2019-02-01_De Graafschap - NAC Breda,1,1
+2019-02-02_AFC Ajax - VVV Venlo,0,2
+2019-02-02_AZ - FC Emmen,0,1
+2019-02-02_Vitesse - SC Heerenveen,0,0
+2019-02-02_Willem II Tilburg - FC Groningen,0,0
+2019-02-03_ADO Den Haag - Heracles Almelo,0,2
+2019-02-03_Excelsior Rotterdam - Feyenoord Rotterdam,1,4
+2019-02-03_PEC Zwolle - FC Utrecht,0,4
+2019-02-03_PSV Eindhoven - Fortuna Sittard,0,1
+2019-02-08_NAC Breda - AZ,0,0
+2019-02-09_Feyenoord Rotterdam - De Graafschap,0,0
+2019-02-09_Heracles Almelo - AFC Ajax,0,0
+2019-02-09_SC Heerenveen - PEC Zwolle,0,4
+2019-02-09_VVV Venlo - Willem II Tilburg,1,1
+2019-02-10_FC Emmen - ADO Den Haag,0,3
+2019-02-10_FC Groningen - Vitesse,1,4
+2019-02-10_FC Utrecht - PSV Eindhoven,1,4
+2019-02-10_Fortuna Sittard - Excelsior Rotterdam,0,0
+2019-02-15_ADO Den Haag - PEC Zwolle,0,1
+2019-02-16_AZ - VVV Venlo,0,4
+2019-02-16_Heracles Almelo - Fortuna Sittard,0,0
+2019-02-16_SC Heerenveen - PSV Eindhoven,0,3
+2019-02-16_Vitesse - Willem II Tilburg,0,4
+2019-02-17_AFC Ajax - NAC Breda,0,3
+2019-02-17_De Graafschap - FC Utrecht,1,2
+2019-02-17_Excelsior Rotterdam - FC Emmen,0,2
+2019-02-17_FC Groningen - Feyenoord Rotterdam,0,3
+2019-02-22_VVV Venlo - Heracles Almelo,0,2
+2019-02-23_FC Utrecht - Excelsior Rotterdam,0,3
+2019-02-23_Fortuna Sittard - SC Heerenveen,1,1
+2019-02-23_NAC Breda - FC Groningen,0,1
+2019-02-23_PEC Zwolle - De Graafschap,0,3
+2019-02-24_ADO Den Haag - AFC Ajax,0,4
+2019-02-24_FC Emmen - Vitesse,0,2
+2019-02-24_PSV Eindhoven - Feyenoord Rotterdam,0,4
+2019-02-24_Willem II Tilburg - AZ,0,3
+2019-03-01_De Graafschap - ADO Den Haag,1,4
+2019-03-02_Excelsior Rotterdam - PSV Eindhoven,0,0
+2019-03-02_Heracles Almelo - FC Utrecht,0,4
+2019-03-02_Vitesse - NAC Breda,1,2
+2019-03-03_AZ - Fortuna Sittard,0,1
+2019-03-03_FC Groningen - VVV Venlo,0,2
+2019-03-03_Feyenoord Rotterdam - FC Emmen,0,3
+2019-03-03_SC Heerenveen - Willem II Tilburg,0,3
+2019-03-08_FC Utrecht - FC Groningen,0,0
+2019-03-09_ADO Den Haag - SC Heerenveen,0,3
+2019-03-09_PSV Eindhoven - NAC Breda,0,0
+2019-03-09_VVV Venlo - Excelsior Rotterdam,0,3
+2019-03-09_Willem II Tilburg - De Graafschap,1,1
+2019-03-10_AFC Ajax - Fortuna Sittard,1,2
+2019-03-10_FC Emmen - Heracles Almelo,0,3
+2019-03-10_PEC Zwolle - AZ,0,0
+2019-03-10_Vitesse - Feyenoord Rotterdam,0,2
+2019-03-13_AFC Ajax - PEC Zwolle,0,3
+2019-03-15_Fortuna Sittard - FC Emmen,1,1
+2019-03-16_Feyenoord Rotterdam - Willem II Tilburg,0,4
+2019-03-16_Heracles Almelo - Vitesse,0,0
+2019-03-16_NAC Breda - FC Utrecht,0,2
+2019-03-16_SC Heerenveen - De Graafschap,1,0
+2019-03-17_AZ - AFC Ajax,0,3
+2019-03-17_Excelsior Rotterdam - PEC Zwolle,0,2
+2019-03-17_FC Groningen - ADO Den Haag,1,0
+2019-03-17_VVV Venlo - PSV Eindhoven,0,4
+2019-03-30_ADO Den Haag - Vitesse,0,3
+2019-03-30_AZ - FC Groningen,0,2
+2019-03-30_De Graafschap - Heracles Almelo,0,1
+2019-03-30_SC Heerenveen - Excelsior Rotterdam,0,4
+2019-03-30_Willem II Tilburg - Fortuna Sittard,0,4
+2019-03-31_AFC Ajax - PSV Eindhoven,0,0
+2019-03-31_FC Utrecht - Feyenoord Rotterdam,0,3
+2019-03-31_NAC Breda - VVV Venlo,0,3
+2019-03-31_PEC Zwolle - FC Emmen,0,4
+2019-04-02_FC Groningen - De Graafschap,1,0
+2019-04-02_Heracles Almelo - Willem II Tilburg,0,3
+2019-04-02_Vitesse - AZ,0,2
+2019-04-03_Excelsior Rotterdam - NAC Breda,0,2
+2019-04-03_FC Emmen - AFC Ajax,0,3
+2019-04-03_Fortuna Sittard - ADO Den Haag,0,4
+2019-04-03_VVV Venlo - FC Utrecht,1,1
+2019-04-04_Feyenoord Rotterdam - SC Heerenveen,0,0
+2019-04-04_PSV Eindhoven - PEC Zwolle,0,2
+2019-04-06_ADO Den Haag - FC Utrecht,0,0
+2019-04-06_De Graafschap - AZ,0,0
+2019-04-06_FC Groningen - Excelsior Rotterdam,0,1
+2019-04-06_Heracles Almelo - NAC Breda,0,3
+2019-04-06_Willem II Tilburg - AFC Ajax,0,4
+2019-04-07_FC Emmen - SC Heerenveen,1,0
+2019-04-07_PEC Zwolle - Fortuna Sittard,0,0
+2019-04-07_VVV Venlo - Feyenoord Rotterdam,0,0
+2019-04-07_Vitesse - PSV Eindhoven,0,2
+2019-04-12_NAC Breda - FC Emmen,0,3
+2019-04-13_AFC Ajax - Excelsior Rotterdam,0,4
+2019-04-13_AZ - ADO Den Haag,0,0
+2019-04-13_Feyenoord Rotterdam - Heracles Almelo,1,4
+2019-04-13_Fortuna Sittard - VVV Venlo,0,0
+2019-04-14_FC Utrecht - Vitesse,0,4
+2019-04-14_PSV Eindhoven - De Graafschap,0,4
+2019-04-14_SC Heerenveen - FC Groningen,0,4
+2019-04-14_Willem II Tilburg - PEC Zwolle,0,0
+2019-04-19_Heracles Almelo - SC Heerenveen,0,1
+2019-04-20_FC Emmen - FC Utrecht,0,1
+2019-04-20_FC Groningen - AFC Ajax,0,2
+2019-04-20_Feyenoord Rotterdam - AZ,0,3
+2019-04-20_VVV Venlo - De Graafschap,0,2
+2019-04-20_Vitesse - PEC Zwolle,0,0
+2019-04-21_Excelsior Rotterdam - Willem II Tilburg,1,4
+2019-04-21_Fortuna Sittard - NAC Breda,0,2
+2019-04-21_PSV Eindhoven - ADO Den Haag,0,1
+2019-04-23_AFC Ajax - Vitesse,0,0
+2019-04-23_AZ - Heracles Almelo,0,2
+2019-04-23_De Graafschap - FC Emmen,0,2
+2019-04-23_SC Heerenveen - VVV Venlo,0,3
+2019-04-24_FC Utrecht - Fortuna Sittard,0,0
+2019-04-24_NAC Breda - Feyenoord Rotterdam,0,3
+2019-04-25_ADO Den Haag - Excelsior Rotterdam,0,1
+2019-04-25_Willem II Tilburg - PSV Eindhoven,1,3
+2019-04-29_PEC Zwolle - FC Groningen,1,3
+2019-05-12_AFC Ajax - FC Utrecht,0,0
+2019-05-12_AZ - PSV Eindhoven,0,2
+2019-05-12_FC Groningen - Fortuna Sittard,0,0
+2019-05-12_Feyenoord Rotterdam - ADO Den Haag,0,4
+2019-05-12_Heracles Almelo - Excelsior Rotterdam,0,0
+2019-05-12_PEC Zwolle - VVV Venlo,0,4
+2019-05-12_SC Heerenveen - NAC Breda,0,0
+2019-05-12_Vitesse - De Graafschap,0,2
+2019-05-12_Willem II Tilburg - FC Emmen,1,1
+2019-05-15_ADO Den Haag - Willem II Tilburg,0,2
+2019-05-15_De Graafschap - AFC Ajax,0,4
+2019-05-15_Excelsior Rotterdam - AZ,0,1
+2019-05-15_FC Emmen - FC Groningen,0,3
+2019-05-15_FC Utrecht - SC Heerenveen,0,3
+2019-05-15_Fortuna Sittard - Feyenoord Rotterdam,0,1
+2019-05-15_NAC Breda - PEC Zwolle,0,4
+2019-05-15_PSV Eindhoven - Heracles Almelo,1,3
+2019-05-15_VVV Venlo - Vitesse,0,0
+2019-05-18_FC Groningen - Vitesse,0,3
+2019-05-18_Heracles Almelo - FC Utrecht,0,0
+2019-05-21_FC Utrecht - Heracles Almelo,0,0
+2019-05-21_Vitesse - FC Groningen,0,2
+2019-05-24_FC Utrecht - Vitesse,0,3
+2019-05-28_Vitesse - FC Utrecht,0,2
+2019-08-02_PEC Zwolle - Willem II Tilburg,0,4
+2019-08-03_FC Emmen - FC Groningen,1,2
+2019-08-03_FC Twente - PSV Eindhoven,0,3
+2019-08-03_VVV Venlo - RKC Waalwijk,0,0
+2019-08-03_Vitesse - AFC Ajax,1,1
+2019-08-04_ADO Den Haag - FC Utrecht,0,2
+2019-08-04_AZ - Fortuna Sittard,0,4
+2019-08-04_Feyenoord Rotterdam - Sparta Rotterdam,0,2
+2019-08-04_Heracles Almelo - SC Heerenveen,0,2
+2019-08-09_Sparta Rotterdam - VVV Venlo,0,2
+2019-08-10_AFC Ajax - FC Emmen,0,0
+2019-08-10_FC Groningen - FC Twente,0,0
+2019-08-10_Willem II Tilburg - Vitesse,1,0
+2019-08-11_FC Utrecht - PEC Zwolle,0,2
+2019-08-11_Fortuna Sittard - Heracles Almelo,0,2
+2019-08-11_PSV Eindhoven - ADO Den Haag,1,0
+2019-08-11_RKC Waalwijk - AZ,0,2
+2019-08-11_SC Heerenveen - Feyenoord Rotterdam,0,3
+2019-08-16_Vitesse - PEC Zwolle,0,4
+2019-08-17_ADO Den Haag - Sparta Rotterdam,0,2
+2019-08-17_FC Emmen - SC Heerenveen,0,2
+2019-08-17_VVV Venlo - AFC Ajax,0,2
+2019-08-18_AZ - FC Groningen,0,2
+2019-08-18_FC Twente - RKC Waalwijk,0,1
+2019-08-18_Feyenoord Rotterdam - FC Utrecht,0,1
+2019-08-18_Fortuna Sittard - Willem II Tilburg,0,2
+2019-08-18_Heracles Almelo - PSV Eindhoven,0,2
+2019-08-24_Heracles Almelo - Vitesse,0,4
+2019-08-24_SC Heerenveen - FC Twente,0,4
+2019-08-24_Willem II Tilburg - FC Emmen,0,4
+2019-08-25_FC Utrecht - VVV Venlo,0,1
+2019-08-25_PEC Zwolle - Sparta Rotterdam,0,1
+2019-08-25_RKC Waalwijk - ADO Den Haag,0,1
+2019-08-30_FC Emmen - PEC Zwolle,1,4
+2019-08-31_ADO Den Haag - VVV Venlo,1,2
+2019-08-31_FC Groningen - Heracles Almelo,0,3
+2019-08-31_SC Heerenveen - Fortuna Sittard,1,4
+2019-09-01_FC Twente - FC Utrecht,0,1
+2019-09-01_RKC Waalwijk - PSV Eindhoven,1,2
+2019-09-01_Sparta Rotterdam - AFC Ajax,1,0
+2019-09-01_Vitesse - AZ,0,2
+2019-09-01_Willem II Tilburg - Feyenoord Rotterdam,0,4
+2019-09-14_AFC Ajax - SC Heerenveen,1,2
+2019-09-14_AZ - Sparta Rotterdam,0,4
+2019-09-14_FC Utrecht - FC Emmen,0,4
+2019-09-14_PSV Eindhoven - Vitesse,1,1
+2019-09-14_VVV Venlo - FC Groningen,1,3
+2019-09-15_Feyenoord Rotterdam - ADO Den Haag,1,4
+2019-09-15_Fortuna Sittard - FC Twente,0,3
+2019-09-15_Heracles Almelo - Willem II Tilburg,0,1
+2019-09-15_PEC Zwolle - RKC Waalwijk,0,3
+2019-09-20_FC Twente - Heracles Almelo,0,0
+2019-09-21_FC Groningen - PEC Zwolle,1,1
+2019-09-21_Sparta Rotterdam - RKC Waalwijk,0,4
+2019-09-21_Vitesse - Fortuna Sittard,0,0
+2019-09-21_Willem II Tilburg - VVV Venlo,0,0
+2019-09-22_ADO Den Haag - AZ,0,0
+2019-09-22_FC Emmen - Feyenoord Rotterdam,0,2
+2019-09-22_PSV Eindhoven - AFC Ajax,1,1
+2019-09-22_SC Heerenveen - FC Utrecht,0,3
+2019-09-25_AFC Ajax - Fortuna Sittard,0,4
+2019-09-25_PSV Eindhoven - FC Groningen,0,3
+2019-09-26_Feyenoord Rotterdam - AZ,0,3
+2019-09-27_FC Emmen - ADO Den Haag,0,0
+2019-09-28_AFC Ajax - FC Groningen,0,2
+2019-09-28_Fortuna Sittard - Sparta Rotterdam,1,1
+2019-09-28_VVV Venlo - SC Heerenveen,0,1
+2019-09-29_AZ - Heracles Almelo,0,0
+2019-09-29_FC Utrecht - Willem II Tilburg,0,2
+2019-09-29_Feyenoord Rotterdam - FC Twente,0,4
+2019-09-29_PEC Zwolle - PSV Eindhoven,0,0
+2019-09-29_RKC Waalwijk - Vitesse,0,3
+2019-10-04_FC Groningen - RKC Waalwijk,0,1
+2019-10-05_Heracles Almelo - FC Emmen,0,0
+2019-10-05_SC Heerenveen - PEC Zwolle,0,2
+2019-10-05_Sparta Rotterdam - FC Twente,1,4
+2019-10-05_Vitesse - FC Utrecht,0,4
+2019-10-06_ADO Den Haag - AFC Ajax,0,1
+2019-10-06_Fortuna Sittard - Feyenoord Rotterdam,1,0
+2019-10-06_PSV Eindhoven - VVV Venlo,0,0
+2019-10-06_Willem II Tilburg - AZ,0,4
+2019-10-19_AZ - SC Heerenveen,0,0
+2019-10-19_FC Twente - Willem II Tilburg,0,3
+2019-10-19_FC Utrecht - PSV Eindhoven,0,0
+2019-10-19_RKC Waalwijk - AFC Ajax,0,3
+2019-10-19_VVV Venlo - Vitesse,0,4
+2019-10-20_FC Emmen - Fortuna Sittard,0,3
+2019-10-20_FC Groningen - Sparta Rotterdam,0,2
+2019-10-20_Feyenoord Rotterdam - Heracles Almelo,0,2
+2019-10-20_PEC Zwolle - ADO Den Haag,0,2
+2019-10-25_FC Twente - FC Emmen,1,3
+2019-10-26_Fortuna Sittard - VVV Venlo,0,2
+2019-10-26_Heracles Almelo - PEC Zwolle,0,3
+2019-10-26_Vitesse - ADO Den Haag,0,2
+2019-10-26_Willem II Tilburg - RKC Waalwijk,0,0
+2019-10-27_AFC Ajax - Feyenoord Rotterdam,0,0
+2019-10-27_PSV Eindhoven - AZ,0,4
+2019-10-27_SC Heerenveen - FC Groningen,0,3
+2019-10-27_Sparta Rotterdam - FC Utrecht,0,3
+2019-11-01_PEC Zwolle - AFC Ajax,0,4
+2019-11-02_AZ - FC Twente,0,0
+2019-11-02_RKC Waalwijk - Heracles Almelo,0,4
+2019-11-02_Sparta Rotterdam - PSV Eindhoven,1,2
+2019-11-03_ADO Den Haag - SC Heerenveen,0,4
+2019-11-03_FC Emmen - Vitesse,1,4
+2019-11-03_FC Groningen - Willem II Tilburg,0,1
+2019-11-03_FC Utrecht - Fortuna Sittard,0,4
+2019-11-03_VVV Venlo - Feyenoord Rotterdam,0,1
+2019-11-08_Vitesse - FC Groningen,0,0
+2019-11-09_Fortuna Sittard - ADO Den Haag,1,0
+2019-11-09_Heracles Almelo - VVV Venlo,0,0
+2019-11-09_SC Heerenveen - Sparta Rotterdam,1,0
+2019-11-10_AFC Ajax - FC Utrecht,1,2
+2019-11-10_AZ - FC Emmen,1,0
+2019-11-10_FC Twente - PEC Zwolle,1,0
+2019-11-10_Feyenoord Rotterdam - RKC Waalwijk,0,1
+2019-11-10_Willem II Tilburg - PSV Eindhoven,1,0
+2019-11-23_ADO Den Haag - Willem II Tilburg,1,2
+2019-11-23_AFC Ajax - Heracles Almelo,0,0
+2019-11-23_FC Utrecht - AZ,0,3
+2019-11-23_PEC Zwolle - Fortuna Sittard,0,0
+2019-11-24_FC Groningen - Feyenoord Rotterdam,0,4
+2019-11-24_PSV Eindhoven - SC Heerenveen,0,4
+2019-11-24_RKC Waalwijk - FC Emmen,1,2
+2019-11-24_Sparta Rotterdam - Vitesse,0,1
+2019-11-24_VVV Venlo - FC Twente,0,4
+2019-11-29_SC Heerenveen - Vitesse,0,0
+2019-11-30_Fortuna Sittard - FC Groningen,0,1
+2019-11-30_Heracles Almelo - ADO Den Haag,0,4
+2019-11-30_Willem II Tilburg - Sparta Rotterdam,1,2
+2019-12-01_AZ - VVV Venlo,0,0
+2019-12-01_FC Emmen - PSV Eindhoven,1,2
+2019-12-01_FC Twente - AFC Ajax,1,3
+2019-12-01_FC Utrecht - RKC Waalwijk,0,3
+2019-12-01_Feyenoord Rotterdam - PEC Zwolle,0,2
+2019-12-06_AFC Ajax - Willem II Tilburg,0,3
+2019-12-07_ADO Den Haag - FC Twente,1,3
+2019-12-07_PEC Zwolle - AZ,0,1
+2019-12-07_PSV Eindhoven - Fortuna Sittard,0,4
+2019-12-07_VVV Venlo - FC Emmen,0,2
+2019-12-08_FC Groningen - FC Utrecht,0,0
+2019-12-08_RKC Waalwijk - SC Heerenveen,1,2
+2019-12-08_Sparta Rotterdam - Heracles Almelo,0,0
+2019-12-08_Vitesse - Feyenoord Rotterdam,0,0
+2019-12-13_SC Heerenveen - Willem II Tilburg,0,1
+2019-12-14_ADO Den Haag - FC Groningen,0,0
+2019-12-14_FC Twente - Vitesse,0,1
+2019-12-14_Fortuna Sittard - RKC Waalwijk,0,2
+2019-12-14_VVV Venlo - PEC Zwolle,0,3
+2019-12-15_AZ - AFC Ajax,0,0
+2019-12-15_FC Emmen - Sparta Rotterdam,0,4
+2019-12-15_Feyenoord Rotterdam - PSV Eindhoven,1,2
+2019-12-15_Heracles Almelo - FC Utrecht,0,1
+2019-12-20_RKC Waalwijk - FC Twente,0,1
+2019-12-21_PSV Eindhoven - PEC Zwolle,1,1
+2019-12-21_SC Heerenveen - Heracles Almelo,0,0
+2019-12-21_Sparta Rotterdam - AZ,0,3
+2019-12-21_Willem II Tilburg - Fortuna Sittard,0,1
+2019-12-22_AFC Ajax - ADO Den Haag,0,3
+2019-12-22_FC Groningen - FC Emmen,0,4
+2019-12-22_FC Utrecht - Feyenoord Rotterdam,0,1
+2019-12-22_Vitesse - VVV Venlo,0,3
+2020-01-17_PEC Zwolle - FC Utrecht,0,0
+2020-01-18_AZ - Willem II Tilburg,1,0
+2020-01-18_FC Twente - FC Groningen,0,4
+2020-01-18_Feyenoord Rotterdam - SC Heerenveen,0,0
+2020-01-18_Fortuna Sittard - Vitesse,0,0
+2020-01-19_ADO Den Haag - RKC Waalwijk,0,3
+2020-01-19_AFC Ajax - Sparta Rotterdam,0,3
+2020-01-19_FC Emmen - Heracles Almelo,0,3
+2020-01-19_VVV Venlo - PSV Eindhoven,0,3
+2020-01-24_FC Utrecht - ADO Den Haag,1,0
+2020-01-25_Heracles Almelo - Feyenoord Rotterdam,0,3
+2020-01-25_RKC Waalwijk - VVV Venlo,1,0
+2020-01-25_SC Heerenveen - AZ,0,1
+2020-01-25_Sparta Rotterdam - Fortuna Sittard,1,0
+2020-01-26_FC Groningen - AFC Ajax,0,4
+2020-01-26_PSV Eindhoven - FC Twente,0,1
+2020-01-26_Vitesse - FC Emmen,0,3
+2020-01-26_Willem II Tilburg - PEC Zwolle,0,3
+2020-01-31_AZ - RKC Waalwijk,0,2
+2020-02-01_ADO Den Haag - Vitesse,0,2
+2020-02-01_FC Twente - Sparta Rotterdam,0,3
+2020-02-01_Feyenoord Rotterdam - FC Emmen,0,2
+2020-02-01_PEC Zwolle - FC Groningen,1,3
+2020-02-02_AFC Ajax - PSV Eindhoven,0,0
+2020-02-02_Fortuna Sittard - SC Heerenveen,1,2
+2020-02-02_VVV Venlo - FC Utrecht,0,0
+2020-02-02_Willem II Tilburg - Heracles Almelo,1,1
+2020-02-07_Heracles Almelo - Fortuna Sittard,0,2
+2020-02-08_FC Groningen - Vitesse,0,4
+2020-02-08_PSV Eindhoven - Willem II Tilburg,0,0
+2020-02-08_RKC Waalwijk - PEC Zwolle,0,4
+2020-02-08_SC Heerenveen - VVV Venlo,0,2
+2020-02-11_FC Emmen - FC Twente,0,0
+2020-02-11_Sparta Rotterdam - ADO Den Haag,1,1
+2020-02-14_VVV Venlo - Heracles Almelo,0,1
+2020-02-15_ADO Den Haag - PSV Eindhoven,0,1
+2020-02-15_FC Twente - AZ,1,1
+2020-02-15_Fortuna Sittard - FC Emmen,0,4
+2020-02-16_AFC Ajax - RKC Waalwijk,0,3
+2020-02-16_PEC Zwolle - Feyenoord Rotterdam,0,1
+2020-02-16_Sparta Rotterdam - FC Groningen,0,0
+2020-02-16_Vitesse - SC Heerenveen,1,4
+2020-02-16_Willem II Tilburg - FC Utrecht,0,1
+2020-02-21_RKC Waalwijk - Sparta Rotterdam,1,3
+2020-02-22_FC Emmen - Willem II Tilburg,0,0
+2020-02-22_FC Groningen - VVV Venlo,0,1
+2020-02-22_Feyenoord Rotterdam - Fortuna Sittard,0,1
+2020-02-22_SC Heerenveen - ADO Den Haag,0,2
+2020-02-23_AZ - PEC Zwolle,0,4
+2020-02-23_FC Utrecht - FC Twente,0,2
+2020-02-23_Heracles Almelo - AFC Ajax,0,1
+2020-02-23_Vitesse - PSV Eindhoven,0,3
+2020-02-28_Willem II Tilburg - FC Groningen,0,2
+2020-02-29_ADO Den Haag - Heracles Almelo,0,4
+2020-02-29_FC Twente - SC Heerenveen,0,0
+2020-02-29_PEC Zwolle - Vitesse,0,4
+2020-02-29_VVV Venlo - Fortuna Sittard,0,0
+2020-03-01_AFC Ajax - AZ,0,2
+2020-03-01_PSV Eindhoven - Feyenoord Rotterdam,0,0
+2020-03-01_RKC Waalwijk - FC Utrecht,0,1
+2020-03-01_Sparta Rotterdam - FC Emmen,0,2
+2020-03-06_Fortuna Sittard - PEC Zwolle,1,4
+2020-03-07_AZ - ADO Den Haag,0,2
+2020-03-07_FC Emmen - VVV Venlo,0,2
+2020-03-07_SC Heerenveen - AFC Ajax,0,3
+2020-03-07_Vitesse - FC Twente,0,1
+2020-03-08_FC Groningen - PSV Eindhoven,0,3
+2020-03-08_FC Utrecht - Sparta Rotterdam,0,3
+2020-03-08_Feyenoord Rotterdam - Willem II Tilburg,1,0
+2020-03-08_Heracles Almelo - RKC Waalwijk,0,2
+2020-09-12_FC Twente - Fortuna Sittard,0,2
+2020-09-12_PEC Zwolle - Feyenoord Rotterdam,0,4
+2020-09-12_SC Heerenveen - Willem II Tilburg,0,2
+2020-09-13_FC Emmen - VVV Venlo,1,4
+2020-09-13_FC Groningen - PSV Eindhoven,0,1
+2020-09-13_Heracles Almelo - ADO Den Haag,0,4
+2020-09-13_RKC Waalwijk - Vitesse,0,4
+2020-09-13_Sparta Rotterdam - AFC Ajax,1,1
+2020-09-18_VVV Venlo - FC Utrecht,0,2
+2020-09-19_AZ - PEC Zwolle,0,1
+2020-09-19_Fortuna Sittard - SC Heerenveen,0,3
+2020-09-19_PSV Eindhoven - FC Emmen,0,3
+2020-09-19_Vitesse - Sparta Rotterdam,0,3
+2020-09-20_ADO Den Haag - FC Groningen,0,1
+2020-09-20_AFC Ajax - RKC Waalwijk,0,2
+2020-09-20_Feyenoord Rotterdam - FC Twente,0,3
+2020-09-20_Willem II Tilburg - Heracles Almelo,0,3
+2020-09-25_FC Twente - FC Groningen,0,3
+2020-09-26_AFC Ajax - Vitesse,0,4
+2020-09-26_Fortuna Sittard - AZ,0,3
+2020-09-26_PEC Zwolle - Sparta Rotterdam,0,3
+2020-09-26_SC Heerenveen - VVV Venlo,0,1
+2020-09-27_FC Emmen - Willem II Tilburg,0,3
+2020-09-27_FC Utrecht - RKC Waalwijk,1,0
+2020-09-27_Feyenoord Rotterdam - ADO Den Haag,1,1
+2020-09-27_Heracles Almelo - PSV Eindhoven,1,2
+2020-10-02_FC Utrecht - SC Heerenveen,1,1
+2020-10-03_FC Twente - FC Emmen,0,1
+2020-10-03_VVV Venlo - ADO Den Haag,0,3
+2020-10-03_Vitesse - Heracles Almelo,0,3
+2020-10-04_FC Groningen - AFC Ajax,0,3
+2020-10-04_PSV Eindhoven - Fortuna Sittard,0,2
+2020-10-04_Sparta Rotterdam - AZ,0,4
+2020-10-04_Willem II Tilburg - Feyenoord Rotterdam,0,2
+2020-10-17_AZ - VVV Venlo,0,0
+2020-10-17_Heracles Almelo - RKC Waalwijk,0,4
+2020-10-17_Willem II Tilburg - FC Twente,0,3
+2020-10-18_ADO Den Haag - Vitesse,0,2
+2020-10-18_AFC Ajax - SC Heerenveen,0,3
+2020-10-18_FC Emmen - Fortuna Sittard,1,3
+2020-10-18_FC Groningen - FC Utrecht,0,1
+2020-10-18_Feyenoord Rotterdam - Sparta Rotterdam,0,2
+2020-10-18_PEC Zwolle - PSV Eindhoven,0,0
+2020-10-21_RKC Waalwijk - PEC Zwolle,0,4
+2020-10-24_FC Utrecht - FC Twente,0,4
+2020-10-24_PEC Zwolle - Willem II Tilburg,1,2
+2020-10-24_SC Heerenveen - FC Emmen,1,1
+2020-10-24_VVV Venlo - AFC Ajax,0,0
+2020-10-25_ADO Den Haag - AZ,0,2
+2020-10-25_Fortuna Sittard - FC Groningen,1,3
+2020-10-25_RKC Waalwijk - Feyenoord Rotterdam,0,0
+2020-10-25_Sparta Rotterdam - Heracles Almelo,0,3
+2020-10-25_Vitesse - PSV Eindhoven,0,1
+2020-10-31_AFC Ajax - Fortuna Sittard,1,2
+2020-10-31_FC Groningen - VVV Venlo,0,4
+2020-10-31_FC Twente - PEC Zwolle,0,3
+2020-10-31_Willem II Tilburg - Vitesse,1,1
+2020-11-01_AZ - RKC Waalwijk,1,2
+2020-11-01_FC Emmen - Feyenoord Rotterdam,0,4
+2020-11-01_Heracles Almelo - FC Utrecht,0,1
+2020-11-01_PSV Eindhoven - ADO Den Haag,1,4
+2020-11-01_Sparta Rotterdam - SC Heerenveen,0,2
+2020-11-06_Fortuna Sittard - PEC Zwolle,0,4
+2020-11-07_ADO Den Haag - FC Twente,0,4
+2020-11-07_RKC Waalwijk - Sparta Rotterdam,0,1
+2020-11-07_VVV Venlo - Heracles Almelo,0,4
+2020-11-08_FC Utrecht - AFC Ajax,0,4
+2020-11-08_Feyenoord Rotterdam - FC Groningen,0,1
+2020-11-08_PSV Eindhoven - Willem II Tilburg,0,4
+2020-11-08_SC Heerenveen - AZ,0,4
+2020-11-08_Vitesse - FC Emmen,1,3
+2020-11-21_FC Groningen - Vitesse,0,2
+2020-11-21_PEC Zwolle - FC Utrecht,0,2
+2020-11-21_Willem II Tilburg - VVV Venlo,1,0
+2020-11-22_AFC Ajax - Heracles Almelo,0,4
+2020-11-22_AZ - FC Emmen,1,0
+2020-11-22_FC Twente - PSV Eindhoven,0,2
+2020-11-22_Fortuna Sittard - Feyenoord Rotterdam,0,4
+2020-11-22_RKC Waalwijk - SC Heerenveen,0,4
+2020-11-22_Sparta Rotterdam - ADO Den Haag,0,2
+2020-11-27_FC Twente - RKC Waalwijk,0,0
+2020-11-28_ADO Den Haag - SC Heerenveen,1,3
+2020-11-28_FC Emmen - AFC Ajax,0,0
+2020-11-28_VVV Venlo - PEC Zwolle,0,0
+2020-11-29_FC Groningen - Willem II Tilburg,0,1
+2020-11-29_Feyenoord Rotterdam - FC Utrecht,0,3
+2020-11-29_Heracles Almelo - AZ,0,4
+2020-11-29_PSV Eindhoven - Sparta Rotterdam,0,2
+2020-11-29_Vitesse - Fortuna Sittard,0,1
+2020-12-04_Sparta Rotterdam - FC Emmen,1,2
+2020-12-05_AFC Ajax - FC Twente,0,2
+2020-12-05_Fortuna Sittard - Willem II Tilburg,0,0
+2020-12-05_PEC Zwolle - Vitesse,1,2
+2020-12-05_RKC Waalwijk - VVV Venlo,0,0
+2020-12-06_AZ - FC Groningen,0,4
+2020-12-06_FC Utrecht - ADO Den Haag,0,4
+2020-12-06_Feyenoord Rotterdam - Heracles Almelo,1,4
+2020-12-06_SC Heerenveen - PSV Eindhoven,0,3
+2020-12-11_Heracles Almelo - Fortuna Sittard,0,2
+2020-12-12_AFC Ajax - PEC Zwolle,0,4
+2020-12-12_FC Emmen - ADO Den Haag,0,2
+2020-12-12_FC Groningen - RKC Waalwijk,1,3
+2020-12-13_FC Twente - AZ,0,0
+2020-12-13_PSV Eindhoven - FC Utrecht,0,1
+2020-12-13_VVV Venlo - Feyenoord Rotterdam,0,0
+2020-12-13_Vitesse - SC Heerenveen,0,0
+2020-12-13_Willem II Tilburg - Sparta Rotterdam,0,4
+2020-12-18_PEC Zwolle - FC Emmen,0,0
+2020-12-19_FC Utrecht - Fortuna Sittard,0,4
+2020-12-19_RKC Waalwijk - PSV Eindhoven,0,3
+2020-12-19_Sparta Rotterdam - FC Groningen,1,0
+2020-12-19_VVV Venlo - FC Twente,0,1
+2020-12-20_ADO Den Haag - AFC Ajax,0,3
+2020-12-20_AZ - Willem II Tilburg,0,2
+2020-12-20_SC Heerenveen - Heracles Almelo,0,1
+2020-12-20_Vitesse - Feyenoord Rotterdam,0,4
+2020-12-22_FC Emmen - FC Utrecht,0,1
+2020-12-22_FC Twente - Sparta Rotterdam,0,1
+2020-12-22_Fortuna Sittard - RKC Waalwijk,0,2
+2020-12-22_PSV Eindhoven - VVV Venlo,0,2
+2020-12-23_ADO Den Haag - PEC Zwolle,0,1
+2020-12-23_AZ - Vitesse,0,0
+2020-12-23_FC Groningen - Heracles Almelo,0,1
+2020-12-23_Feyenoord Rotterdam - SC Heerenveen,1,0
+2020-12-23_Willem II Tilburg - AFC Ajax,0,1
+2020-12-27_FC Utrecht - AZ,0,0
+2021-01-09_FC Emmen - FC Twente,0,3
+2021-01-09_FC Utrecht - FC Groningen,0,0
+2021-01-09_Heracles Almelo - Vitesse,0,2
+2021-01-09_PEC Zwolle - AZ,0,4
+2021-01-09_RKC Waalwijk - ADO Den Haag,0,0
+2021-01-10_AFC Ajax - PSV Eindhoven,0,3
+2021-01-10_SC Heerenveen - Fortuna Sittard,1,2
+2021-01-10_Sparta Rotterdam - Feyenoord Rotterdam,0,0
+2021-01-10_VVV Venlo - Willem II Tilburg,0,2
+2021-01-12_Heracles Almelo - FC Emmen,0,2
+2021-01-12_Vitesse - FC Utrecht,0,1
+2021-01-13_ADO Den Haag - VVV Venlo,0,2
+2021-01-13_Feyenoord Rotterdam - PEC Zwolle,0,3
+2021-01-13_Fortuna Sittard - Sparta Rotterdam,0,2
+2021-01-13_PSV Eindhoven - AZ,0,4
+2021-01-14_FC Twente - AFC Ajax,0,3
+2021-01-14_SC Heerenveen - RKC Waalwijk,0,1
+2021-01-14_Willem II Tilburg - FC Groningen,1,4
+2021-01-16_AZ - ADO Den Haag,0,3
+2021-01-16_FC Emmen - Vitesse,0,1
+2021-01-16_FC Utrecht - Heracles Almelo,1,1
+2021-01-16_PEC Zwolle - Fortuna Sittard,0,0
+2021-01-16_Sparta Rotterdam - PSV Eindhoven,0,0
+2021-01-17_AFC Ajax - Feyenoord Rotterdam,0,2
+2021-01-17_FC Groningen - FC Twente,0,1
+2021-01-17_RKC Waalwijk - Willem II Tilburg,0,4
+2021-01-17_VVV Venlo - SC Heerenveen,1,2
+2021-01-22_Willem II Tilburg - PEC Zwolle,0,0
+2021-01-23_ADO Den Haag - FC Emmen,0,0
+2021-01-23_Heracles Almelo - SC Heerenveen,0,0
+2021-01-23_PSV Eindhoven - RKC Waalwijk,1,1
+2021-01-23_Vitesse - FC Groningen,1,3
+2021-01-24_FC Twente - VVV Venlo,1,0
+2021-01-24_FC Utrecht - Sparta Rotterdam,0,2
+2021-01-24_Feyenoord Rotterdam - AZ,0,0
+2021-01-24_Fortuna Sittard - AFC Ajax,0,0
+2021-01-26_FC Emmen - PSV Eindhoven,0,1
+2021-01-26_FC Groningen - ADO Den Haag,0,2
+2021-01-26_PEC Zwolle - Heracles Almelo,0,1
+2021-01-27_AZ - FC Utrecht,0,0
+2021-01-27_RKC Waalwijk - Fortuna Sittard,0,0
+2021-01-27_SC Heerenveen - Feyenoord Rotterdam,0,2
+2021-01-27_VVV Venlo - Vitesse,1,2
+2021-01-28_AFC Ajax - Willem II Tilburg,0,1
+2021-01-28_Sparta Rotterdam - FC Twente,1,3
+2021-01-30_FC Utrecht - PEC Zwolle,0,0
+2021-01-30_Fortuna Sittard - VVV Venlo,0,2
+2021-01-30_Heracles Almelo - FC Groningen,0,3
+2021-01-30_Vitesse - RKC Waalwijk,1,0
+2021-01-31_ADO Den Haag - Sparta Rotterdam,0,0
+2021-01-31_AZ - AFC Ajax,0,2
+2021-01-31_FC Twente - SC Heerenveen,1,1
+2021-01-31_Feyenoord Rotterdam - PSV Eindhoven,0,1
+2021-01-31_Willem II Tilburg - FC Emmen,1,1
+2021-02-05_Fortuna Sittard - Heracles Almelo,0,0
+2021-02-06_FC Emmen - AZ,0,0
+2021-02-06_PEC Zwolle - RKC Waalwijk,0,2
+2021-02-06_PSV Eindhoven - FC Twente,0,1
+2021-02-06_SC Heerenveen - Vitesse,0,1
+2021-02-12_RKC Waalwijk - FC Emmen,0,2
+2021-02-13_ADO Den Haag - PSV Eindhoven,0,2
+2021-02-13_FC Groningen - PEC Zwolle,0,4
+2021-02-13_Heracles Almelo - AFC Ajax,0,3
+2021-02-13_Sparta Rotterdam - Fortuna Sittard,0,3
+2021-02-14_AZ - SC Heerenveen,0,3
+2021-02-14_FC Utrecht - VVV Venlo,0,4
+2021-02-14_Feyenoord Rotterdam - Willem II Tilburg,0,1
+2021-02-14_Vitesse - FC Twente,0,1
+2021-02-19_Willem II Tilburg - FC Utrecht,1,1
+2021-02-20_FC Emmen - PEC Zwolle,0,1
+2021-02-20_Fortuna Sittard - ADO Den Haag,1,0
+2021-02-20_VVV Venlo - AZ,0,3
+2021-02-21_AFC Ajax - Sparta Rotterdam,1,4
+2021-02-21_FC Twente - Feyenoord Rotterdam,0,1
+2021-02-21_PSV Eindhoven - Vitesse,0,4
+2021-02-21_RKC Waalwijk - Heracles Almelo,0,2
+2021-02-21_SC Heerenveen - FC Groningen,0,3
+2021-02-24_FC Groningen - Feyenoord Rotterdam,0,1
+2021-02-24_Willem II Tilburg - ADO Den Haag,0,1
+2021-02-26_PEC Zwolle - SC Heerenveen,0,4
+2021-02-27_ADO Den Haag - RKC Waalwijk,0,4
+2021-02-27_FC Utrecht - FC Emmen,1,1
+2021-02-27_Heracles Almelo - FC Twente,0,2
+2021-02-27_Vitesse - VVV Venlo,0,4
+2021-02-28_AZ - Feyenoord Rotterdam,0,4
+2021-02-28_FC Groningen - Fortuna Sittard,0,1
+2021-02-28_PSV Eindhoven - AFC Ajax,0,0
+2021-02-28_Sparta Rotterdam - Willem II Tilburg,0,0
+2021-03-05_FC Emmen - Sparta Rotterdam,1,1
+2021-03-06_FC Twente - Willem II Tilburg,0,0
+2021-03-06_Feyenoord Rotterdam - VVV Venlo,0,3
+2021-03-06_RKC Waalwijk - FC Utrecht,1,1
+2021-03-06_SC Heerenveen - ADO Den Haag,1,2
+2021-03-07_AFC Ajax - FC Groningen,0,0
+2021-03-07_Fortuna Sittard - PSV Eindhoven,0,3
+2021-03-07_Heracles Almelo - PEC Zwolle,1,2
+2021-03-07_Vitesse - AZ,0,2
+2021-03-09_VVV Venlo - Sparta Rotterdam,0,4
+2021-03-13_ADO Den Haag - Heracles Almelo,0,0
+2021-03-13_AZ - FC Twente,0,2
+2021-03-13_FC Groningen - FC Emmen,0,3
+2021-03-13_Sparta Rotterdam - RKC Waalwijk,0,3
+2021-03-13_Willem II Tilburg - SC Heerenveen,0,3
+2021-03-14_FC Utrecht - Vitesse,0,0
+2021-03-14_PEC Zwolle - AFC Ajax,0,4
+2021-03-14_PSV Eindhoven - Feyenoord Rotterdam,0,3
+2021-03-14_VVV Venlo - Fortuna Sittard,0,2
+2021-03-19_SC Heerenveen - FC Twente,0,3
+2021-03-20_Feyenoord Rotterdam - FC Emmen,0,0
+2021-03-20_Fortuna Sittard - FC Utrecht,1,2
+2021-03-20_RKC Waalwijk - FC Groningen,0,3
+2021-03-21_AFC Ajax - ADO Den Haag,0,1
+2021-03-21_AZ - PSV Eindhoven,0,2
+2021-03-21_Heracles Almelo - Sparta Rotterdam,0,1
+2021-03-21_PEC Zwolle - VVV Venlo,0,3
+2021-03-21_Vitesse - Willem II Tilburg,0,1
+2021-04-03_FC Twente - Vitesse,1,4
+2021-04-03_Sparta Rotterdam - PEC Zwolle,0,0
+2021-04-03_VVV Venlo - FC Groningen,0,1
+2021-04-03_Willem II Tilburg - AZ,0,1
+2021-04-04_ADO Den Haag - FC Utrecht,0,2
+2021-04-04_FC Emmen - RKC Waalwijk,0,3
+2021-04-04_Feyenoord Rotterdam - Fortuna Sittard,0,0
+2021-04-04_PSV Eindhoven - Heracles Almelo,0,1
+2021-04-04_SC Heerenveen - AFC Ajax,0,0
+2021-04-09_Vitesse - ADO Den Haag,1,1
+2021-04-10_AZ - Sparta Rotterdam,0,0
+2021-04-10_Fortuna Sittard - FC Emmen,0,0
+2021-04-10_Heracles Almelo - Willem II Tilburg,0,2
+2021-04-10_PEC Zwolle - FC Twente,0,4
+2021-04-11_FC Groningen - SC Heerenveen,0,1
+2021-04-11_FC Utrecht - Feyenoord Rotterdam,0,4
+2021-04-11_RKC Waalwijk - AFC Ajax,0,4
+2021-04-11_VVV Venlo - PSV Eindhoven,0,3
+2021-04-22_AFC Ajax - FC Utrecht,0,0
+2021-04-23_Willem II Tilburg - RKC Waalwijk,1,2
+2021-04-24_PSV Eindhoven - FC Groningen,0,4
+2021-04-24_SC Heerenveen - PEC Zwolle,0,2
+2021-04-24_Sparta Rotterdam - VVV Venlo,0,0
+2021-04-25_ADO Den Haag - Fortuna Sittard,0,1
+2021-04-25_AFC Ajax - AZ,0,3
+2021-04-25_FC Emmen - Heracles Almelo,0,1
+2021-04-25_FC Twente - FC Utrecht,0,2
+2021-04-25_Feyenoord Rotterdam - Vitesse,0,3
+2021-05-01_FC Utrecht - Willem II Tilburg,0,1
+2021-05-01_Fortuna Sittard - FC Twente,0,3
+2021-05-01_Heracles Almelo - VVV Venlo,1,0
+2021-05-01_RKC Waalwijk - AZ,0,0
+2021-05-01_Vitesse - PEC Zwolle,1,0
+2021-05-02_ADO Den Haag - Feyenoord Rotterdam,0,3
+2021-05-02_AFC Ajax - FC Emmen,0,3
+2021-05-02_FC Groningen - Sparta Rotterdam,1,4
+2021-05-02_PSV Eindhoven - SC Heerenveen,0,0
+2021-05-07_Sparta Rotterdam - Vitesse,0,3
+2021-05-08_AZ - Fortuna Sittard,0,2
+2021-05-08_FC Twente - Heracles Almelo,0,2
+2021-05-08_SC Heerenveen - FC Utrecht,0,1
+2021-05-08_VVV Venlo - RKC Waalwijk,0,0
+2021-05-09_FC Emmen - FC Groningen,0,2
+2021-05-09_Feyenoord Rotterdam - AFC Ajax,1,3
+2021-05-09_PEC Zwolle - ADO Den Haag,1,2
+2021-05-09_Willem II Tilburg - PSV Eindhoven,1,3
+2021-05-13_ADO Den Haag - Willem II Tilburg,0,1
+2021-05-13_AFC Ajax - VVV Venlo,1,2
+2021-05-13_FC Emmen - SC Heerenveen,0,3
+2021-05-13_FC Groningen - AZ,1,4
+2021-05-13_Fortuna Sittard - Vitesse,1,0
+2021-05-13_Heracles Almelo - Feyenoord Rotterdam,0,1
+2021-05-13_PSV Eindhoven - PEC Zwolle,0,3
+2021-05-13_RKC Waalwijk - FC Twente,0,4
+2021-05-13_Sparta Rotterdam - FC Utrecht,0,1
+2021-05-16_AZ - Heracles Almelo,1,4
+2021-05-16_FC Twente - ADO Den Haag,0,1
+2021-05-16_FC Utrecht - PSV Eindhoven,0,0
+2021-05-16_Feyenoord Rotterdam - RKC Waalwijk,0,4
+2021-05-16_PEC Zwolle - FC Groningen,0,4
+2021-05-16_SC Heerenveen - Sparta Rotterdam,0,1
+2021-05-16_VVV Venlo - FC Emmen,0,2
+2021-05-16_Vitesse - AFC Ajax,0,3
+2021-05-16_Willem II Tilburg - Fortuna Sittard,0,1
+2021-05-19_FC Utrecht - FC Groningen,1,0
+2021-05-19_Feyenoord Rotterdam - Sparta Rotterdam,0,2
+2021-05-23_Feyenoord Rotterdam - FC Utrecht,0,4
+2021-08-13_Go Ahead Eagles - SC Heerenveen,1,1
+2021-08-14_AFC Ajax - NEC,0,4
+2021-08-14_Fortuna Sittard - FC Twente,0,0
+2021-08-14_Heracles Almelo - PSV Eindhoven,0,3
+2021-08-14_RKC Waalwijk - AZ,0,4
+2021-08-15_FC Utrecht - Sparta Rotterdam,0,0
+2021-08-15_PEC Zwolle - Vitesse,0,3
+2021-08-15_SC Cambuur Leeuwarden - FC Groningen,0,1
+2021-08-15_Willem II Tilburg - Feyenoord Rotterdam,1,1
+2021-08-20_NEC - PEC Zwolle,0,2
+2021-08-21_FC Groningen - FC Utrecht,0,0
+2021-08-21_PSV Eindhoven - SC Cambuur Leeuwarden,1,3
+2021-08-21_SC Heerenveen - RKC Waalwijk,0,3
+2021-08-21_Sparta Rotterdam - Heracles Almelo,0,0
+2021-08-22_FC Twente - AFC Ajax,0,4
+2021-08-22_Feyenoord Rotterdam - Go Ahead Eagles,0,3
+2021-08-22_Vitesse - Willem II Tilburg,0,2
+2021-08-27_Fortuna Sittard - RKC Waalwijk,0,4
+2021-08-28_Go Ahead Eagles - Sparta Rotterdam,0,2
+2021-08-28_PSV Eindhoven - FC Groningen,0,3
+2021-08-28_SC Cambuur Leeuwarden - FC Twente,0,3
+2021-08-28_Willem II Tilburg - PEC Zwolle,0,3
+2021-08-29_AFC Ajax - Vitesse,0,4
+2021-08-29_FC Utrecht - Feyenoord Rotterdam,1,4
+2021-08-29_Heracles Almelo - NEC,0,0
+2021-08-29_SC Heerenveen - AZ,0,0
+2021-09-11_AZ - PSV Eindhoven,0,4
+2021-09-11_FC Twente - FC Utrecht,0,4
+2021-09-11_PEC Zwolle - AFC Ajax,1,3
+2021-09-11_SC Cambuur Leeuwarden - Go Ahead Eagles,0,4
+2021-09-12_FC Groningen - SC Heerenveen,1,3
+2021-09-12_NEC - Willem II Tilburg,0,2
+2021-09-12_RKC Waalwijk - Vitesse,0,2
+2021-09-12_Sparta Rotterdam - Fortuna Sittard,1,2
+2021-09-17_Sparta Rotterdam - NEC,0,4
+2021-09-18_AFC Ajax - SC Cambuur Leeuwarden,1,0
+2021-09-18_FC Utrecht - RKC Waalwijk,0,0
+2021-09-18_SC Heerenveen - Fortuna Sittard,0,4
+2021-09-18_Willem II Tilburg - FC Groningen,0,3
+2021-09-19_Go Ahead Eagles - PEC Zwolle,0,1
+2021-09-19_Heracles Almelo - AZ,0,0
+2021-09-19_PSV Eindhoven - Feyenoord Rotterdam,0,0
+2021-09-19_Vitesse - FC Twente,1,3
+2021-09-21_Fortuna Sittard - AFC Ajax,0,3
+2021-09-21_RKC Waalwijk - Willem II Tilburg,0,2
+2021-09-22_FC Groningen - Vitesse,0,2
+2021-09-22_Feyenoord Rotterdam - SC Heerenveen,1,0
+2021-09-22_Go Ahead Eagles - PSV Eindhoven,0,0
+2021-09-22_NEC - FC Utrecht,1,4
+2021-09-22_PEC Zwolle - Sparta Rotterdam,0,1
+2021-09-23_FC Twente - AZ,0,4
+2021-09-23_SC Cambuur Leeuwarden - Heracles Almelo,0,3
+2021-09-25_AFC Ajax - FC Groningen,0,1
+2021-09-25_FC Utrecht - PEC Zwolle,0,4
+2021-09-25_Feyenoord Rotterdam - NEC,0,4
+2021-09-25_Vitesse - Fortuna Sittard,0,1
+2021-09-25_Willem II Tilburg - PSV Eindhoven,0,3
+2021-09-26_AZ - Go Ahead Eagles,0,2
+2021-09-26_Heracles Almelo - RKC Waalwijk,0,0
+2021-09-26_SC Heerenveen - FC Twente,0,0
+2021-09-26_Sparta Rotterdam - SC Cambuur Leeuwarden,0,0
+2021-10-01_FC Groningen - FC Twente,1,0
+2021-10-02_Fortuna Sittard - NEC,0,0
+2021-10-02_Heracles Almelo - Willem II Tilburg,0,2
+2021-10-02_PEC Zwolle - SC Heerenveen,1,1
+2021-10-02_RKC Waalwijk - Go Ahead Eagles,0,2
+2021-10-03_AFC Ajax - FC Utrecht,1,2
+2021-10-03_PSV Eindhoven - Sparta Rotterdam,0,4
+2021-10-03_SC Cambuur Leeuwarden - AZ,0,4
+2021-10-03_Vitesse - Feyenoord Rotterdam,0,1
+2021-10-16_Feyenoord Rotterdam - RKC Waalwijk,0,4
+2021-10-16_Fortuna Sittard - SC Cambuur Leeuwarden,0,4
+2021-10-16_Go Ahead Eagles - Heracles Almelo,0,2
+2021-10-16_PSV Eindhoven - PEC Zwolle,1,0
+2021-10-16_SC Heerenveen - AFC Ajax,0,0
+2021-10-17_AZ - FC Utrecht,0,4
+2021-10-17_FC Twente - Willem II Tilburg,0,1
+2021-10-17_NEC - Vitesse,0,0
+2021-10-17_Sparta Rotterdam - FC Groningen,0,3
+2021-10-22_Willem II Tilburg - Fortuna Sittard,0,1
+2021-10-23_FC Utrecht - SC Heerenveen,0,1
+2021-10-23_PEC Zwolle - Heracles Almelo,0,2
+2021-10-23_RKC Waalwijk - Sparta Rotterdam,0,3
+2021-10-24_AFC Ajax - PSV Eindhoven,0,3
+2021-10-24_FC Groningen - AZ,0,1
+2021-10-24_FC Twente - NEC,0,3
+2021-10-24_SC Cambuur Leeuwarden - Feyenoord Rotterdam,0,2
+2021-10-24_Vitesse - Go Ahead Eagles,0,0
+2021-10-30_AZ - PEC Zwolle,0,4
+2021-10-30_Heracles Almelo - AFC Ajax,1,2
+2021-10-30_PSV Eindhoven - FC Twente,1,0
+2021-10-30_SC Heerenveen - Vitesse,0,1
+2021-10-31_FC Utrecht - Willem II Tilburg,0,4
+2021-10-31_Go Ahead Eagles - Fortuna Sittard,0,1
+2021-10-31_NEC - FC Groningen,1,4
+2021-10-31_RKC Waalwijk - SC Cambuur Leeuwarden,0,3
+2021-10-31_Sparta Rotterdam - Feyenoord Rotterdam,0,0
+2021-11-05_FC Twente - Heracles Almelo,0,2
+2021-11-06_NEC - SC Heerenveen,0,0
+2021-11-06_PEC Zwolle - SC Cambuur Leeuwarden,0,0
+2021-11-06_Willem II Tilburg - Sparta Rotterdam,0,0
+2021-11-07_AFC Ajax - Go Ahead Eagles,0,0
+2021-11-07_FC Groningen - RKC Waalwijk,0,2
+2021-11-07_Feyenoord Rotterdam - AZ,0,4
+2021-11-07_Fortuna Sittard - PSV Eindhoven,0,2
+2021-11-07_Vitesse - FC Utrecht,0,0
+2021-11-20_AZ - NEC,0,1
+2021-11-20_Heracles Almelo - Fortuna Sittard,0,4
+2021-11-20_PSV Eindhoven - Vitesse,0,0
+2021-11-20_Sparta Rotterdam - FC Twente,0,2
+2021-11-21_Feyenoord Rotterdam - PEC Zwolle,0,2
+2021-11-21_Go Ahead Eagles - FC Groningen,0,3
+2021-11-21_RKC Waalwijk - AFC Ajax,0,0
+2021-11-21_SC Cambuur Leeuwarden - FC Utrecht,0,0
+2021-11-21_SC Heerenveen - Willem II Tilburg,0,2
+2021-11-26_NEC - SC Cambuur Leeuwarden,0,4
+2021-11-27_Fortuna Sittard - FC Groningen,1,0
+2021-11-27_PEC Zwolle - RKC Waalwijk,0,0
+2021-11-27_Willem II Tilburg - Go Ahead Eagles,0,0
+2021-11-28_FC Twente - Feyenoord Rotterdam,0,0
+2021-11-28_FC Utrecht - Heracles Almelo,0,1
+2021-11-28_SC Heerenveen - PSV Eindhoven,0,0
+2021-11-28_Sparta Rotterdam - AFC Ajax,0,2
+2021-11-28_Vitesse - AZ,1,1
+2021-12-01_Feyenoord Rotterdam - Heracles Almelo,1,3
+2021-12-02_AFC Ajax - Willem II Tilburg,1,1
+2021-12-02_AZ - Fortuna Sittard,0,3
+2021-12-03_FC Groningen - PEC Zwolle,0,0
+2021-12-04_Heracles Almelo - SC Heerenveen,0,2
+2021-12-04_PSV Eindhoven - FC Utrecht,1,1
+2021-12-04_SC Cambuur Leeuwarden - Vitesse,0,0
+2021-12-05_AZ - Sparta Rotterdam,0,4
+2021-12-05_Feyenoord Rotterdam - Fortuna Sittard,0,1
+2021-12-05_Go Ahead Eagles - FC Twente,0,3
+2021-12-05_RKC Waalwijk - NEC,0,0
+2021-12-10_Willem II Tilburg - SC Cambuur Leeuwarden,0,3
+2021-12-11_FC Utrecht - Go Ahead Eagles,0,2
+2021-12-11_PEC Zwolle - Fortuna Sittard,0,2
+2021-12-11_SC Heerenveen - Sparta Rotterdam,0,2
+2021-12-12_AFC Ajax - AZ,0,2
+2021-12-12_FC Groningen - Feyenoord Rotterdam,1,3
+2021-12-12_FC Twente - RKC Waalwijk,0,4
+2021-12-12_NEC - PSV Eindhoven,0,2
+2021-12-12_Vitesse - Heracles Almelo,0,0
+2021-12-18_AZ - Willem II Tilburg,0,3
+2021-12-18_Fortuna Sittard - FC Utrecht,1,0
+2021-12-18_Heracles Almelo - FC Groningen,0,4
+2021-12-18_PEC Zwolle - FC Twente,0,2
+2021-12-18_Sparta Rotterdam - Vitesse,0,3
+2021-12-19_Feyenoord Rotterdam - AFC Ajax,0,3
+2021-12-19_Go Ahead Eagles - NEC,0,3
+2021-12-19_RKC Waalwijk - PSV Eindhoven,0,2
+2021-12-19_SC Cambuur Leeuwarden - SC Heerenveen,0,1
+2021-12-21_AZ - FC Groningen,0,4
+2021-12-21_Vitesse - PEC Zwolle,0,2
+2021-12-22_AFC Ajax - Fortuna Sittard,0,0
+2021-12-22_FC Utrecht - FC Twente,0,2
+2021-12-22_Heracles Almelo - SC Cambuur Leeuwarden,0,4
+2021-12-22_SC Heerenveen - Feyenoord Rotterdam,0,4
+2021-12-22_Willem II Tilburg - NEC,0,2
+2021-12-23_PSV Eindhoven - Go Ahead Eagles,0,2
+2021-12-23_Sparta Rotterdam - RKC Waalwijk,0,2
+2022-01-14_PEC Zwolle - Willem II Tilburg,0,0
+2022-01-15_FC Twente - SC Heerenveen,1,4
+2022-01-15_Feyenoord Rotterdam - Vitesse,1,0
+2022-01-15_Go Ahead Eagles - RKC Waalwijk,0,4
+2022-01-15_NEC - Heracles Almelo,0,1
+2022-01-16_FC Groningen - PSV Eindhoven,0,0
+2022-01-16_FC Utrecht - AFC Ajax,0,4
+2022-01-16_Fortuna Sittard - AZ,0,2
+2022-01-16_SC Cambuur Leeuwarden - Sparta Rotterdam,0,3
+2022-01-22_AZ - SC Cambuur Leeuwarden,0,1
+2022-01-22_SC Heerenveen - PEC Zwolle,0,4
+2022-01-22_Vitesse - FC Groningen,0,0
+2022-01-22_Willem II Tilburg - FC Twente,0,1
+2022-01-23_Heracles Almelo - Go Ahead Eagles,0,0
+2022-01-23_NEC - Feyenoord Rotterdam,0,4
+2022-01-23_PSV Eindhoven - AFC Ajax,0,2
+2022-01-23_RKC Waalwijk - Fortuna Sittard,0,4
+2022-01-23_Sparta Rotterdam - FC Utrecht,0,0
+2022-02-05_FC Twente - Vitesse,0,4
+2022-02-05_FC Utrecht - SC Cambuur Leeuwarden,0,0
+2022-02-05_Fortuna Sittard - SC Heerenveen,0,0
+2022-02-05_PEC Zwolle - NEC,0,3
+2022-02-05_PSV Eindhoven - AZ,1,0
+2022-02-06_AFC Ajax - Heracles Almelo,1,4
+2022-02-06_FC Groningen - Go Ahead Eagles,0,1
+2022-02-06_Feyenoord Rotterdam - Sparta Rotterdam,0,1
+2022-02-06_Willem II Tilburg - RKC Waalwijk,1,3
+2022-02-11_Heracles Almelo - FC Utrecht,1,1
+2022-02-12_FC Groningen - Fortuna Sittard,0,1
+2022-02-12_SC Cambuur Leeuwarden - PEC Zwolle,1,1
+2022-02-12_Vitesse - PSV Eindhoven,0,4
+2022-02-13_AFC Ajax - FC Twente,0,1
+2022-02-13_Go Ahead Eagles - AZ,0,3
+2022-02-13_RKC Waalwijk - Feyenoord Rotterdam,0,1
+2022-02-13_SC Heerenveen - NEC,0,2
+2022-02-13_Sparta Rotterdam - Willem II Tilburg,0,3
+2022-02-19_AZ - Heracles Almelo,1,1
+2022-02-19_NEC - RKC Waalwijk,0,4
+2022-02-19_Willem II Tilburg - AFC Ajax,0,1
+2022-02-20_FC Twente - Go Ahead Eagles,1,2
+2022-02-20_FC Utrecht - Vitesse,0,1
+2022-02-20_Feyenoord Rotterdam - SC Cambuur Leeuwarden,1,0
+2022-02-20_PEC Zwolle - FC Groningen,0,0
+2022-02-20_PSV Eindhoven - SC Heerenveen,0,1
+2022-02-25_RKC Waalwijk - FC Twente,1,2
+2022-02-26_FC Groningen - Willem II Tilburg,0,2
+2022-02-26_Heracles Almelo - PEC Zwolle,0,0
+2022-02-26_SC Cambuur Leeuwarden - Fortuna Sittard,1,3
+2022-02-27_AZ - Feyenoord Rotterdam,1,4
+2022-02-27_Go Ahead Eagles - AFC Ajax,0,1
+2022-02-27_SC Heerenveen - FC Utrecht,1,4
+2022-02-27_Sparta Rotterdam - PSV Eindhoven,0,3
+2022-02-27_Vitesse - NEC,0,1
+2022-03-05_Feyenoord Rotterdam - FC Groningen,0,4
+2022-03-05_Go Ahead Eagles - FC Utrecht,1,0
+2022-03-05_Willem II Tilburg - SC Heerenveen,0,2
+2022-03-06_AFC Ajax - RKC Waalwijk,0,3
+2022-03-06_FC Twente - SC Cambuur Leeuwarden,0,1
+2022-03-06_Fortuna Sittard - PEC Zwolle,1,0
+2022-03-06_NEC - AZ,0,4
+2022-03-06_PSV Eindhoven - Heracles Almelo,0,3
+2022-03-11_SC Cambuur Leeuwarden - AFC Ajax,1,1
+2022-03-12_FC Groningen - NEC,0,4
+2022-03-12_RKC Waalwijk - SC Heerenveen,0,4
+2022-03-12_Sparta Rotterdam - Go Ahead Eagles,0,2
+2022-03-13_AZ - FC Twente,1,3
+2022-03-13_FC Utrecht - PSV Eindhoven,1,1
+2022-03-13_Fortuna Sittard - Willem II Tilburg,0,2
+2022-03-13_Heracles Almelo - Vitesse,0,4
+2022-03-13_PEC Zwolle - Feyenoord Rotterdam,0,2
+2022-03-18_SC Heerenveen - Heracles Almelo,1,0
+2022-03-19_FC Twente - PEC Zwolle,1,0
+2022-03-19_Go Ahead Eagles - SC Cambuur Leeuwarden,1,1
+2022-03-19_NEC - Sparta Rotterdam,0,2
+2022-03-20_AFC Ajax - Feyenoord Rotterdam,0,2
+2022-03-20_FC Utrecht - FC Groningen,0,3
+2022-03-20_PSV Eindhoven - Fortuna Sittard,1,2
+2022-03-20_Vitesse - RKC Waalwijk,1,3
+2022-03-20_Willem II Tilburg - AZ,0,4
+2022-04-02_AZ - Vitesse,1,0
+2022-04-02_FC Groningen - AFC Ajax,0,3
+2022-04-02_FC Twente - PSV Eindhoven,0,4
+2022-04-02_Feyenoord Rotterdam - Willem II Tilburg,0,3
+2022-04-02_RKC Waalwijk - FC Utrecht,0,4
+2022-04-03_Fortuna Sittard - Heracles Almelo,1,2
+2022-04-03_PEC Zwolle - Go Ahead Eagles,0,1
+2022-04-03_SC Cambuur Leeuwarden - NEC,0,2
+2022-04-03_Sparta Rotterdam - SC Heerenveen,0,0
+2022-04-08_Go Ahead Eagles - Willem II Tilburg,1,2
+2022-04-09_AFC Ajax - Sparta Rotterdam,0,2
+2022-04-09_FC Utrecht - Fortuna Sittard,0,4
+2022-04-09_NEC - FC Twente,0,0
+2022-04-10_Heracles Almelo - Feyenoord Rotterdam,0,2
+2022-04-10_PEC Zwolle - AZ,0,1
+2022-04-10_PSV Eindhoven - RKC Waalwijk,0,0
+2022-04-10_SC Heerenveen - FC Groningen,0,0
+2022-04-10_Vitesse - SC Cambuur Leeuwarden,0,3
+2022-04-16_Fortuna Sittard - Sparta Rotterdam,0,4
+2022-04-19_Vitesse - Sparta Rotterdam,1,2
+2022-04-22_FC Twente - Sparta Rotterdam,0,3
+2022-04-23_AZ - SC Heerenveen,0,4
+2022-04-23_NEC - AFC Ajax,1,0
+2022-04-23_RKC Waalwijk - PEC Zwolle,0,1
+2022-04-23_SC Cambuur Leeuwarden - PSV Eindhoven,1,4
+2022-04-24_FC Groningen - Heracles Almelo,0,2
+2022-04-24_Feyenoord Rotterdam - FC Utrecht,1,0
+2022-04-24_Fortuna Sittard - Go Ahead Eagles,0,4
+2022-04-24_Willem II Tilburg - Vitesse,0,2
+2022-04-29_FC Utrecht - NEC,0,3
+2022-04-30_AFC Ajax - PEC Zwolle,0,0
+2022-04-30_Heracles Almelo - FC Twente,0,2
+2022-04-30_Sparta Rotterdam - AZ,0,3
+2022-05-01_Fortuna Sittard - Feyenoord Rotterdam,0,3
+2022-05-01_Go Ahead Eagles - Vitesse,0,3
+2022-05-01_PSV Eindhoven - Willem II Tilburg,0,3
+2022-05-01_RKC Waalwijk - FC Groningen,0,3
+2022-05-01_SC Heerenveen - SC Cambuur Leeuwarden,0,2
+2022-05-06_SC Cambuur Leeuwarden - RKC Waalwijk,1,0
+2022-05-07_FC Groningen - Sparta Rotterdam,1,1
+2022-05-07_FC Twente - Fortuna Sittard,1,2
+2022-05-07_PEC Zwolle - FC Utrecht,0,3
+2022-05-07_Willem II Tilburg - Heracles Almelo,0,4
+2022-05-08_AZ - AFC Ajax,1,0
+2022-05-08_Feyenoord Rotterdam - PSV Eindhoven,0,1
+2022-05-08_NEC - Go Ahead Eagles,0,3
+2022-05-08_Vitesse - SC Heerenveen,0,0
+2022-05-11_AFC Ajax - SC Heerenveen,1,4
+2022-05-11_FC Twente - FC Groningen,0,1
+2022-05-11_FC Utrecht - AZ,0,0
+2022-05-11_Fortuna Sittard - Vitesse,0,4
+2022-05-11_Go Ahead Eagles - Feyenoord Rotterdam,0,0
+2022-05-11_PSV Eindhoven - NEC,0,0
+2022-05-11_RKC Waalwijk - Heracles Almelo,0,3
+2022-05-11_SC Cambuur Leeuwarden - Willem II Tilburg,0,1
+2022-05-11_Sparta Rotterdam - PEC Zwolle,0,4
+2022-05-15_AZ - RKC Waalwijk,0,3
+2022-05-15_FC Groningen - SC Cambuur Leeuwarden,0,3
+2022-05-15_Feyenoord Rotterdam - FC Twente,0,1
+2022-05-15_Heracles Almelo - Sparta Rotterdam,0,4
+2022-05-15_NEC - Fortuna Sittard,0,4
+2022-05-15_PEC Zwolle - PSV Eindhoven,0,0
+2022-05-15_SC Heerenveen - Go Ahead Eagles,0,2
+2022-05-15_Vitesse - AFC Ajax,0,0
+2022-05-15_Willem II Tilburg - FC Utrecht,0,4
+2022-05-19_FC Utrecht - Vitesse,0,2
+2022-05-19_SC Heerenveen - AZ,0,4
+2022-05-22_AZ - SC Heerenveen,0,2
+2022-05-22_Vitesse - FC Utrecht,0,0
+2022-05-26_Vitesse - AZ,1,0
+2022-05-29_AZ - Vitesse,1,3
+2022-08-05_SC Heerenveen - Sparta Rotterdam,0,0
+2022-08-06_Fortuna Sittard - AFC Ajax,0,0
+2022-08-06_PSV Eindhoven - FC Emmen,0,4
+2022-08-06_RKC Waalwijk - FC Utrecht,0,3
+2022-08-06_SC Cambuur Leeuwarden - Excelsior Rotterdam,1,2
+2022-08-07_AZ - Go Ahead Eagles,0,4
+2022-08-07_FC Groningen - FC Volendam,0,1
+2022-08-07_NEC - FC Twente,0,0
+2022-08-07_Vitesse - Feyenoord Rotterdam,0,4
+2022-08-12_Excelsior Rotterdam - Vitesse,0,3
+2022-08-13_FC Emmen - RKC Waalwijk,1,4
+2022-08-13_FC Utrecht - SC Cambuur Leeuwarden,0,1
+2022-08-13_Feyenoord Rotterdam - SC Heerenveen,0,1
+2022-08-13_Go Ahead Eagles - PSV Eindhoven,0,2
+2022-08-14_AFC Ajax - FC Groningen,0,2
+2022-08-14_FC Twente - Fortuna Sittard,0,3
+2022-08-14_FC Volendam - NEC,1,4
+2022-08-14_Sparta Rotterdam - AZ,0,0
+2022-08-20_FC Emmen - FC Utrecht,0,4
+2022-08-20_Fortuna Sittard - SC Cambuur Leeuwarden,0,1
+2022-08-20_Vitesse - SC Heerenveen,0,0
+2022-08-21_FC Groningen - Go Ahead Eagles,0,1
+2022-08-21_RKC Waalwijk - Feyenoord Rotterdam,1,4
+2022-08-21_Sparta Rotterdam - AFC Ajax,0,4
+2022-08-26_NEC - FC Groningen,0,0
+2022-08-27_Feyenoord Rotterdam - FC Emmen,0,1
+2022-08-27_Go Ahead Eagles - Sparta Rotterdam,0,0
+2022-08-27_SC Heerenveen - Fortuna Sittard,0,0
+2022-08-27_Vitesse - RKC Waalwijk,0,0
+2022-08-28_Excelsior Rotterdam - PSV Eindhoven,0,4
+2022-08-28_FC Utrecht - AFC Ajax,0,1
+2022-08-28_FC Volendam - FC Twente,1,3
+2022-08-28_SC Cambuur Leeuwarden - AZ,1,4
+2022-08-31_FC Twente - Excelsior Rotterdam,0,3
+2022-08-31_PSV Eindhoven - FC Volendam,1,3
+2022-09-01_AZ - NEC,0,4
+2022-09-02_Fortuna Sittard - FC Utrecht,0,4
+2022-09-03_AFC Ajax - SC Cambuur Leeuwarden,1,1
+2022-09-03_FC Twente - PSV Eindhoven,0,2
+2022-09-03_Go Ahead Eagles - Feyenoord Rotterdam,0,0
+2022-09-03_Sparta Rotterdam - FC Volendam,1,2
+2022-09-04_FC Emmen - AZ,1,0
+2022-09-04_FC Groningen - Vitesse,0,4
+2022-09-04_RKC Waalwijk - Excelsior Rotterdam,0,4
+2022-09-04_SC Heerenveen - NEC,0,3
+2022-09-09_FC Volendam - Go Ahead Eagles,1,0
+2022-09-10_AFC Ajax - SC Heerenveen,0,2
+2022-09-10_Excelsior Rotterdam - FC Emmen,0,4
+2022-09-10_NEC - Fortuna Sittard,1,1
+2022-09-11_AZ - FC Twente,0,2
+2022-09-11_FC Utrecht - Vitesse,0,4
+2022-09-11_Feyenoord Rotterdam - Sparta Rotterdam,0,3
+2022-09-11_PSV Eindhoven - RKC Waalwijk,0,2
+2022-09-11_SC Cambuur Leeuwarden - FC Groningen,1,4
+2022-09-16_FC Utrecht - NEC,0,0
+2022-09-17_Fortuna Sittard - Excelsior Rotterdam,1,2
+2022-09-17_RKC Waalwijk - SC Cambuur Leeuwarden,1,4
+2022-09-17_Sparta Rotterdam - FC Groningen,1,1
+2022-09-17_Vitesse - FC Volendam,1,3
+2022-09-18_AZ - AFC Ajax,0,3
+2022-09-18_Go Ahead Eagles - FC Emmen,0,3
+2022-09-18_PSV Eindhoven - Feyenoord Rotterdam,1,4
+2022-09-18_SC Heerenveen - FC Twente,0,2
+2022-10-01_AFC Ajax - Go Ahead Eagles,1,4
+2022-10-01_FC Groningen - AZ,0,4
+2022-10-01_FC Twente - Vitesse,1,2
+2022-10-01_SC Cambuur Leeuwarden - PSV Eindhoven,0,2
+2022-10-02_Excelsior Rotterdam - FC Utrecht,0,2
+2022-10-02_FC Emmen - SC Heerenveen,0,3
+2022-10-02_Fortuna Sittard - FC Volendam,0,3
+2022-10-02_NEC - Feyenoord Rotterdam,0,1
+2022-10-02_RKC Waalwijk - Sparta Rotterdam,1,0
+2022-10-07_FC Groningen - RKC Waalwijk,0,1
+2022-10-08_FC Volendam - AFC Ajax,1,2
+2022-10-08_NEC - Excelsior Rotterdam,0,4
+2022-10-08_Sparta Rotterdam - FC Emmen,1,3
+2022-10-09_FC Utrecht - AZ,0,1
+2022-10-09_Feyenoord Rotterdam - FC Twente,0,1
+2022-10-09_Go Ahead Eagles - SC Cambuur Leeuwarden,0,3
+2022-10-09_SC Heerenveen - PSV Eindhoven,1,1
+2022-10-09_Vitesse - Fortuna Sittard,0,2
+2022-10-14_FC Emmen - FC Volendam,0,2
+2022-10-15_Fortuna Sittard - RKC Waalwijk,1,2
+2022-10-15_Go Ahead Eagles - SC Heerenveen,1,4
+2022-10-15_SC Cambuur Leeuwarden - Vitesse,0,0
+2022-10-16_AFC Ajax - Excelsior Rotterdam,0,1
+2022-10-16_AZ - Feyenoord Rotterdam,0,0
+2022-10-16_FC Twente - FC Groningen,0,1
+2022-10-16_PSV Eindhoven - FC Utrecht,1,0
+2022-10-16_Sparta Rotterdam - NEC,0,2
+2022-10-22_Feyenoord Rotterdam - Fortuna Sittard,0,4
+2022-10-22_RKC Waalwijk - AFC Ajax,0,1
+2022-10-22_Vitesse - FC Emmen,0,4
+2022-10-23_Excelsior Rotterdam - AZ,0,4
+2022-10-23_FC Groningen - PSV Eindhoven,0,4
+2022-10-23_FC Utrecht - Sparta Rotterdam,0,3
+2022-10-23_FC Volendam - SC Heerenveen,0,3
+2022-10-23_NEC - Go Ahead Eagles,0,4
+2022-10-23_SC Cambuur Leeuwarden - FC Twente,1,1
+2022-10-29_Go Ahead Eagles - Excelsior Rotterdam,0,4
+2022-10-29_SC Heerenveen - FC Utrecht,1,3
+2022-10-29_Sparta Rotterdam - Fortuna Sittard,0,1
+2022-10-30_AZ - FC Volendam,0,2
+2022-10-30_FC Emmen - FC Groningen,0,3
+2022-10-30_FC Twente - RKC Waalwijk,0,2
+2022-10-30_PSV Eindhoven - NEC,0,4
+2022-11-04_SC Cambuur Leeuwarden - NEC,0,1
+2022-11-05_Excelsior Rotterdam - SC Heerenveen,0,0
+2022-11-05_Fortuna Sittard - FC Emmen,0,1
+2022-11-05_Vitesse - Sparta Rotterdam,0,0
+2022-11-06_AFC Ajax - PSV Eindhoven,0,4
+2022-11-06_FC Twente - Go Ahead Eagles,0,0
+2022-11-06_FC Utrecht - FC Groningen,0,4
+2022-11-06_FC Volendam - Feyenoord Rotterdam,1,2
+2022-11-06_RKC Waalwijk - AZ,0,4
+2022-11-09_AFC Ajax - Vitesse,0,1
+2022-11-10_Feyenoord Rotterdam - SC Cambuur Leeuwarden,0,1
+2022-11-11_Sparta Rotterdam - FC Twente,0,0
+2022-11-12_FC Emmen - AFC Ajax,1,3
+2022-11-12_FC Volendam - FC Utrecht,1,3
+2022-11-12_PSV Eindhoven - AZ,1,0
+2022-11-13_FC Groningen - Fortuna Sittard,0,4
+2022-11-13_Feyenoord Rotterdam - Excelsior Rotterdam,0,3
+2022-11-13_Go Ahead Eagles - Vitesse,0,0
+2022-11-13_NEC - RKC Waalwijk,0,4
+2022-11-13_SC Heerenveen - SC Cambuur Leeuwarden,1,2
+2023-01-06_FC Twente - FC Emmen,0,4
+2023-01-07_AZ - Vitesse,0,3
+2023-01-07_Fortuna Sittard - Go Ahead Eagles,0,1
+2023-01-07_PSV Eindhoven - Sparta Rotterdam,0,2
+2023-01-07_RKC Waalwijk - SC Heerenveen,0,1
+2023-01-08_Excelsior Rotterdam - FC Groningen,0,2
+2023-01-08_FC Utrecht - Feyenoord Rotterdam,0,4
+2023-01-08_NEC - AFC Ajax,0,3
+2023-01-08_SC Cambuur Leeuwarden - FC Volendam,0,4
+2023-01-14_AFC Ajax - FC Twente,0,4
+2023-01-14_FC Volendam - RKC Waalwijk,0,1
+2023-01-14_SC Heerenveen - AZ,0,4
+2023-01-14_Sparta Rotterdam - Excelsior Rotterdam,0,1
+2023-01-15_FC Emmen - SC Cambuur Leeuwarden,1,0
+2023-01-15_FC Groningen - Feyenoord Rotterdam,0,1
+2023-01-15_Fortuna Sittard - PSV Eindhoven,0,1
+2023-01-15_Go Ahead Eagles - FC Utrecht,0,0
+2023-01-15_Vitesse - NEC,0,2
+2023-01-20_Excelsior Rotterdam - FC Volendam,0,1
+2023-01-21_NEC - FC Emmen,0,1
+2023-01-21_PSV Eindhoven - Vitesse,0,1
+2023-01-21_SC Cambuur Leeuwarden - Sparta Rotterdam,0,2
+2023-01-22_AZ - Fortuna Sittard,1,2
+2023-01-22_FC Twente - FC Utrecht,1,2
+2023-01-22_Feyenoord Rotterdam - AFC Ajax,0,0
+2023-01-22_SC Heerenveen - FC Groningen,0,1
+2023-01-24_FC Emmen - PSV Eindhoven,0,4
+2023-01-24_Sparta Rotterdam - RKC Waalwijk,1,2
+2023-01-25_FC Utrecht - Excelsior Rotterdam,0,1
+2023-01-25_Feyenoord Rotterdam - NEC,0,3
+2023-01-25_Fortuna Sittard - SC Heerenveen,1,3
+2023-01-25_Go Ahead Eagles - AZ,0,1
+2023-01-25_Vitesse - FC Twente,0,0
+2023-01-26_AFC Ajax - FC Volendam,0,1
+2023-01-26_FC Groningen - SC Cambuur Leeuwarden,1,3
+2023-01-28_AZ - FC Utrecht,0,4
+2023-01-28_NEC - Sparta Rotterdam,0,1
+2023-01-28_PSV Eindhoven - Go Ahead Eagles,1,1
+2023-01-28_RKC Waalwijk - FC Emmen,0,4
+2023-01-28_SC Heerenveen - Vitesse,0,1
+2023-01-29_Excelsior Rotterdam - AFC Ajax,1,0
+2023-01-29_FC Twente - Feyenoord Rotterdam,0,3
+2023-01-29_FC Volendam - FC Groningen,0,4
+2023-01-29_SC Cambuur Leeuwarden - Fortuna Sittard,0,2
+2023-02-01_RKC Waalwijk - Go Ahead Eagles,0,3
+2023-02-03_Fortuna Sittard - Sparta Rotterdam,0,4
+2023-02-04_Excelsior Rotterdam - RKC Waalwijk,1,0
+2023-02-04_FC Emmen - Vitesse,0,4
+2023-02-04_FC Utrecht - SC Heerenveen,0,3
+2023-02-04_FC Volendam - AZ,0,3
+2023-02-05_FC Groningen - FC Twente,0,0
+2023-02-05_Feyenoord Rotterdam - PSV Eindhoven,0,0
+2023-02-05_Go Ahead Eagles - NEC,0,2
+2023-02-05_SC Cambuur Leeuwarden - AFC Ajax,0,1
+2023-02-10_AZ - Excelsior Rotterdam,0,2
+2023-02-11_FC Emmen - Fortuna Sittard,0,2
+2023-02-11_NEC - SC Cambuur Leeuwarden,0,2
+2023-02-11_PSV Eindhoven - FC Groningen,1,4
+2023-02-12_AFC Ajax - RKC Waalwijk,1,0
+2023-02-12_FC Twente - FC Volendam,0,4
+2023-02-12_SC Heerenveen - Feyenoord Rotterdam,0,4
+2023-02-12_Sparta Rotterdam - Go Ahead Eagles,0,2
+2023-02-12_Vitesse - FC Utrecht,0,1
+2023-02-17_RKC Waalwijk - Fortuna Sittard,0,3
+2023-02-18_FC Groningen - FC Emmen,1,4
+2023-02-18_FC Volendam - Vitesse,0,3
+2023-02-18_Feyenoord Rotterdam - AZ,0,3
+2023-02-19_AFC Ajax - Sparta Rotterdam,1,2
+2023-02-19_Excelsior Rotterdam - NEC,1,4
+2023-02-19_FC Utrecht - PSV Eindhoven,0,0
+2023-02-19_Go Ahead Eagles - FC Twente,0,3
+2023-02-19_SC Cambuur Leeuwarden - SC Heerenveen,1,1
+2023-02-24_Sparta Rotterdam - FC Utrecht,0,1
+2023-02-25_AZ - SC Cambuur Leeuwarden,0,1
+2023-02-25_FC Groningen - Excelsior Rotterdam,0,0
+2023-02-25_NEC - FC Volendam,0,0
+2023-02-25_SC Heerenveen - RKC Waalwijk,1,4
+2023-02-26_FC Emmen - Go Ahead Eagles,1,1
+2023-02-26_Fortuna Sittard - Feyenoord Rotterdam,0,1
+2023-02-26_PSV Eindhoven - FC Twente,0,3
+2023-02-26_Vitesse - AFC Ajax,0,3
+2023-03-03_FC Utrecht - Fortuna Sittard,0,2
+2023-03-03_Vitesse - AZ,0,0
+2023-03-04_FC Twente - SC Heerenveen,0,1
+2023-03-04_FC Volendam - FC Emmen,0,2
+2023-03-04_Feyenoord Rotterdam - FC Groningen,1,4
+2023-03-05_AFC Ajax - NEC,0,0
+2023-03-05_Excelsior Rotterdam - Sparta Rotterdam,1,1
+2023-03-05_RKC Waalwijk - PSV Eindhoven,0,2
+2023-03-05_SC Cambuur Leeuwarden - Go Ahead Eagles,0,4
+2023-03-11_AZ - FC Groningen,0,1
+2023-03-11_FC Emmen - Excelsior Rotterdam,0,0
+2023-03-11_Fortuna Sittard - FC Twente,0,1
+2023-03-11_Sparta Rotterdam - Vitesse,1,4
+2023-03-12_Feyenoord Rotterdam - FC Volendam,1,0
+2023-03-12_NEC - FC Utrecht,0,4
+2023-03-12_PSV Eindhoven - SC Cambuur Leeuwarden,0,0
+2023-03-12_SC Heerenveen - AFC Ajax,0,0
+2023-03-17_FC Volendam - Fortuna Sittard,0,2
+2023-03-18_FC Emmen - Sparta Rotterdam,0,0
+2023-03-18_FC Utrecht - Go Ahead Eagles,0,3
+2023-03-18_RKC Waalwijk - NEC,0,0
+2023-03-19_AFC Ajax - Feyenoord Rotterdam,0,1
+2023-03-19_Excelsior Rotterdam - SC Cambuur Leeuwarden,0,3
+2023-03-19_FC Groningen - SC Heerenveen,0,0
+2023-03-19_FC Twente - AZ,0,1
+2023-03-19_Vitesse - PSV Eindhoven,0,3
+2023-04-01_AZ - SC Heerenveen,0,3
+2023-04-01_Excelsior Rotterdam - FC Twente,1,3
+2023-04-01_NEC - PSV Eindhoven,0,1
+2023-04-01_RKC Waalwijk - Vitesse,0,2
+2023-04-01_SC Cambuur Leeuwarden - FC Emmen,0,0
+2023-04-02_FC Utrecht - FC Volendam,0,1
+2023-04-02_Fortuna Sittard - FC Groningen,0,3
+2023-04-02_Go Ahead Eagles - AFC Ajax,0,1
+2023-04-02_Sparta Rotterdam - Feyenoord Rotterdam,0,0
+2023-04-07_FC Groningen - FC Utrecht,0,1
+2023-04-08_AZ - Sparta Rotterdam,0,3
+2023-04-08_PSV Eindhoven - Excelsior Rotterdam,0,2
+2023-04-08_SC Heerenveen - FC Volendam,0,2
+2023-04-08_Vitesse - Go Ahead Eagles,0,4
+2023-04-09_AFC Ajax - Fortuna Sittard,1,4
+2023-04-09_FC Emmen - NEC,0,2
+2023-04-09_FC Twente - SC Cambuur Leeuwarden,0,0
+2023-04-09_Feyenoord Rotterdam - RKC Waalwijk,0,0
+2023-04-14_Excelsior Rotterdam - Go Ahead Eagles,0,0
+2023-04-15_RKC Waalwijk - FC Groningen,1,4
+2023-04-15_Sparta Rotterdam - SC Heerenveen,0,3
+2023-04-16_AFC Ajax - FC Emmen,0,2
+2023-04-16_FC Utrecht - FC Twente,0,1
+2023-04-16_FC Volendam - PSV Eindhoven,1,4
+2023-04-16_Fortuna Sittard - AZ,1,2
+2023-04-16_NEC - Vitesse,0,4
+2023-04-16_SC Cambuur Leeuwarden - Feyenoord Rotterdam,0,2
+2023-04-19_Go Ahead Eagles - RKC Waalwijk,0,0
+2023-04-21_FC Volendam - SC Cambuur Leeuwarden,0,3
+2023-04-22_SC Heerenveen - FC Emmen,0,0
+2023-04-22_Vitesse - Excelsior Rotterdam,0,4
+2023-04-23_AZ - RKC Waalwijk,0,1
+2023-04-23_FC Twente - Sparta Rotterdam,1,4
+2023-04-23_Feyenoord Rotterdam - FC Utrecht,0,3
+2023-04-23_Go Ahead Eagles - Fortuna Sittard,1,0
+2023-04-23_PSV Eindhoven - AFC Ajax,0,0
+2023-04-25_FC Groningen - NEC,0,2
+2023-05-05_RKC Waalwijk - FC Volendam,0,2
+2023-05-06_AFC Ajax - AZ,0,3
+2023-05-06_NEC - SC Heerenveen,0,1
+2023-05-06_SC Cambuur Leeuwarden - FC Utrecht,0,1
+2023-05-06_Sparta Rotterdam - PSV Eindhoven,0,3
+2023-05-07_Excelsior Rotterdam - Feyenoord Rotterdam,1,1
+2023-05-07_FC Emmen - FC Twente,0,2
+2023-05-07_Fortuna Sittard - Vitesse,1,4
+2023-05-07_Go Ahead Eagles - FC Groningen,0,1
+2023-05-12_FC Twente - NEC,0,1
+2023-05-13_FC Utrecht - RKC Waalwijk,0,2
+2023-05-13_FC Volendam - Sparta Rotterdam,0,2
+2023-05-13_SC Heerenveen - Excelsior Rotterdam,1,2
+2023-05-14_AZ - FC Emmen,0,3
+2023-05-14_Feyenoord Rotterdam - Go Ahead Eagles,0,2
+2023-05-14_PSV Eindhoven - Fortuna Sittard,1,4
+2023-05-14_Vitesse - SC Cambuur Leeuwarden,0,1
+2023-05-16_FC Groningen - AFC Ajax,1,1
+2023-05-21_AFC Ajax - FC Utrecht,0,2
+2023-05-21_Excelsior Rotterdam - Fortuna Sittard,0,3
+2023-05-21_FC Emmen - Feyenoord Rotterdam,0,1
+2023-05-21_Go Ahead Eagles - FC Volendam,0,2
+2023-05-21_NEC - AZ,0,4
+2023-05-21_PSV Eindhoven - SC Heerenveen,0,1
+2023-05-21_RKC Waalwijk - FC Twente,0,0
+2023-05-21_Sparta Rotterdam - SC Cambuur Leeuwarden,0,1
+2023-05-21_Vitesse - FC Groningen,1,0
+2023-05-28_AZ - PSV Eindhoven,0,2
+2023-05-28_FC Groningen - Sparta Rotterdam,0,2
+2023-05-28_FC Twente - AFC Ajax,0,4
+2023-05-28_FC Utrecht - FC Emmen,1,4
+2023-05-28_FC Volendam - Excelsior Rotterdam,0,3
+2023-05-28_Feyenoord Rotterdam - Vitesse,0,3
+2023-05-28_Fortuna Sittard - NEC,0,1
+2023-05-28_SC Cambuur Leeuwarden - RKC Waalwijk,0,1
+2023-05-28_SC Heerenveen - Go Ahead Eagles,0,3
+2023-06-01_FC Utrecht - Sparta Rotterdam,0,1
+2023-06-01_SC Heerenveen - FC Twente,0,0
+2023-06-04_FC Twente - SC Heerenveen,0,2
+2023-06-04_Sparta Rotterdam - FC Utrecht,1,0
+2023-06-08_Sparta Rotterdam - FC Twente,0,4
+2023-06-11_FC Twente - Sparta Rotterdam,0,2
+2023-08-11_FC Volendam - Vitesse,0,4
+2023-08-12_AFC Ajax - Heracles Almelo,0,2
+2023-08-12_PEC Zwolle - Sparta Rotterdam,0,0
+2023-08-12_PSV Eindhoven - FC Utrecht,0,1
+2023-08-12_SC Heerenveen - RKC Waalwijk,0,0
+2023-08-13_AZ - Go Ahead Eagles,1,0
+2023-08-13_Almere City FC - FC Twente,0,4
+2023-08-13_Feyenoord Rotterdam - Fortuna Sittard,0,4
+2023-08-13_NEC - Excelsior Rotterdam,0,4
+2023-08-18_Heracles Almelo - NEC,0,3
+2023-08-19_Excelsior Rotterdam - AFC Ajax,0,2
+2023-08-19_Fortuna Sittard - Almere City FC,0,0
+2023-08-19_Go Ahead Eagles - FC Volendam,0,0
+2023-08-19_Vitesse - PSV Eindhoven,0,2
+2023-08-20_FC Twente - PEC Zwolle,1,0
+2023-08-20_FC Utrecht - SC Heerenveen,0,0
+2023-08-20_RKC Waalwijk - AZ,0,0
+2023-08-20_Sparta Rotterdam - Feyenoord Rotterdam,0,3
+2023-08-26_Excelsior Rotterdam - Fortuna Sittard,0,3
+2023-08-26_NEC - RKC Waalwijk,0,1
+2023-08-27_Feyenoord Rotterdam - Almere City FC,0,2
+2023-08-27_PEC Zwolle - FC Utrecht,0,2
+2023-08-27_SC Heerenveen - Sparta Rotterdam,0,4
+2023-09-01_Sparta Rotterdam - NEC,1,4
+2023-09-02_Almere City FC - PEC Zwolle,1,1
+2023-09-02_Go Ahead Eagles - SC Heerenveen,1,3
+2023-09-02_Heracles Almelo - Excelsior Rotterdam,0,2
+2023-09-02_RKC Waalwijk - PSV Eindhoven,0,3
+2023-09-03_FC Utrecht - Feyenoord Rotterdam,0,2
+2023-09-03_FC Volendam - FC Twente,0,2
+2023-09-03_Fortuna Sittard - AFC Ajax,0,0
+2023-09-03_Vitesse - AZ,0,4
+2023-09-16_Feyenoord Rotterdam - SC Heerenveen,1,1
+2023-09-16_Fortuna Sittard - FC Volendam,0,3
+2023-09-16_Heracles Almelo - FC Utrecht,0,1
+2023-09-16_PSV Eindhoven - NEC,0,4
+2023-09-16_Vitesse - RKC Waalwijk,0,1
+2023-09-17_AZ - Sparta Rotterdam,0,4
+2023-09-17_Excelsior Rotterdam - Almere City FC,0,3
+2023-09-17_FC Twente - AFC Ajax,1,2
+2023-09-17_PEC Zwolle - Go Ahead Eagles,1,2
+2023-09-22_Go Ahead Eagles - Fortuna Sittard,0,0
+2023-09-23_Almere City FC - PSV Eindhoven,0,2
+2023-09-23_FC Volendam - Heracles Almelo,0,4
+2023-09-23_NEC - FC Utrecht,0,4
+2023-09-23_SC Heerenveen - Excelsior Rotterdam,0,1
+2023-09-24_PEC Zwolle - AZ,0,2
+2023-09-24_RKC Waalwijk - FC Twente,0,4
+2023-09-24_Sparta Rotterdam - Vitesse,0,1
+2023-09-27_AFC Ajax - Feyenoord Rotterdam,0,2
+2023-09-27_FC Twente - Vitesse,0,4
+2023-09-27_PSV Eindhoven - Go Ahead Eagles,0,2
+2023-09-28_AZ - Heracles Almelo,0,1
+2023-09-30_FC Twente - SC Heerenveen,0,2
+2023-09-30_FC Utrecht - Almere City FC,0,0
+2023-09-30_Feyenoord Rotterdam - Go Ahead Eagles,0,0
+2023-09-30_PSV Eindhoven - FC Volendam,1,1
+2023-10-01_AZ - Fortuna Sittard,0,1
+2023-10-01_Excelsior Rotterdam - Sparta Rotterdam,0,1
+2023-10-01_Heracles Almelo - PEC Zwolle,1,4
+2023-10-01_NEC - Vitesse,0,0
+2023-10-06_FC Volendam - FC Utrecht,0,3
+2023-10-07_Almere City FC - RKC Waalwijk,0,0
+2023-10-07_Go Ahead Eagles - Heracles Almelo,0,3
+2023-10-07_SC Heerenveen - NEC,0,1
+2023-10-07_Vitesse - Excelsior Rotterdam,0,1
+2023-10-08_AFC Ajax - AZ,1,1
+2023-10-08_Fortuna Sittard - FC Twente,0,3
+2023-10-08_PEC Zwolle - Feyenoord Rotterdam,0,4
+2023-10-08_Sparta Rotterdam - PSV Eindhoven,0,3
+2023-10-21_AZ - SC Heerenveen,1,3
+2023-10-21_Feyenoord Rotterdam - Vitesse,0,2
+2023-10-21_NEC - Almere City FC,0,4
+2023-10-21_PSV Eindhoven - Fortuna Sittard,0,0
+2023-10-21_RKC Waalwijk - FC Volendam,0,4
+2023-10-22_Excelsior Rotterdam - PEC Zwolle,0,2
+2023-10-22_FC Utrecht - AFC Ajax,0,4
+2023-10-22_Go Ahead Eagles - Sparta Rotterdam,0,2
+2023-10-22_Heracles Almelo - FC Twente,0,4
+2023-10-27_Vitesse - PEC Zwolle,1,4
+2023-10-28_Almere City FC - Go Ahead Eagles,0,1
+2023-10-28_Fortuna Sittard - FC Utrecht,0,1
+2023-10-28_SC Heerenveen - Heracles Almelo,1,1
+2023-10-28_Sparta Rotterdam - RKC Waalwijk,0,2
+2023-10-29_FC Twente - Feyenoord Rotterdam,0,0
+2023-10-29_FC Volendam - Excelsior Rotterdam,0,1
+2023-10-29_PSV Eindhoven - AFC Ajax,0,3
+2023-11-02_AFC Ajax - FC Volendam,1,2
+2023-11-04_Excelsior Rotterdam - AZ,0,4
+2023-11-04_Go Ahead Eagles - Vitesse,0,4
+2023-11-04_Heracles Almelo - PSV Eindhoven,0,4
+2023-11-04_RKC Waalwijk - Feyenoord Rotterdam,0,1
+2023-11-05_AFC Ajax - SC Heerenveen,1,2
+2023-11-05_FC Utrecht - FC Twente,0,3
+2023-11-05_NEC - FC Volendam,0,4
+2023-11-05_PEC Zwolle - Fortuna Sittard,0,4
+2023-11-05_Sparta Rotterdam - Almere City FC,0,2
+2023-11-10_Fortuna Sittard - Heracles Almelo,1,2
+2023-11-11_FC Twente - NEC,1,1
+2023-11-11_RKC Waalwijk - Go Ahead Eagles,0,3
+2023-11-11_Vitesse - SC Heerenveen,0,3
+2023-11-12_Almere City FC - AFC Ajax,1,0
+2023-11-12_FC Utrecht - Excelsior Rotterdam,0,3
+2023-11-12_FC Volendam - Sparta Rotterdam,0,0
+2023-11-12_Feyenoord Rotterdam - AZ,0,1
+2023-11-12_PSV Eindhoven - PEC Zwolle,0,0
+2023-11-25_AFC Ajax - Vitesse,0,1
+2023-11-25_Excelsior Rotterdam - Feyenoord Rotterdam,0,3
+2023-11-25_FC Twente - PSV Eindhoven,0,2
+2023-11-25_PEC Zwolle - RKC Waalwijk,0,4
+2023-11-25_SC Heerenveen - Fortuna Sittard,0,0
+2023-11-26_AZ - FC Volendam,0,1
+2023-11-26_Almere City FC - Heracles Almelo,0,1
+2023-11-26_NEC - Go Ahead Eagles,0,4
+2023-11-26_Sparta Rotterdam - FC Utrecht,1,0
+2023-12-01_SC Heerenveen - Almere City FC,0,4
+2023-12-02_FC Volendam - PEC Zwolle,0,2
+2023-12-02_Fortuna Sittard - Vitesse,0,3
+2023-12-02_Heracles Almelo - Sparta Rotterdam,0,0
+2023-12-02_RKC Waalwijk - Excelsior Rotterdam,0,3
+2023-12-03_FC Utrecht - AZ,0,0
+2023-12-03_Feyenoord Rotterdam - PSV Eindhoven,0,1
+2023-12-03_Go Ahead Eagles - FC Twente,0,0
+2023-12-03_NEC - AFC Ajax,0,2
+2023-12-06_AZ - NEC,0,0
+2023-12-06_RKC Waalwijk - AFC Ajax,0,1
+2023-12-07_Feyenoord Rotterdam - FC Volendam,0,3
+2023-12-07_PSV Eindhoven - SC Heerenveen,0,4
+2023-12-08_FC Twente - Excelsior Rotterdam,1,0
+2023-12-09_AFC Ajax - Sparta Rotterdam,1,0
+2023-12-09_AZ - Almere City FC,0,3
+2023-12-09_PEC Zwolle - NEC,0,4
+2023-12-10_Fortuna Sittard - RKC Waalwijk,0,4
+2023-12-10_Go Ahead Eagles - FC Utrecht,1,0
+2023-12-10_Vitesse - Heracles Almelo,0,2
+2023-12-15_NEC - Fortuna Sittard,0,2
+2023-12-16_Excelsior Rotterdam - Go Ahead Eagles,0,0
+2023-12-16_FC Utrecht - RKC Waalwijk,1,3
+2023-12-16_SC Heerenveen - FC Volendam,0,4
+2023-12-17_AFC Ajax - PEC Zwolle,0,4
+2023-12-17_AZ - PSV Eindhoven,0,2
+2023-12-17_Almere City FC - Vitesse,0,3
+2023-12-17_Heracles Almelo - Feyenoord Rotterdam,0,4
+2023-12-17_Sparta Rotterdam - FC Twente,1,3
+2024-01-12_RKC Waalwijk - Heracles Almelo,0,4
+2024-01-13_FC Twente - AZ,1,0
+2024-01-13_Fortuna Sittard - Sparta Rotterdam,0,4
+2024-01-13_PEC Zwolle - SC Heerenveen,0,4
+2024-01-13_PSV Eindhoven - Excelsior Rotterdam,1,0
+2024-01-14_FC Volendam - Almere City FC,0,3
+2024-01-14_Feyenoord Rotterdam - NEC,0,3
+2024-01-14_Go Ahead Eagles - AFC Ajax,0,4
+2024-01-14_Vitesse - FC Utrecht,1,2
+2024-01-19_Excelsior Rotterdam - SC Heerenveen,1,4
+2024-01-20_AZ - PEC Zwolle,0,0
+2024-01-20_Heracles Almelo - FC Volendam,1,4
+2024-01-20_NEC - FC Twente,0,0
+2024-01-21_AFC Ajax - RKC Waalwijk,1,4
+2024-01-21_FC Utrecht - PSV Eindhoven,0,4
+2024-01-21_Sparta Rotterdam - Go Ahead Eagles,0,3
+2024-01-21_Vitesse - Feyenoord Rotterdam,0,4
+2024-01-24_Almere City FC - Fortuna Sittard,0,4
+2024-01-26_PEC Zwolle - Vitesse,0,4
+2024-01-27_Excelsior Rotterdam - FC Utrecht,1,0
+2024-01-27_Heracles Almelo - AFC Ajax,0,4
+2024-01-27_PSV Eindhoven - Almere City FC,0,0
+2024-01-27_RKC Waalwijk - Sparta Rotterdam,0,4
+2024-01-28_FC Volendam - Fortuna Sittard,0,0
+2024-01-28_Feyenoord Rotterdam - FC Twente,1,4
+2024-01-28_Go Ahead Eagles - NEC,0,0
+2024-01-28_SC Heerenveen - AZ,0,2
+2024-02-02_Almere City FC - Excelsior Rotterdam,0,0
+2024-02-03_AFC Ajax - PSV Eindhoven,0,3
+2024-02-03_FC Twente - RKC Waalwijk,0,1
+2024-02-03_Fortuna Sittard - SC Heerenveen,1,4
+2024-02-03_NEC - Heracles Almelo,0,3
+2024-02-04_AZ - Feyenoord Rotterdam,0,1
+2024-02-04_FC Utrecht - FC Volendam,0,4
+2024-02-04_Sparta Rotterdam - PEC Zwolle,0,3
+2024-02-04_Vitesse - Go Ahead Eagles,0,0
+2024-02-09_RKC Waalwijk - NEC,0,2
+2024-02-10_Almere City FC - AZ,0,1
+2024-02-10_Excelsior Rotterdam - FC Twente,0,0
+2024-02-10_Heracles Almelo - Vitesse,0,2
+2024-02-11_FC Utrecht - Fortuna Sittard,0,4
+2024-02-11_FC Volendam - PSV Eindhoven,0,3
+2024-02-11_Feyenoord Rotterdam - Sparta Rotterdam,0,2
+2024-02-11_Go Ahead Eagles - PEC Zwolle,0,3
+2024-02-11_SC Heerenveen - AFC Ajax,0,0
+2024-02-16_PSV Eindhoven - Heracles Almelo,0,3
+2024-02-17_Fortuna Sittard - AZ,0,2
+2024-02-17_PEC Zwolle - Almere City FC,0,1
+2024-02-17_SC Heerenveen - Go Ahead Eagles,0,4
+2024-02-17_Sparta Rotterdam - Excelsior Rotterdam,0,4
+2024-02-18_AFC Ajax - NEC,0,1
+2024-02-18_FC Twente - FC Utrecht,0,1
+2024-02-18_Feyenoord Rotterdam - RKC Waalwijk,1,1
+2024-02-18_Vitesse - FC Volendam,1,1
+2024-02-23_FC Utrecht - Heracles Almelo,0,0
+2024-02-24_NEC - Sparta Rotterdam,1,2
+2024-02-24_PEC Zwolle - PSV Eindhoven,0,3
+2024-02-24_RKC Waalwijk - Fortuna Sittard,1,0
+2024-02-25_AZ - AFC Ajax,0,3
+2024-02-25_Almere City FC - Feyenoord Rotterdam,0,3
+2024-02-25_Excelsior Rotterdam - Vitesse,0,3
+2024-02-25_FC Twente - Go Ahead Eagles,0,4
+2024-02-25_FC Volendam - SC Heerenveen,0,4
+2024-03-01_FC Volendam - NEC,0,1
+2024-03-02_Go Ahead Eagles - RKC Waalwijk,0,3
+2024-03-02_Sparta Rotterdam - AZ,0,4
+2024-03-02_Vitesse - FC Twente,0,4
+2024-03-03_AFC Ajax - FC Utrecht,0,2
+2024-03-03_Fortuna Sittard - Excelsior Rotterdam,1,4
+2024-03-03_Heracles Almelo - Almere City FC,0,1
+2024-03-03_PSV Eindhoven - Feyenoord Rotterdam,0,4
+2024-03-03_SC Heerenveen - PEC Zwolle,0,4
+2024-03-08_Go Ahead Eagles - PSV Eindhoven,1,4
+2024-03-09_Almere City FC - FC Utrecht,0,4
+2024-03-09_FC Twente - Sparta Rotterdam,0,1
+2024-03-09_RKC Waalwijk - Vitesse,0,1
+2024-03-10_AFC Ajax - Fortuna Sittard,1,2
+2024-03-10_AZ - Excelsior Rotterdam,0,2
+2024-03-10_Feyenoord Rotterdam - Heracles Almelo,0,2
+2024-03-10_NEC - SC Heerenveen,0,4
+2024-03-10_PEC Zwolle - FC Volendam,0,0
+2024-03-15_Heracles Almelo - Go Ahead Eagles,0,1
+2024-03-16_Excelsior Rotterdam - RKC Waalwijk,0,3
+2024-03-16_Fortuna Sittard - PEC Zwolle,0,2
+2024-03-16_Vitesse - Almere City FC,0,2
+2024-03-17_FC Utrecht - NEC,0,4
+2024-03-17_FC Volendam - AZ,0,1
+2024-03-17_PSV Eindhoven - FC Twente,0,4
+2024-03-17_SC Heerenveen - Feyenoord Rotterdam,0,3
+2024-03-17_Sparta Rotterdam - AFC Ajax,0,4
+2024-03-30_AZ - Vitesse,0,4
+2024-03-30_Go Ahead Eagles - Excelsior Rotterdam,0,4
+2024-03-30_NEC - PSV Eindhoven,1,4
+2024-03-30_RKC Waalwijk - SC Heerenveen,0,4
+2024-03-30_Sparta Rotterdam - Fortuna Sittard,0,1
+2024-03-31_Almere City FC - FC Volendam,0,3
+2024-03-31_FC Twente - Heracles Almelo,0,3
+2024-03-31_Feyenoord Rotterdam - FC Utrecht,0,0
+2024-03-31_PEC Zwolle - AFC Ajax,0,1
+2024-04-02_Excelsior Rotterdam - PSV Eindhoven,0,2
+2024-04-02_Fortuna Sittard - NEC,0,3
+2024-04-02_Vitesse - Sparta Rotterdam,1,3
+2024-04-03_FC Utrecht - PEC Zwolle,0,0
+2024-04-03_Heracles Almelo - AZ,0,0
+2024-04-03_SC Heerenveen - FC Twente,0,1
+2024-04-04_AFC Ajax - Go Ahead Eagles,1,0
+2024-04-04_FC Volendam - Feyenoord Rotterdam,0,0
+2024-04-04_RKC Waalwijk - Almere City FC,1,2
+2024-04-06_FC Twente - Fortuna Sittard,1,2
+2024-04-06_PEC Zwolle - Excelsior Rotterdam,1,3
+2024-04-06_PSV Eindhoven - AZ,1,0
+2024-04-06_Sparta Rotterdam - Heracles Almelo,0,3
+2024-04-07_FC Volendam - RKC Waalwijk,0,2
+2024-04-07_Feyenoord Rotterdam - AFC Ajax,0,3
+2024-04-07_Go Ahead Eagles - Almere City FC,0,4
+2024-04-07_SC Heerenveen - FC Utrecht,0,2
+2024-04-07_Vitesse - NEC,1,2
+2024-04-12_Excelsior Rotterdam - FC Volendam,1,4
+2024-04-13_AZ - RKC Waalwijk,1,4
+2024-04-13_Almere City FC - Sparta Rotterdam,1,3
+2024-04-13_PSV Eindhoven - Vitesse,0,1
+2024-04-14_AFC Ajax - FC Twente,0,4
+2024-04-14_FC Utrecht - Go Ahead Eagles,0,2
+2024-04-14_Fortuna Sittard - Feyenoord Rotterdam,0,1
+2024-04-14_Heracles Almelo - SC Heerenveen,1,2
+2024-04-14_NEC - PEC Zwolle,0,4
+2024-04-24_AFC Ajax - Excelsior Rotterdam,0,2
+2024-04-24_FC Twente - Almere City FC,0,3
+2024-04-25_Go Ahead Eagles - Feyenoord Rotterdam,1,4
+2024-04-25_SC Heerenveen - PSV Eindhoven,1,4
+2024-04-28_NEC - AZ,0,4
+2024-04-28_PEC Zwolle - Heracles Almelo,0,4
+2024-04-28_RKC Waalwijk - FC Utrecht,0,2
+2024-04-28_Sparta Rotterdam - FC Volendam,0,3
+2024-04-28_Vitesse - Fortuna Sittard,1,2
+2024-05-03_Almere City FC - SC Heerenveen,1,4
+2024-05-03_Fortuna Sittard - Go Ahead Eagles,1,0
+2024-05-05_AZ - FC Twente,0,4
+2024-05-05_FC Utrecht - Vitesse,0,0
+2024-05-05_FC Volendam - AFC Ajax,0,3
+2024-05-05_Feyenoord Rotterdam - PEC Zwolle,1,1
+2024-05-05_Heracles Almelo - RKC Waalwijk,0,3
+2024-05-05_PSV Eindhoven - Sparta Rotterdam,0,2
+2024-05-06_Excelsior Rotterdam - NEC,0,1
+2024-05-12_AFC Ajax - Almere City FC,1,2
+2024-05-12_Excelsior Rotterdam - Heracles Almelo,0,2
+2024-05-12_FC Twente - FC Volendam,0,4
+2024-05-12_FC Utrecht - Sparta Rotterdam,1,3
+2024-05-12_Fortuna Sittard - PSV Eindhoven,1,3
+2024-05-12_Go Ahead Eagles - AZ,0,0
+2024-05-12_NEC - Feyenoord Rotterdam,1,0
+2024-05-12_RKC Waalwijk - PEC Zwolle,0,2
+2024-05-12_SC Heerenveen - Vitesse,0,4
+2024-05-19_AZ - FC Utrecht,0,1
+2024-05-19_Almere City FC - NEC,0,4
+2024-05-19_FC Volendam - Go Ahead Eagles,0,1
+2024-05-19_Feyenoord Rotterdam - Excelsior Rotterdam,0,3
+2024-05-19_Heracles Almelo - Fortuna Sittard,0,4
+2024-05-19_PEC Zwolle - FC Twente,0,2
+2024-05-19_PSV Eindhoven - RKC Waalwijk,0,0
+2024-05-19_Sparta Rotterdam - SC Heerenveen,0,0
+2024-05-19_Vitesse - AFC Ajax,0,1
+2024-05-23_FC Utrecht - Sparta Rotterdam,1,3
+2024-05-23_NEC - Go Ahead Eagles,1,4
+2024-05-26_FC Utrecht - Go Ahead Eagles,0,1
+2024-08-09_FC Groningen - NAC Breda,0,1
+2024-08-10_Almere City FC - AZ,0,4
+2024-08-10_Feyenoord Rotterdam - Willem II Tilburg,0,0
+2024-08-10_NEC - FC Twente,1,4
+2024-08-10_PSV Eindhoven - RKC Waalwijk,1,2
+2024-08-11_AFC Ajax - SC Heerenveen,0,1
+2024-08-11_FC Utrecht - PEC Zwolle,0,1
+2024-08-11_Go Ahead Eagles - Fortuna Sittard,0,1
+2024-08-11_Sparta Rotterdam - Heracles Almelo,1,1
+2024-08-16_Fortuna Sittard - Almere City FC,0,2
+2024-08-17_AZ - NEC,1,2
+2024-08-17_FC Twente - Sparta Rotterdam,0,2
+2024-08-17_RKC Waalwijk - FC Groningen,0,1
+2024-08-17_SC Heerenveen - FC Utrecht,0,1
+2024-08-18_Heracles Almelo - PSV Eindhoven,0,1
+2024-08-18_NAC Breda - AFC Ajax,0,0
+2024-08-18_PEC Zwolle - Feyenoord Rotterdam,1,1
+2024-08-18_Willem II Tilburg - Go Ahead Eagles,1,3
+2024-08-24_Almere City FC - PSV Eindhoven,0,0
+2024-08-24_NAC Breda - FC Utrecht,0,2
+2024-08-24_NEC - PEC Zwolle,0,4
+2024-08-25_FC Groningen - AZ,0,1
+2024-08-25_Go Ahead Eagles - RKC Waalwijk,0,2
+2024-08-25_Heracles Almelo - Willem II Tilburg,1,2
+2024-08-25_Sparta Rotterdam - Feyenoord Rotterdam,0,2
+2024-08-30_RKC Waalwijk - AZ,0,4
+2024-08-31_Almere City FC - FC Groningen,0,2
+2024-08-31_Fortuna Sittard - NEC,0,1
+2024-08-31_SC Heerenveen - NAC Breda,0,0
+2024-08-31_Willem II Tilburg - Sparta Rotterdam,0,2
+2024-09-01_FC Utrecht - FC Twente,0,1
+2024-09-01_PEC Zwolle - Heracles Almelo,0,3
+2024-09-01_PSV Eindhoven - Go Ahead Eagles,1,2
+2024-09-14_AZ - SC Heerenveen,1,1
+2024-09-14_FC Groningen - Feyenoord Rotterdam,0,3
+2024-09-14_FC Twente - PEC Zwolle,0,3
+2024-09-14_NAC Breda - Fortuna Sittard,0,2
+2024-09-14_PSV Eindhoven - NEC,0,4
+2024-09-15_Heracles Almelo - Almere City FC,0,4
+2024-09-15_Sparta Rotterdam - Go Ahead Eagles,0,4
+2024-09-15_Willem II Tilburg - RKC Waalwijk,0,2
+2024-09-17_FC Twente - SC Heerenveen,0,4
+2024-09-18_AFC Ajax - Fortuna Sittard,0,0
+2024-09-20_PEC Zwolle - AZ,1,4
+2024-09-21_FC Utrecht - Willem II Tilburg,1,2
+2024-09-21_Go Ahead Eagles - AFC Ajax,0,0
+2024-09-21_NEC - Heracles Almelo,0,4
+2024-09-21_RKC Waalwijk - Sparta Rotterdam,0,1
+2024-09-22_Almere City FC - FC Twente,0,0
+2024-09-22_Feyenoord Rotterdam - NAC Breda,0,1
+2024-09-22_Fortuna Sittard - PSV Eindhoven,0,2
+2024-09-22_SC Heerenveen - FC Groningen,1,3
+2024-09-27_Heracles Almelo - SC Heerenveen,1,0
+2024-09-28_NEC - Feyenoord Rotterdam,0,2
+2024-09-28_Sparta Rotterdam - Fortuna Sittard,0,2
+2024-09-28_Willem II Tilburg - PSV Eindhoven,0,4
+2024-09-29_AZ - FC Utrecht,0,2
+2024-09-29_FC Groningen - Go Ahead Eagles,0,0
+2024-09-29_FC Twente - NAC Breda,1,4
+2024-09-29_PEC Zwolle - Almere City FC,0,2
+2024-09-29_RKC Waalwijk - AFC Ajax,0,2
+2024-10-04_Almere City FC - Willem II Tilburg,0,2
+2024-10-05_FC Utrecht - RKC Waalwijk,0,1
+2024-10-05_NAC Breda - NEC,1,2
+2024-10-05_PSV Eindhoven - Sparta Rotterdam,0,4
+2024-10-06_AFC Ajax - FC Groningen,0,0
+2024-10-06_Feyenoord Rotterdam - FC Twente,0,0
+2024-10-06_Fortuna Sittard - AZ,0,3
+2024-10-06_Go Ahead Eagles - Heracles Almelo,0,4
+2024-10-06_SC Heerenveen - PEC Zwolle,0,3
+2024-10-19_AZ - PSV Eindhoven,0,2
+2024-10-19_Go Ahead Eagles - Feyenoord Rotterdam,0,1
+2024-10-19_NEC - SC Heerenveen,0,0
+2024-10-19_RKC Waalwijk - FC Twente,1,1
+2024-10-19_Sparta Rotterdam - Almere City FC,0,4
+2024-10-20_FC Groningen - FC Utrecht,1,1
+2024-10-20_Heracles Almelo - AFC Ajax,0,0
+2024-10-20_PEC Zwolle - NAC Breda,1,1
+2024-10-20_Willem II Tilburg - Fortuna Sittard,0,0
+2024-10-25_Almere City FC - NEC,1,3
+2024-10-26_Fortuna Sittard - FC Groningen,0,3
+2024-10-26_NAC Breda - RKC Waalwijk,0,3
+2024-10-26_PSV Eindhoven - PEC Zwolle,0,0
+2024-10-26_SC Heerenveen - Sparta Rotterdam,0,2
+2024-10-27_AFC Ajax - Willem II Tilburg,0,1
+2024-10-27_AZ - Go Ahead Eagles,0,0
+2024-10-27_FC Twente - Heracles Almelo,0,1
+2024-10-27_FC Utrecht - Feyenoord Rotterdam,0,3
+2024-10-30_Feyenoord Rotterdam - AFC Ajax,0,2
+2024-11-02_AFC Ajax - PSV Eindhoven,0,2
+2024-11-02_Feyenoord Rotterdam - AZ,0,3
+2024-11-02_Fortuna Sittard - SC Heerenveen,0,2
+2024-11-02_Heracles Almelo - NAC Breda,0,0
+2024-11-02_Willem II Tilburg - FC Twente,0,2
+2024-11-03_Go Ahead Eagles - PEC Zwolle,0,4
+2024-11-03_NEC - FC Groningen,0,2
+2024-11-03_RKC Waalwijk - Almere City FC,0,1
+2024-11-03_Sparta Rotterdam - FC Utrecht,0,2
+2024-11-08_FC Utrecht - Heracles Almelo,0,3
+2024-11-09_FC Groningen - Sparta Rotterdam,0,2
+2024-11-09_NAC Breda - PSV Eindhoven,0,0
+2024-11-09_PEC Zwolle - Fortuna Sittard,0,3
+2024-11-09_RKC Waalwijk - NEC,0,0
+2024-11-10_AZ - Willem II Tilburg,0,3
+2024-11-10_Almere City FC - Feyenoord Rotterdam,0,0
+2024-11-10_FC Twente - AFC Ajax,0,4
+2024-11-10_SC Heerenveen - Go Ahead Eagles,1,4
+2024-11-23_Feyenoord Rotterdam - SC Heerenveen,0,4
+2024-11-23_Fortuna Sittard - FC Twente,1,4
+2024-11-23_Go Ahead Eagles - Almere City FC,0,1
+2024-11-23_Heracles Almelo - RKC Waalwijk,1,2
+2024-11-23_PSV Eindhoven - FC Groningen,1,1
+2024-11-24_AFC Ajax - PEC Zwolle,0,0
+2024-11-24_NEC - FC Utrecht,0,2
+2024-11-24_Sparta Rotterdam - AZ,1,3
+2024-11-24_Willem II Tilburg - NAC Breda,0,2
+2024-11-29_SC Heerenveen - RKC Waalwijk,1,0
+2024-11-30_FC Groningen - Willem II Tilburg,1,3
+2024-11-30_Feyenoord Rotterdam - Fortuna Sittard,0,1
+2024-11-30_NAC Breda - Almere City FC,0,4
+2024-11-30_PEC Zwolle - Sparta Rotterdam,0,3
+2024-12-01_AZ - Heracles Almelo,0,4
+2024-12-01_FC Twente - Go Ahead Eagles,0,2
+2024-12-01_FC Utrecht - PSV Eindhoven,0,4
+2024-12-01_NEC - AFC Ajax,0,2
+2024-12-04_AFC Ajax - FC Utrecht,1,2
+2024-12-06_PSV Eindhoven - FC Twente,0,0
+2024-12-07_Go Ahead Eagles - NEC,0,3
+2024-12-07_Heracles Almelo - Fortuna Sittard,0,2
+2024-12-07_RKC Waalwijk - Feyenoord Rotterdam,0,4
+2024-12-07_Sparta Rotterdam - NAC Breda,0,0
+2024-12-08_AZ - AFC Ajax,0,0
+2024-12-08_Almere City FC - FC Utrecht,0,4
+2024-12-08_FC Groningen - PEC Zwolle,0,4
+2024-12-08_Willem II Tilburg - SC Heerenveen,0,4
+2024-12-13_PEC Zwolle - Willem II Tilburg,0,1
+2024-12-14_Feyenoord Rotterdam - Heracles Almelo,0,0
+2024-12-14_Fortuna Sittard - RKC Waalwijk,0,4
+2024-12-14_SC Heerenveen - PSV Eindhoven,0,0
+2024-12-15_AFC Ajax - Almere City FC,0,0
+2024-12-15_FC Twente - FC Groningen,0,2
+2024-12-15_FC Utrecht - Go Ahead Eagles,0,2
+2024-12-15_NAC Breda - AZ,0,1
+2024-12-15_NEC - Sparta Rotterdam,0,1
+2024-12-20_RKC Waalwijk - PEC Zwolle,0,0
+2024-12-21_AZ - FC Twente,0,0
+2024-12-21_Almere City FC - SC Heerenveen,0,2
+2024-12-21_Go Ahead Eagles - NAC Breda,0,0
+2024-12-22_FC Utrecht - Fortuna Sittard,0,4
+2024-12-22_PSV Eindhoven - Feyenoord Rotterdam,0,3
+2024-12-22_Sparta Rotterdam - AFC Ajax,0,2
+2024-12-22_Willem II Tilburg - NEC,0,4
+2025-01-10_Fortuna Sittard - Go Ahead Eagles,0,4
+2025-01-11_AFC Ajax - RKC Waalwijk,0,0
+2025-01-11_Heracles Almelo - Sparta Rotterdam,0,3
+2025-01-11_PEC Zwolle - NEC,0,3
+2025-01-11_PSV Eindhoven - AZ,0,3
+2025-01-12_FC Groningen - Almere City FC,0,1
+2025-01-12_FC Twente - Willem II Tilburg,0,4
+2025-01-12_Feyenoord Rotterdam - FC Utrecht,0,0
+2025-01-12_NAC Breda - SC Heerenveen,0,0
+2025-01-18_FC Utrecht - AZ,0,0
+2025-01-18_Go Ahead Eagles - FC Groningen,0,0
+2025-01-18_PEC Zwolle - PSV Eindhoven,1,1
+2025-01-18_Willem II Tilburg - Feyenoord Rotterdam,0,1
+2025-01-19_Almere City FC - Heracles Almelo,0,0
+2025-01-19_NAC Breda - FC Twente,0,0
+2025-01-19_NEC - Fortuna Sittard,0,1
+2025-01-19_SC Heerenveen - AFC Ajax,0,0
+2025-01-19_Sparta Rotterdam - RKC Waalwijk,1,0
+2025-01-24_Heracles Almelo - FC Utrecht,0,3
+2025-01-25_FC Groningen - SC Heerenveen,0,4
+2025-01-25_PSV Eindhoven - NAC Breda,0,4
+2025-01-26_AZ - Sparta Rotterdam,0,0
+2025-01-26_Fortuna Sittard - PEC Zwolle,0,3
+2025-01-26_RKC Waalwijk - Willem II Tilburg,0,2
+2025-01-28_Heracles Almelo - FC Groningen,0,3
+2025-01-31_NAC Breda - Heracles Almelo,0,4
+2025-02-01_NEC - PSV Eindhoven,0,2
+2025-02-01_PEC Zwolle - FC Utrecht,0,4
+2025-02-01_SC Heerenveen - Fortuna Sittard,0,2
+2025-02-02_AFC Ajax - Feyenoord Rotterdam,1,1
+2025-02-02_Almere City FC - RKC Waalwijk,0,3
+2025-02-02_Go Ahead Eagles - FC Twente,0,1
+2025-02-02_Sparta Rotterdam - FC Groningen,1,0
+2025-02-02_Willem II Tilburg - AZ,0,4
+2025-02-08_FC Groningen - NEC,0,4
+2025-02-08_Feyenoord Rotterdam - Sparta Rotterdam,0,4
+2025-02-08_Heracles Almelo - Go Ahead Eagles,1,2
+2025-02-08_PSV Eindhoven - Willem II Tilburg,0,3
+2025-02-09_AZ - PEC Zwolle,0,0
+2025-02-09_FC Utrecht - Almere City FC,0,0
+2025-02-09_Fortuna Sittard - AFC Ajax,0,0
+2025-02-09_RKC Waalwijk - NAC Breda,0,4
+2025-02-09_SC Heerenveen - FC Twente,0,4
+2025-02-14_Go Ahead Eagles - Sparta Rotterdam,0,3
+2025-02-15_NAC Breda - Feyenoord Rotterdam,0,1
+2025-02-15_PSV Eindhoven - FC Utrecht,0,1
+2025-02-15_Willem II Tilburg - FC Groningen,0,4
+2025-02-16_AFC Ajax - Heracles Almelo,0,0
+2025-02-16_FC Twente - RKC Waalwijk,1,1
+2025-02-16_NEC - Almere City FC,0,0
+2025-02-16_PEC Zwolle - SC Heerenveen,0,3
+2025-02-22_Feyenoord Rotterdam - Almere City FC,1,1
+2025-02-23_AFC Ajax - Go Ahead Eagles,0,0
+2025-02-23_AZ - Fortuna Sittard,0,3
+2025-02-23_FC Twente - NEC,0,3
+2025-02-28_RKC Waalwijk - Fortuna Sittard,1,1
+2025-03-01_FC Groningen - FC Twente,0,2
+2025-03-01_FC Utrecht - NAC Breda,0,0
+2025-03-01_Feyenoord Rotterdam - NEC,1,3
+2025-03-01_Go Ahead Eagles - PSV Eindhoven,0,1
+2025-03-02_Almere City FC - AFC Ajax,0,4
+2025-03-02_Heracles Almelo - PEC Zwolle,1,1
+2025-03-02_SC Heerenveen - AZ,0,3
+2025-03-02_Sparta Rotterdam - Willem II Tilburg,0,1
+2025-03-07_NAC Breda - Sparta Rotterdam,0,2
+2025-03-08_Fortuna Sittard - Heracles Almelo,0,3
+2025-03-08_PSV Eindhoven - SC Heerenveen,0,4
+2025-03-09_FC Twente - Almere City FC,0,3
+2025-03-09_NEC - Go Ahead Eagles,0,0
+2025-03-09_PEC Zwolle - AFC Ajax,0,0
+2025-03-09_Willem II Tilburg - FC Utrecht,1,2
+2025-03-14_Almere City FC - NAC Breda,1,0
+2025-03-15_FC Utrecht - NEC,1,2
+2025-03-15_RKC Waalwijk - PSV Eindhoven,0,4
+2025-03-15_SC Heerenveen - Heracles Almelo,0,0
+2025-03-15_Sparta Rotterdam - PEC Zwolle,0,2
+2025-03-16_AFC Ajax - AZ,0,3
+2025-03-16_FC Groningen - Fortuna Sittard,0,4
+2025-03-16_FC Twente - Feyenoord Rotterdam,0,0
+2025-03-16_Go Ahead Eagles - Willem II Tilburg,0,4
+2025-03-29_Fortuna Sittard - Sparta Rotterdam,0,2
+2025-03-29_NAC Breda - FC Groningen,0,0
+2025-03-29_NEC - AZ,1,2
+2025-03-29_PEC Zwolle - RKC Waalwijk,1,0
+2025-03-29_Willem II Tilburg - Almere City FC,0,4
+2025-03-30_FC Utrecht - SC Heerenveen,0,2
+2025-03-30_Feyenoord Rotterdam - Go Ahead Eagles,1,1
+2025-03-30_Heracles Almelo - FC Twente,0,3
+2025-03-30_PSV Eindhoven - AFC Ajax,0,4
+2025-04-01_AZ - RKC Waalwijk,0,1
+2025-04-02_Feyenoord Rotterdam - FC Groningen,0,4
+2025-04-04_SC Heerenveen - Willem II Tilburg,0,3
+2025-04-05_AZ - Feyenoord Rotterdam,0,3
+2025-04-05_Almere City FC - PEC Zwolle,0,4
+2025-04-05_FC Groningen - PSV Eindhoven,0,3
+2025-04-05_FC Twente - Fortuna Sittard,0,2
+2025-04-06_AFC Ajax - NAC Breda,0,4
+2025-04-06_Go Ahead Eagles - FC Utrecht,0,1
+2025-04-06_RKC Waalwijk - Heracles Almelo,1,3
+2025-04-06_Sparta Rotterdam - NEC,0,0
+2025-04-11_NEC - RKC Waalwijk,0,1
+2025-04-12_Fortuna Sittard - Feyenoord Rotterdam,1,2
+2025-04-12_NAC Breda - Go Ahead Eagles,0,4
+2025-04-12_PSV Eindhoven - Almere City FC,0,0
+2025-04-12_Sparta Rotterdam - SC Heerenveen,1,4
+2025-04-13_FC Utrecht - FC Groningen,0,1
+2025-04-13_Heracles Almelo - AZ,0,2
+2025-04-13_PEC Zwolle - FC Twente,0,1
+2025-04-13_Willem II Tilburg - AFC Ajax,0,0
+2025-04-19_SC Heerenveen - Almere City FC,0,0
+2025-04-20_FC Utrecht - AFC Ajax,0,1
+2025-04-23_FC Groningen - Heracles Almelo,0,3
+2025-04-24_AZ - NAC Breda,0,2
+2025-04-24_FC Twente - PSV Eindhoven,0,1
+2025-04-25_Feyenoord Rotterdam - PEC Zwolle,0,1
+2025-04-25_RKC Waalwijk - FC Utrecht,1,4
+2025-04-27_AFC Ajax - Sparta Rotterdam,0,0
+2025-04-27_Almere City FC - Go Ahead Eagles,0,2
+2025-04-27_Fortuna Sittard - Willem II Tilburg,0,4
+2025-04-27_SC Heerenveen - NEC,0,4
+2025-05-03_FC Groningen - RKC Waalwijk,0,4
+2025-05-03_Heracles Almelo - Feyenoord Rotterdam,0,1
+2025-05-03_NEC - Willem II Tilburg,0,2
+2025-05-03_PSV Eindhoven - Fortuna Sittard,0,1
+2025-05-04_Go Ahead Eagles - AZ,1,3
+2025-05-04_NAC Breda - PEC Zwolle,0,4
+2025-05-04_Sparta Rotterdam - FC Twente,0,4
+2025-05-09_Willem II Tilburg - Heracles Almelo,1,1
+2025-05-10_Almere City FC - Sparta Rotterdam,0,4
+2025-05-10_Fortuna Sittard - NAC Breda,0,1
+2025-05-10_RKC Waalwijk - SC Heerenveen,0,4
+2025-05-11_AFC Ajax - NEC,0,1
+2025-05-11_AZ - FC Groningen,0,3
+2025-05-11_FC Twente - FC Utrecht,0,2
+2025-05-11_Feyenoord Rotterdam - PSV Eindhoven,0,1
+2025-05-11_PEC Zwolle - Go Ahead Eagles,1,4
+2025-05-14_Almere City FC - Fortuna Sittard,0,2
+2025-05-14_FC Groningen - AFC Ajax,1,0
+2025-05-14_FC Twente - AZ,0,1
+2025-05-14_FC Utrecht - Sparta Rotterdam,0,3
+2025-05-14_Feyenoord Rotterdam - RKC Waalwijk,0,3
+2025-05-14_Go Ahead Eagles - SC Heerenveen,0,1
+2025-05-14_NEC - NAC Breda,0,4
+2025-05-14_PSV Eindhoven - Heracles Almelo,0,3
+2025-05-14_Willem II Tilburg - PEC Zwolle,0,1
+2025-05-18_AFC Ajax - FC Twente,0,1
+2025-05-18_AZ - Almere City FC,0,1
+2025-05-18_Fortuna Sittard - FC Utrecht,0,3
+2025-05-18_Heracles Almelo - NEC,0,2
+2025-05-18_NAC Breda - Willem II Tilburg,1,0
+2025-05-18_PEC Zwolle - FC Groningen,1,0
+2025-05-18_RKC Waalwijk - Go Ahead Eagles,0,2
+2025-05-18_SC Heerenveen - Feyenoord Rotterdam,0,4
+2025-05-18_Sparta Rotterdam - PSV Eindhoven,0,2
+2025-05-22_AZ - SC Heerenveen,0,2
+2025-05-22_FC Twente - NEC,0,0
+2025-05-25_AZ - FC Twente,0,2
+2025-08-08_Fortuna Sittard - Go Ahead Eagles,0,2
+2025-08-09_Feyenoord Rotterdam - NAC Breda,0,0
+2025-08-09_NEC - Excelsior Rotterdam,0,1
+2025-08-09_PSV Eindhoven - Sparta Rotterdam,0,1
+2025-08-09_SC Heerenveen - FC Volendam,1,3
+2025-08-10_AFC Ajax - Telstar 1963,1,3
+2025-08-10_AZ - FC Groningen,0,4
+2025-08-10_FC Utrecht - Heracles Almelo,0,1
+2025-08-10_PEC Zwolle - FC Twente,0,4
+2025-08-15_Telstar 1963 - PEC Zwolle,0,1
+2025-08-16_Excelsior Rotterdam - Feyenoord Rotterdam,0,4
+2025-08-16_FC Groningen - SC Heerenveen,0,1
+2025-08-16_Heracles Almelo - NEC,0,1
+2025-08-17_FC Twente - PSV Eindhoven,0,2
+2025-08-17_FC Volendam - AZ,0,1
+2025-08-17_Go Ahead Eagles - AFC Ajax,0,3
+2025-08-17_NAC Breda - Fortuna Sittard,0,0
+2025-08-17_Sparta Rotterdam - FC Utrecht,0,3
+2025-08-23_Go Ahead Eagles - Sparta Rotterdam,0,2
+2025-08-23_PSV Eindhoven - FC Groningen,0,3
+2025-08-23_Telstar 1963 - FC Volendam,0,1
+2025-08-24_AFC Ajax - Heracles Almelo,0,2
+2025-08-24_FC Utrecht - Excelsior Rotterdam,1,3
+2025-08-24_NEC - NAC Breda,1,2
+2025-08-24_SC Heerenveen - FC Twente,0,0
+2025-08-29_FC Groningen - Heracles Almelo,0,3
+2025-08-30_Excelsior Rotterdam - FC Twente,0,4
+2025-08-30_FC Volendam - AFC Ajax,0,0
+2025-08-30_PSV Eindhoven - Telstar 1963,0,1
+2025-08-30_SC Heerenveen - Go Ahead Eagles,0,2
+2025-08-31_Fortuna Sittard - NEC,0,4
+2025-08-31_NAC Breda - AZ,1,3
+2025-08-31_PEC Zwolle - FC Utrecht,0,4
+2025-08-31_Sparta Rotterdam - Feyenoord Rotterdam,0,0
+2025-09-13_AFC Ajax - PEC Zwolle,1,0
+2025-09-13_FC Twente - NAC Breda,1,0
+2025-09-13_Feyenoord Rotterdam - SC Heerenveen,0,2
+2025-09-13_Go Ahead Eagles - FC Volendam,1,0
+2025-09-13_NEC - PSV Eindhoven,0,2
+2025-09-14_Excelsior Rotterdam - Sparta Rotterdam,0,0
+2025-09-14_FC Utrecht - FC Groningen,0,4
+2025-09-14_Heracles Almelo - AZ,0,4
+2025-09-14_Telstar 1963 - Fortuna Sittard,0,0
+2025-09-17_Feyenoord Rotterdam - Fortuna Sittard,0,2
+2025-09-19_Sparta Rotterdam - FC Twente,0,4
+2025-09-20_FC Groningen - Telstar 1963,0,4
+2025-09-20_FC Volendam - Excelsior Rotterdam,1,0
+2025-09-20_Fortuna Sittard - FC Utrecht,1,4
+2025-09-20_NAC Breda - Heracles Almelo,0,2
+2025-09-21_AZ - Feyenoord Rotterdam,0,3
+2025-09-21_PEC Zwolle - Go Ahead Eagles,0,3
+2025-09-21_PSV Eindhoven - AFC Ajax,0,1
+2025-09-21_SC Heerenveen - NEC,0,1
+2025-09-24_AZ - PEC Zwolle,1,0
+2025-09-26_FC Twente - Fortuna Sittard,0,3
+2025-09-27_AFC Ajax - NAC Breda,0,0
+2025-09-27_Excelsior Rotterdam - PSV Eindhoven,0,4
+2025-09-27_FC Volendam - PEC Zwolle,0,3
+2025-09-27_Heracles Almelo - Sparta Rotterdam,0,4
+2025-09-28_FC Groningen - Feyenoord Rotterdam,0,4
+2025-09-28_FC Utrecht - SC Heerenveen,0,4
+2025-09-28_NEC - AZ,0,1
+2025-09-28_Telstar 1963 - Go Ahead Eagles,1,3
+2025-10-03_NAC Breda - FC Groningen,0,0
+2025-10-04_Fortuna Sittard - FC Volendam,0,2
+2025-10-04_PEC Zwolle - PSV Eindhoven,0,0
+2025-10-04_SC Heerenveen - Excelsior Rotterdam,0,1
+2025-10-04_Sparta Rotterdam - AFC Ajax,0,3
+2025-10-05_AZ - Telstar 1963,0,3
+2025-10-05_FC Twente - Heracles Almelo,0,3
+2025-10-05_Feyenoord Rotterdam - FC Utrecht,1,0
+2025-10-05_Go Ahead Eagles - NEC,0,0
+2025-10-18_AFC Ajax - AZ,1,4
+2025-10-18_FC Utrecht - FC Volendam,0,4
+2025-10-18_NAC Breda - PEC Zwolle,0,4
+2025-10-18_NEC - FC Twente,0,2
+2025-10-18_PSV Eindhoven - Go Ahead Eagles,0,2
+2025-10-19_Excelsior Rotterdam - Fortuna Sittard,0,3
+2025-10-19_FC Groningen - Sparta Rotterdam,0,0
+2025-10-19_Heracles Almelo - Feyenoord Rotterdam,1,4
+2025-10-19_Telstar 1963 - SC Heerenveen,1,1
+2025-10-24_SC Heerenveen - NAC Breda,1,1
+2025-10-25_FC Volendam - Heracles Almelo,0,3
+2025-10-25_Fortuna Sittard - FC Groningen,0,2
+2025-10-25_PEC Zwolle - NEC,0,0
+2025-10-25_Sparta Rotterdam - Telstar 1963,0,3
+2025-10-26_AZ - FC Utrecht,1,4
+2025-10-26_FC Twente - AFC Ajax,0,3
+2025-10-26_Feyenoord Rotterdam - PSV Eindhoven,0,2
+2025-10-26_Go Ahead Eagles - Excelsior Rotterdam,0,4
+2025-10-31_PSV Eindhoven - Fortuna Sittard,0,0
+2025-11-01_AFC Ajax - SC Heerenveen,1,0
+2025-11-01_Feyenoord Rotterdam - FC Volendam,0,4
+2025-11-01_NAC Breda - Go Ahead Eagles,0,2
+2025-11-01_Telstar 1963 - Excelsior Rotterdam,1,4
+2025-11-02_FC Groningen - FC Twente,0,2
+2025-11-02_FC Utrecht - NEC,0,2
+2025-11-02_Heracles Almelo - PEC Zwolle,0,2
+2025-11-02_Sparta Rotterdam - AZ,0,4
+2025-11-07_FC Twente - Telstar 1963,0,4
+2025-11-08_Excelsior Rotterdam - Heracles Almelo,0,1
+2025-11-08_FC Volendam - NAC Breda,0,0
+2025-11-08_Fortuna Sittard - SC Heerenveen,0,3
+2025-11-08_PEC Zwolle - Sparta Rotterdam,0,4
+2025-11-09_AZ - PSV Eindhoven,1,2
+2025-11-09_FC Utrecht - AFC Ajax,0,2
+2025-11-09_Go Ahead Eagles - Feyenoord Rotterdam,1,4
+2025-11-09_NEC - FC Groningen,1,2
+2025-11-22_AFC Ajax - Excelsior Rotterdam,0,2
+2025-11-22_FC Volendam - FC Twente,0,4
+2025-11-22_Heracles Almelo - Go Ahead Eagles,0,1
+2025-11-22_NAC Breda - PSV Eindhoven,0,1
+2025-11-22_Sparta Rotterdam - Fortuna Sittard,0,2
+2025-11-23_FC Groningen - PEC Zwolle,1,1
+2025-11-23_Feyenoord Rotterdam - NEC,0,1
+2025-11-23_SC Heerenveen - AZ,0,3
+2025-11-23_Telstar 1963 - FC Utrecht,0,3
+2025-11-28_PEC Zwolle - SC Heerenveen,0,3
+2025-11-29_Excelsior Rotterdam - NAC Breda,0,2
+2025-11-29_Fortuna Sittard - Heracles Almelo,0,2
+2025-11-29_NEC - Sparta Rotterdam,0,0
+2025-11-30_FC Twente - AZ,0,0
+2025-11-30_Go Ahead Eagles - FC Utrecht,0,3
+2025-11-30_PSV Eindhoven - FC Volendam,0,3
+2025-11-30_Telstar 1963 - Feyenoord Rotterdam,1,0
+2025-12-02_AFC Ajax - FC Groningen,0,4
+2025-12-05_Excelsior Rotterdam - FC Groningen,0,1
+2025-12-06_Feyenoord Rotterdam - PEC Zwolle,0,2
+2025-12-06_Fortuna Sittard - AFC Ajax,1,2
+2025-12-06_Heracles Almelo - Telstar 1963,0,3
+2025-12-06_SC Heerenveen - PSV Eindhoven,0,0
+2025-12-07_AZ - Go Ahead Eagles,0,2
+2025-12-07_FC Utrecht - FC Twente,0,1
+2025-12-07_FC Volendam - NEC,1,1
+2025-12-07_Sparta Rotterdam - NAC Breda,0,0
+2025-12-13_FC Groningen - FC Volendam,0,1
+2025-12-13_PEC Zwolle - Fortuna Sittard,0,2
+2025-12-13_PSV Eindhoven - Heracles Almelo,0,0
+2025-12-13_Telstar 1963 - NEC,0,1
+2025-12-14_AFC Ajax - Feyenoord Rotterdam,0,2
+2025-12-14_FC Twente - Go Ahead Eagles,0,4
+2025-12-14_NAC Breda - FC Utrecht,0,1
+2025-12-14_Sparta Rotterdam - SC Heerenveen,0,2
+2025-12-20_Excelsior Rotterdam - PEC Zwolle,0,2
+2025-12-20_Heracles Almelo - SC Heerenveen,0,1
+2025-12-20_NAC Breda - Telstar 1963,0,1
+2025-12-20_NEC - AFC Ajax,0,0
+2025-12-21_FC Utrecht - PSV Eindhoven,0,3
+2025-12-21_FC Volendam - Sparta Rotterdam,0,3
+2025-12-21_Feyenoord Rotterdam - FC Twente,0,2
+2025-12-21_Fortuna Sittard - AZ,0,4
+2025-12-21_Go Ahead Eagles - FC Groningen,0,2
+2026-01-10_AZ - FC Volendam,0,4
+2026-01-10_FC Groningen - NAC Breda,0,3
+2026-01-10_FC Twente - PEC Zwolle,0,3
+2026-01-10_PSV Eindhoven - Excelsior Rotterdam,0,0
+2026-01-11_Go Ahead Eagles - Fortuna Sittard,1,0
+2026-01-11_SC Heerenveen - Feyenoord Rotterdam,0,2
+2026-01-11_Sparta Rotterdam - Heracles Almelo,0,0
+2026-01-11_Telstar 1963 - AFC Ajax,0,1
+2026-01-17_AFC Ajax - Go Ahead Eagles,0,2
+2026-01-17_Excelsior Rotterdam - Telstar 1963,0,1
+2026-01-17_Fortuna Sittard - PSV Eindhoven,0,1
+2026-01-17_NAC Breda - NEC,0,4
+2026-01-17_PEC Zwolle - AZ,0,2
+2026-01-18_FC Volendam - FC Utrecht,0,1
+2026-01-18_Feyenoord Rotterdam - Sparta Rotterdam,0,3
+2026-01-18_Heracles Almelo - FC Twente,0,4
+2026-01-18_SC Heerenveen - FC Groningen,0,2
+2026-01-21_AZ - Excelsior Rotterdam,1,4
+2026-01-24_AFC Ajax - FC Volendam,0,0
+2026-01-24_FC Twente - Excelsior Rotterdam,0,2
+2026-01-24_NEC - PEC Zwolle,0,4
+2026-01-24_PSV Eindhoven - NAC Breda,0,0
+2026-01-25_FC Groningen - Fortuna Sittard,0,2
+2026-01-25_FC Utrecht - Sparta Rotterdam,0,3
+2026-01-25_Feyenoord Rotterdam - Heracles Almelo,0,0
+2026-01-25_Telstar 1963 - AZ,1,0
+2026-01-30_NAC Breda - FC Twente,0,3
+2026-01-31_AZ - NEC,0,0
+2026-01-31_PEC Zwolle - Telstar 1963,0,2
+2026-01-31_Sparta Rotterdam - FC Groningen,0,1
+2026-02-01_Excelsior Rotterdam - AFC Ajax,0,0
+2026-02-01_FC Volendam - Go Ahead Eagles,0,4
+2026-02-01_Heracles Almelo - Fortuna Sittard,1,0
+2026-02-01_PSV Eindhoven - Feyenoord Rotterdam,0,3
+2026-02-01_SC Heerenveen - FC Utrecht,0,0
+2026-02-06_NAC Breda - Excelsior Rotterdam,0,1
+2026-02-07_FC Twente - SC Heerenveen,0,2
+2026-02-07_Fortuna Sittard - Sparta Rotterdam,0,4
+2026-02-07_NEC - Heracles Almelo,0,0
+2026-02-07_PEC Zwolle - FC Volendam,1,4
+2026-02-08_AZ - AFC Ajax,0,0
+2026-02-08_FC Groningen - PSV Eindhoven,1,3
+2026-02-08_FC Utrecht - Feyenoord Rotterdam,1,0
+2026-02-08_Go Ahead Eagles - Telstar 1963,1,1
+2026-02-11_Go Ahead Eagles - SC Heerenveen,0,1
+2026-02-11_NEC - FC Utrecht,0,3
+2026-02-13_FC Volendam - PSV Eindhoven,0,2
+2026-02-14_AFC Ajax - Fortuna Sittard,1,2
+2026-02-14_Excelsior Rotterdam - AZ,0,0
+2026-02-14_FC Groningen - FC Utrecht,0,1
+2026-02-14_Heracles Almelo - NAC Breda,0,0
+2026-02-15_Feyenoord Rotterdam - Go Ahead Eagles,0,1
+2026-02-15_SC Heerenveen - PEC Zwolle,1,4
+2026-02-15_Telstar 1963 - FC Twente,0,3
+2026-02-17_Sparta Rotterdam - NEC,0,4
+2026-02-20_Fortuna Sittard - Excelsior Rotterdam,0,0
+2026-02-21_AFC Ajax - NEC,0,1
+2026-02-21_NAC Breda - FC Volendam,0,2
+2026-02-21_PSV Eindhoven - SC Heerenveen,1,2
+2026-02-22_AZ - Sparta Rotterdam,0,2
+2026-02-22_FC Twente - FC Groningen,0,3
+2026-02-22_FC Utrecht - PEC Zwolle,0,2
+2026-02-22_Feyenoord Rotterdam - Telstar 1963,0,4
+2026-02-22_Go Ahead Eagles - Heracles Almelo,0,4
+2026-02-27_Telstar 1963 - NAC Breda,0,4
+2026-02-28_Heracles Almelo - PSV Eindhoven,0,1
+2026-02-28_NEC - Fortuna Sittard,0,4
+2026-02-28_SC Heerenveen - Sparta Rotterdam,0,2
+2026-03-01_Excelsior Rotterdam - Go Ahead Eagles,1,3
+2026-03-01_FC Twente - Feyenoord Rotterdam,0,0
+2026-03-01_FC Utrecht - AZ,0,3
+2026-03-01_FC Volendam - FC Groningen,0,2
+2026-03-01_PEC Zwolle - AFC Ajax,0,0
+2026-03-06_Heracles Almelo - FC Utrecht,0,4
+2026-03-07_Excelsior Rotterdam - SC Heerenveen,0,4
+2026-03-07_FC Groningen - AFC Ajax,0,3
+2026-03-07_PSV Eindhoven - AZ,0,3
+2026-03-08_Fortuna Sittard - Telstar 1963,0,3
+2026-03-08_Go Ahead Eagles - FC Twente,1,1
+2026-03-08_NAC Breda - Feyenoord Rotterdam,0,4
+2026-03-08_NEC - FC Volendam,0,1
+2026-03-08_Sparta Rotterdam - PEC Zwolle,1,4
+2026-03-13_PEC Zwolle - FC Groningen,1,1
+2026-03-14_AFC Ajax - Sparta Rotterdam,0,4
+2026-03-14_FC Volendam - Fortuna Sittard,0,2
+2026-03-14_PSV Eindhoven - NEC,1,0
+2026-03-14_SC Heerenveen - Telstar 1963,0,1
+2026-03-15_AZ - Heracles Almelo,1,3
+2026-03-15_FC Twente - FC Utrecht,0,4
+2026-03-15_Feyenoord Rotterdam - Excelsior Rotterdam,0,4
+2026-03-15_Go Ahead Eagles - NAC Breda,0,3
+2026-03-20_Heracles Almelo - Excelsior Rotterdam,0,2
+2026-03-21_Fortuna Sittard - FC Twente,0,0
+2026-03-21_PEC Zwolle - NAC Breda,1,2
+2026-03-21_Sparta Rotterdam - FC Volendam,0,4
+2026-03-22_FC Groningen - AZ,0,2
+2026-03-22_FC Utrecht - Go Ahead Eagles,1,4
+2026-03-22_Feyenoord Rotterdam - AFC Ajax,0,0
+2026-03-22_NEC - SC Heerenveen,0,0
+2026-03-22_Telstar 1963 - PSV Eindhoven,1,3
+2026-04-04_AFC Ajax - FC Twente,0,4
+2026-04-04_AZ - Fortuna Sittard,0,3
+2026-04-04_Excelsior Rotterdam - NEC,0,0
+2026-04-04_PSV Eindhoven - FC Utrecht,1,1
+2026-04-04_Telstar 1963 - FC Groningen,1,3
+2026-04-05_FC Volendam - Feyenoord Rotterdam,0,4
+2026-04-05_Go Ahead Eagles - PEC Zwolle,0,3
+2026-04-05_NAC Breda - Sparta Rotterdam,0,1
+2026-04-05_SC Heerenveen - Heracles Almelo,0,3
+2026-04-10_FC Twente - FC Volendam,0,1
+2026-04-11_FC Groningen - Go Ahead Eagles,1,0
+2026-04-11_FC Utrecht - Telstar 1963,0,0
+2026-04-11_Heracles Almelo - AFC Ajax,0,2
+2026-04-11_Sparta Rotterdam - PSV Eindhoven,0,2
+2026-04-12_AZ - SC Heerenveen,0,4
+2026-04-12_Fortuna Sittard - NAC Breda,0,2
+2026-04-12_NEC - Feyenoord Rotterdam,1,2
+2026-04-12_PEC Zwolle - Excelsior Rotterdam,0,3
+2026-04-22_Telstar 1963 - Sparta Rotterdam,0,1
+2026-04-23_Go Ahead Eagles - AZ,0,4
+2026-04-23_PSV Eindhoven - PEC Zwolle,1,0
+2026-04-25_FC Twente - NEC,0,0
+2026-04-25_Feyenoord Rotterdam - FC Groningen,1,0
+2026-04-25_NAC Breda - AFC Ajax,0,1
+2026-04-25_SC Heerenveen - Fortuna Sittard,1,0
+2026-04-26_Excelsior Rotterdam - FC Utrecht,0,2
+2026-04-26_Heracles Almelo - FC Volendam,0,3
+2026-05-02_AFC Ajax - PSV Eindhoven,0,0
+2026-05-02_FC Groningen - Excelsior Rotterdam,0,2
+2026-05-02_FC Utrecht - NAC Breda,0,2
+2026-05-02_NEC - Telstar 1963,0,4
+2026-05-03_AZ - FC Twente,0,0
+2026-05-03_FC Volendam - SC Heerenveen,1,4
+2026-05-03_Fortuna Sittard - Feyenoord Rotterdam,1,2
+2026-05-03_PEC Zwolle - Heracles Almelo,0,3
+2026-05-03_Sparta Rotterdam - Go Ahead Eagles,1,3
+2026-05-10_AFC Ajax - FC Utrecht,1,2
+2026-05-10_Excelsior Rotterdam - FC Volendam,0,2
+2026-05-10_FC Groningen - NEC,0,2
+2026-05-10_FC Twente - Sparta Rotterdam,0,0
+2026-05-10_Feyenoord Rotterdam - AZ,0,3
+2026-05-10_Fortuna Sittard - PEC Zwolle,0,1
+2026-05-10_Go Ahead Eagles - PSV Eindhoven,0,1
+2026-05-10_Telstar 1963 - Heracles Almelo,0,4
+2026-05-11_NAC Breda - SC Heerenveen,0,3
+2026-05-17_AZ - NAC Breda,0,3
+2026-05-17_FC Utrecht - Fortuna Sittard,0,2
+2026-05-17_FC Volendam - Telstar 1963,0,4
+2026-05-17_Heracles Almelo - FC Groningen,0,2
+2026-05-17_NEC - Go Ahead Eagles,0,2
+2026-05-17_PEC Zwolle - Feyenoord Rotterdam,0,3
+2026-05-17_PSV Eindhoven - FC Twente,1,0
+2026-05-17_SC Heerenveen - AFC Ajax,0,2
+2026-05-17_Sparta Rotterdam - Excelsior Rotterdam,0,1
+2026-05-21_AFC Ajax - FC Groningen,0,2
+2026-05-21_FC Utrecht - SC Heerenveen,0,4
+2026-05-24_AFC Ajax - FC Utrecht,1,2
+2026-08-07_SC Cambuur Leeuwarden - Excelsior Rotterdam,0,1
+2026-08-08_AZ - ADO Den Haag,0,2
+2026-08-08_Go Ahead Eagles - Willem II Tilburg,0,0
+2026-08-08_NEC - Telstar 1963,1,4
+2026-08-08_PSV Eindhoven - Fortuna Sittard,0,3
+2026-08-09_FC Groningen - FC Utrecht,1,4
+2026-08-09_PEC Zwolle - AFC Ajax,0,2
+2026-08-09_SC Heerenveen - FC Twente,0,0
+2026-08-09_Sparta Rotterdam - Feyenoord Rotterdam,0,4
+2026-08-14_Telstar 1963 - Sparta Rotterdam,0,4
+2026-08-15_Excelsior Rotterdam - PSV Eindhoven,0,2
+2026-08-15_FC Utrecht - AZ,0,2
+2026-08-15_Fortuna Sittard - SC Cambuur Leeuwarden,0,1
+2026-08-15_Willem II Tilburg - NEC,0,3
+2026-08-16_ADO Den Haag - FC Groningen,0,2
+2026-08-16_AFC Ajax - SC Heerenveen,0,4
+2026-08-16_FC Twente - PEC Zwolle,0,4
+2026-08-16_Feyenoord Rotterdam - Go Ahead Eagles,1,3
+2026-08-22_Fortuna Sittard - AZ,0,1
+2026-08-22_SC Heerenveen - PEC Zwolle,0,0
+2026-08-22_Sparta Rotterdam - FC Utrecht,0,2
+2026-08-23_Go Ahead Eagles - ADO Den Haag,0,4
+2026-08-23_PSV Eindhoven - FC Groningen,0,0
+2026-08-23_SC Cambuur Leeuwarden - Feyenoord Rotterdam,0,2
+2026-08-28_FC Groningen - Fortuna Sittard,0,0
+2026-08-29_AZ - Go Ahead Eagles,0,0
+2026-08-29_Excelsior Rotterdam - Sparta Rotterdam,1,0
+2026-08-29_PEC Zwolle - NEC,0,4
+2026-08-30_FC Utrecht - PSV Eindhoven,0,0
+2026-08-30_Feyenoord Rotterdam - ADO Den Haag,0,1
+2026-08-30_SC Cambuur Leeuwarden - FC Twente,0,3
+2026-08-30_Telstar 1963 - AFC Ajax,0,1
+2026-08-30_Willem II Tilburg - SC Heerenveen,0,4
+2026-09-04_Sparta Rotterdam - PEC Zwolle,0,0
+2026-09-05_AFC Ajax - PSV Eindhoven,0,3
+2026-09-05_NEC - Feyenoord Rotterdam,0,3
+2026-09-05_Willem II Tilburg - Excelsior Rotterdam,0,1
+2026-09-06_ADO Den Haag - Fortuna Sittard,0,3
+2026-09-06_FC Groningen - FC Twente,0,0
+2026-09-06_SC Heerenveen - AZ,0,1
+2026-09-06_Telstar 1963 - SC Cambuur Leeuwarden,0,0
+2026-09-08_FC Utrecht - Go Ahead Eagles,0,0
+2026-09-08_NEC - Excelsior Rotterdam,0,0
+2026-09-09_FC Twente - Telstar 1963,0,1
+2026-09-11_AZ - Willem II Tilburg,0,0
+2026-09-12_FC Twente - ADO Den Haag,0,2
+2026-09-12_Fortuna Sittard - AFC Ajax,0,2
+2026-09-12_Go Ahead Eagles - FC Groningen,0,1
+2026-09-12_SC Cambuur Leeuwarden - NEC,0,4
+2026-09-13_Excelsior Rotterdam - FC Utrecht,0,3
+2026-09-13_PEC Zwolle - Feyenoord Rotterdam,0,3
+2026-09-13_PSV Eindhoven - Sparta Rotterdam,0,4
+2026-09-13_SC Heerenveen - Telstar 1963,0,1
+2026-09-15_AFC Ajax - Willem II Tilburg,0,1
+2026-09-18_FC Groningen - PEC Zwolle,0,0
+2026-09-19_ADO Den Haag - SC Cambuur Leeuwarden,0,1
+2026-09-19_AFC Ajax - Excelsior Rotterdam,1,3
+2026-09-19_Sparta Rotterdam - SC Heerenveen,0,0
+2026-09-19_Willem II Tilburg - Fortuna Sittard,0,3
+2026-09-20_AZ - Telstar 1963,1,2
+2026-09-20_FC Twente - PSV Eindhoven,0,4
+2026-09-20_Feyenoord Rotterdam - FC Utrecht,0,3
+2026-09-20_NEC - Go Ahead Eagles,0,3
+2026-10-09_PSV Eindhoven - SC Heerenveen,0,0
+2026-10-10_AFC Ajax - NEC,0,2
+2026-10-10_Feyenoord Rotterdam - AZ,0,0
+2026-10-10_Fortuna Sittard - FC Twente,1,0
+2026-10-10_Go Ahead Eagles - Sparta Rotterdam,0,4
+2026-10-11_Excelsior Rotterdam - FC Groningen,0,0
+2026-10-11_FC Utrecht - Willem II Tilburg,1,4
+2026-10-11_PEC Zwolle - SC Cambuur Leeuwarden,1,3
+2026-10-11_Telstar 1963 - ADO Den Haag,0,3
+2026-10-16_SC Heerenveen - Excelsior Rotterdam,0,4
+2026-10-17_ADO Den Haag - PSV Eindhoven,1,3
+2026-10-17_Sparta Rotterdam - Willem II Tilburg,0,4
+2026-10-17_Telstar 1963 - Feyenoord Rotterdam,0,4
+2026-10-18_FC Groningen - AFC Ajax,0,4
+2026-10-18_FC Twente - FC Utrecht,0,0
+2026-10-18_NEC - Fortuna Sittard,0,1
+2026-10-18_PEC Zwolle - Go Ahead Eagles,1,4
+2026-10-18_SC Cambuur Leeuwarden - AZ,1,2
+2026-10-23_Go Ahead Eagles - Telstar 1963,0,2
+2026-10-24_ADO Den Haag - SC Heerenveen,1,2
+2026-10-24_FC Utrecht - PEC Zwolle,0,1
+2026-10-24_Willem II Tilburg - SC Cambuur Leeuwarden,0,4
+2026-10-25_AZ - FC Twente,0,4
+2026-10-25_Fortuna Sittard - Excelsior Rotterdam,0,3
+2026-10-25_NEC - FC Groningen,0,2
+2026-10-25_PSV Eindhoven - Feyenoord Rotterdam,0,0
+2026-10-25_Sparta Rotterdam - AFC Ajax,1,2
+2026-10-31_AFC Ajax - AZ,0,3
+2026-10-31_Feyenoord Rotterdam - Fortuna Sittard,0,4
+2026-10-31_PSV Eindhoven - Willem II Tilburg,0,1
+2026-10-31_SC Cambuur Leeuwarden - Go Ahead Eagles,0,3
+2026-10-31_SC Heerenveen - NEC,0,2
+2026-11-01_Excelsior Rotterdam - FC Twente,0,3
+2026-11-01_FC Groningen - Sparta Rotterdam,0,2
+2026-11-01_PEC Zwolle - ADO Den Haag,1,1
+2026-11-01_Telstar 1963 - FC Utrecht,0,3
+2026-11-06_Willem II Tilburg - PEC Zwolle,0,3
+2026-11-07_ADO Den Haag - Sparta Rotterdam,1,2
+2026-11-07_Excelsior Rotterdam - Go Ahead Eagles,0,0
+2026-11-07_Fortuna Sittard - Telstar 1963,0,2
+2026-11-08_AZ - FC Groningen,0,2
+2026-11-08_FC Twente - AFC Ajax,0,1
+2026-11-08_FC Utrecht - NEC,0,2
+2026-11-08_SC Cambuur Leeuwarden - PSV Eindhoven,0,2
+2026-11-08_SC Heerenveen - Feyenoord Rotterdam,0,4
+2026-11-21_FC Groningen - SC Heerenveen,0,0
+2026-11-21_FC Utrecht - SC Cambuur Leeuwarden,0,4
+2026-11-21_Feyenoord Rotterdam - Excelsior Rotterdam,0,0
+2026-11-21_NEC - PSV Eindhoven,0,3
+2026-11-21_Telstar 1963 - PEC Zwolle,0,4
+2026-11-22_AFC Ajax - ADO Den Haag,0,1
+2026-11-22_FC Twente - Willem II Tilburg,0,1
+2026-11-22_Go Ahead Eagles - Fortuna Sittard,0,1
+2026-11-22_Sparta Rotterdam - AZ,1,1
+2026-11-27_FC Groningen - Willem II Tilburg,0,2
+2026-11-28_Excelsior Rotterdam - Telstar 1963,0,1
+2026-11-28_PSV Eindhoven - Go Ahead Eagles,0,4
+2026-11-28_SC Cambuur Leeuwarden - Sparta Rotterdam,0,1
+2026-11-29_ADO Den Haag - FC Utrecht,0,0
+2026-11-29_Feyenoord Rotterdam - AFC Ajax,0,3
+2026-11-29_Fortuna Sittard - SC Heerenveen,0,3
+2026-11-29_NEC - FC Twente,0,2
+2026-11-29_PEC Zwolle - AZ,0,0
+2026-12-04_Telstar 1963 - FC Groningen,0,3
+2026-12-05_AZ - PSV Eindhoven,1,0
+2026-12-05_Fortuna Sittard - PEC Zwolle,0,4
+2026-12-05_Sparta Rotterdam - NEC,1,4
+2026-12-05_Willem II Tilburg - Feyenoord Rotterdam,0,2
+2026-12-06_AFC Ajax - FC Utrecht,0,0
+2026-12-06_Go Ahead Eagles - FC Twente,0,4
+2026-12-06_SC Heerenveen - SC Cambuur Leeuwarden,1,4
+2026-12-12_FC Utrecht - Fortuna Sittard,1,2
+2026-12-12_PEC Zwolle - Excelsior Rotterdam,0,3
+2026-12-12_SC Heerenveen - Go Ahead Eagles,0,0
+2026-12-13_AFC Ajax - SC Cambuur Leeuwarden,0,4
+2026-12-13_AZ - NEC,0,1
+2026-12-13_FC Groningen - Feyenoord Rotterdam,1,1
+2026-12-13_PSV Eindhoven - Telstar 1963,1,3
+2026-12-13_Willem II Tilburg - ADO Den Haag,0,0
