@@ -7,7 +7,6 @@ origin:
   - throw_in               # added: not in the scaffold draft
   - cutback                # pull-back qualifier 195
   - cross
-  - through_ball
   - direct_ball_in_behind  # forward pass aimed at the box from outside the final third (event data cannot show the defensive line)
   - dribble_or_carry       # take-on
   - rebound_or_loose_ball  # ball touch
@@ -27,6 +26,5 @@ response:
 family:
   crosses: [cross, cutback]
   set_pieces: [set_piece_delivery, throw_in]
-  through_balls: [through_ball]                 # Opta through-ball qualifier, from anywhere on the pitch
   deep_forward_balls: [direct_ball_in_behind]   # aimed at the box from outside the final third; may or may not get behind the line
   ground_and_loose: [dribble_or_carry, rebound_or_loose_ball, other]
