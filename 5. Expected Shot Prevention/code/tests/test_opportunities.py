@@ -69,8 +69,16 @@ def test_families_cover_every_origin_once():
 
 def test_keeper_parts_add_up():
     g = pd.read_csv(ROOT / "data/gk_season.csv")
-    fam = [c for c in g if c in ("pae_crosses", "pae_set_pieces", "pae_through_balls", "pae_deep_forward_balls", "pae_ground_and_loose")]
-    assert len(fam) == 5
+    fam = [c for c in g if c in ("pae_crosses", "pae_set_pieces", "pae_deep_forward_balls", "pae_ground_and_loose")]
+    assert len(fam) == 4
     for parts in (fam, ["range", "choice"]):
         assert (g[parts].sum(axis=1) - g.pae).abs().max() < 1e-6
     assert (g.prevented - g.exp_prevented - g.pae).abs().max() < 1e-6
+
+
+def test_through_ball_tag_is_not_used():
+    """Opta's tag leaks the outcome: the same ball must get the same row with and without it"""
+    src = (ROOT / "02_opportunities.py").read_text()
+    assert "s.q_through" not in src
+    m = importlib.util.spec_from_file_location("mdl2", ROOT / "03_models.py"); mdl = importlib.util.module_from_spec(m); m.loader.exec_module(mdl)
+    assert not [f for f in mdl.FEATS if "through" in f] and "through_ball" not in mdl.TAX["origin"]
