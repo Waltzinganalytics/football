@@ -1,8 +1,8 @@
 """xPrevention 1.2 step 8: illustrated visuals, all seven themes -> Visuals/<Theme>/<name>_<theme>.png
 
-18_one_ball_explained   one real through ball, step by step
+18_one_ball_explained   one real cross, step by step
 19_keeper_actions       the six actions drawn as figures, with shots prevented per 100
-20_five_types_of_ball   real balls taken by keepers, per category
+20_four_types_of_ball   real balls taken by keepers, per category
 21_out_of_100_balls     what happens to 100 balls taken by keepers
 22_where_actions_happen where on the pitch each action is made
 23_keeper_territory     every ball one keeper took in a season
@@ -25,7 +25,7 @@ from scipy.ndimage import gaussian_filter
 base = importlib.import_module("06_charts")
 D, OUT, SPAN, LAST, F_LBL, R_LBL = base.D, base.OUT, base.SPAN, base.LAST, base.F_LBL, base.R_LBL
 bold, frame, readable, render_all = base.bold, base.frame, base.readable, base.render_all
-EX = dict(row=4986305, passer="R. van Bommel", keeper="E. Vaessen")     # PSV v FC Groningen, 23 August 2026
+EX = dict(row=4721444, passer="K. Sildillia", keeper="M. Branderhorst")     # Fortuna Sittard v PSV, 17 January 2026; IMPECT values it alike
 KEEPER = "M. Branderhorst"
 
 
@@ -43,11 +43,11 @@ def balls():
 
 
 @lru_cache
-def similar_shots(row, dx=8, dy=10):
-    """Similar through balls the keeper left alone, and where the shots within 10 s were taken from"""
+def similar_shots(row, dx=4, dy=5):
+    """Balls of the same type and place the keeper left alone, and where the shots within 10 s were taken from"""
     d = balls()
     r = d[d.row == row].iloc[0]
-    q = d[(d.origin == "through_ball") & (d.took == 0) & ((d.o_x - r.o_x).abs() < dx) & ((d.y - r.y).abs() < dy)]
+    q = d[(d.origin == r.origin) & (d.took == 0) & ((d.o_x - r.o_x).abs() < dx) & ((d.y - r.y).abs() < dy)]
     ev = pd.read_parquet(D / "events.parquet", columns=["match_id", "period", "team_id", "t", "type_id", "x", "y"])
     t0 = ev.t.reindex(q.row).values
     sh = ev[ev.type_id.isin([13, 14, 15, 16])].reset_index(names="srow")
@@ -128,12 +128,12 @@ def one_ball(s):
     d = balls(); r = d[d.row == EX["row"]].iloc[0]
     n, sh = similar_shots(EX["row"])
     W, H = 13.4, 8.2
-    fig, ax, fx, fy = frame(s, "PSV v FC Groningen | 23 August 2026, 23rd minute", "One through ball, step by step",
-                            f"{EX['passer']} plays the pass, {EX['keeper']} picks it up", W, H,
-                            [base.WIN, f"Middle: {len(sh)} shots within 10 seconds of {n} similar through balls the keeper left, 2016/17 to 2026/27. The model weighs more than location, so 0.64 is not that share."])
+    fig, ax, fx, fy = frame(s, "Fortuna Sittard v PSV | 17 January 2026, 60th minute", "One cross, step by step",
+                            f"{EX['passer']} crosses, {EX['keeper']} claims it", W, H,
+                            [base.WIN, f"Middle: 250 random examples of the {len(sh):,} shots within 10 seconds of {n:,} crosses from about the same place that the keeper left. The model weighs more than location, so {r.mu0:.2f} is not that share."])
     lo, w, y0 = 62, 3.75, 3.3
-    T = [("1", "The pass", "Played towards the penalty area"), ("2", "If the keeper leaves it", "Where shots came from after similar balls"),
-         ("3", "The keeper takes it", "Picked up inside the penalty area")]
+    T = [("1", "The cross", "Played in from the side"), ("2", "If the keeper leaves it", "Where shots came from after similar balls"),
+         ("3", "The keeper takes it", "Claimed in front of goal")]
     for i, (k, t, u) in enumerate(T):
         x0 = .6 + i * 4.2
         a, p, h = pitch(fig, s, fx, fy, x0, y0, w, lo)
@@ -144,16 +144,17 @@ def one_ball(s):
         if i == 0:
             p.text(r.o_x - 3.6, r.y, EX["passer"], ax=a, ha="center", va="center", fontsize=9, color=s.INK, family=s.SANS)
         if ghost:
+            sh = sh.sample(250, random_state=7)
             p.scatter(sh.x, sh.y, ax=a, s=20, facecolor=s.CORAL, edgecolor=s.CANVAS, linewidth=.4, alpha=.6, zorder=6)
         if i == 2:
             p.scatter(r.ax, r.ay, ax=a, s=560, facecolor="none", edgecolor=s.CORAL, linewidth=1.6, zorder=6)
             p.scatter(r.ax, r.ay, ax=a, s=190, color=s.CORAL, zorder=7)
-            p.text(r.ax, r.ay - 7, EX["keeper"], ax=a, ha="left", va="center", fontsize=9, color=s.INK, family=s.SANS, zorder=8,
+            p.text(r.ax - 6.5, r.ay, EX["keeper"], ax=a, ha="center", va="center", fontsize=9, color=s.INK, family=s.SANS, zorder=8,
                    bbox=dict(facecolor=s.CANVAS, edgecolor="none", pad=1.2))
         ax.text(fx(x0 + .04), fy(y0 + h + .16), k, transform=ax.transAxes, fontsize=26, color=s.CORAL, family=s.SERIF, va="baseline")
         bold(ax.text(fx(x0 + .42), fy(y0 + h + .33), t, transform=ax.transAxes, fontsize=12, color=s.INK, family=s.SANS), .5)
         ax.text(fx(x0 + .42), fy(y0 + h + .13), u, transform=ax.transAxes, fontsize=8.8, color=s.MUTED, family=s.SANS)
-    B = [(f"{r.mu0:.2f}", "shots expected if it is left alone"), (f"{r.mu1:.2f}", "shots expected after the pick-up"),
+    B = [(f"{r.mu0:.2f}", "shots expected if it is left alone"), (f"{r.mu1:.2f}", "shots expected after the claim"),
          (f"{r.prevented:.2f}", "xShots prevented"), (f"{r.exp_prevented:.2f}", "by an average keeper on this ball"), (f"{r.pae:+.2f}", "above average")]
     for i, (v, l) in enumerate(B):
         x = .6 + 1.2 + i * 2.45
@@ -161,12 +162,12 @@ def one_ball(s):
         ax.text(fx(x), fy(2.05), l, transform=ax.transAxes, ha="center", fontsize=8.6, family=s.SANS, color=s.MUTED)
         if i < 4:
             ax.text(fx(x + 1.225), fy(2.4), "−=−="[i], transform=ax.transAxes, ha="center", fontsize=20, color=s.MUTED, family=s.SANS)
-    ax.text(fx(.6), fy(1.45), f"An average keeper takes this ball {r.e:.0%} of the time, so only part of the 0.64 is already expected.", transform=ax.transAxes,
+    ax.text(fx(.6), fy(1.45), f"An average keeper takes this ball {r.e:.0%} of the time, so only part of the {r.mu0:.2f} is already expected.", transform=ax.transAxes,
             fontsize=9.6, color=s.INK, family=s.SANS)
     return fig
 
 
-ORDER = ["through_balls", "set_pieces", "ground_and_loose", "crosses", "deep_forward_balls"]
+ORDER = ["set_pieces", "ground_and_loose", "crosses", "deep_forward_balls"]
 
 
 @lru_cache
@@ -178,11 +179,11 @@ def family_rates():
     return pd.DataFrame({"prevented": e, "still": g["mean"] * 100, "n": g["size"]}).loc[ORDER]
 
 
-def five_balls(s):
+def ball_types(s):
     d = balls(); f = family_rates()
     d = d[(d.took == 1) & (d.season == LAST) & d.ax.notna()]
-    W, H, N = 15.4, 8.0, 60
-    fig, ax, fx, fy = frame(s, "Eredivisie 2025/26 | Balls taken by goalkeepers", "Five types of ball, five different jobs",
+    W, H, N = 12.5, 8.0, 60
+    fig, ax, fx, fy = frame(s, "Eredivisie 2025/26 | Balls taken by goalkeepers", "Four types of ball, four different jobs",
                             f"From where the opponent played it to where the keeper took it, {N} random examples of each", W, H,
                             ["Large number: shots prevented per 100 balls taken, Eredivisie 2016/17 to 2026/27. The keeper defends the goal at the top.",
                              "Lines join two recorded points, not the flight of the ball. Loose touches and take-ons start where the opponent last played it."])
@@ -203,7 +204,7 @@ def five_balls(s):
 
 def hundred(s):
     f = family_rates()
-    W, H = 15.4, 6.9
+    W, H = 12.5, 6.9
     fig, ax, fx, fy = frame(s, SPAN, "Out of 100 balls the keeper takes", "How many shots are prevented, and how many still come", W, H,
                             [base.WIN, "Prevented shots are a model estimate. Shots that still came are counted. Rounded to whole balls."])
     for i, (k, r) in enumerate(f.iterrows()):
@@ -295,7 +296,7 @@ def territory_list(floor=900):
     return out
 
 
-CHARTS = {"18_one_ball_explained": one_ball, "19_keeper_actions": actions, "20_five_types_of_ball": five_balls,
+CHARTS = {"18_one_ball_explained": one_ball, "19_keeper_actions": actions, "20_four_types_of_ball": ball_types,
           "21_out_of_100_balls": hundred, "22_where_actions_happen": where_actions, "23_keeper_territory": territory}
 if __name__ == "__main__":
     if "--territory" in sys.argv:           # one map per keeper -> Territory maps/<Theme>/

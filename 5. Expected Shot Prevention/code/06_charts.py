@@ -2,8 +2,7 @@
 
 01_xshots_by_action   02_xshots_by_ball   03_keepers_2025_26   04_keepers_career
 05_profiles_2025_26   06_what_repeats     07_test_calibration  08_where_on_the_pitch
-09_through_ball_starts
-10_total_2026_27      11 to 15: one leaderboard per type of ball, 2025/26
+10_total_2026_27      11, 12, 14, 15: one leaderboard per type of ball, 2025/26
 16_replacement_2025_26   17_replacement_career
 """
 from __future__ import annotations
@@ -32,7 +31,7 @@ cur = season[(season.season == LAST) & season.qualified]
 R_LBL = {"claim": "Claim", "punch": "Punch", "sweep": "Sweep", "smother": "Smother or tackle", "clearance": "Clearance",
          "controlled_collection": "Pick-up or recovery", "other_intervention": "Other"}
 O_LBL = {"set_piece_delivery": "Corner or free kick", "throw_in": "Throw-in", "cutback": "Cutback", "cross": "Open-play cross",
-         "through_ball": "Through ball", "direct_ball_in_behind": "Deep forward ball", "dribble_or_carry": "Take-on",
+         "direct_ball_in_behind": "Deep forward ball", "dribble_or_carry": "Take-on",
          "rebound_or_loose_ball": "Loose touch", "other": "Other final-third pass"}
 
 
@@ -87,13 +86,13 @@ def effect(s, d, lab, title, sub, notes, H, nlab):
 
 def by_action(s):
     d = resp[resp.response != "other_intervention"].rename(columns={"response": "key"}).sort_values("est", ascending=False)
-    return effect(s, d, R_LBL, "A claim prevents nearly twice as many shots as a punch", "Compared with not intervening on the same kind of ball",
+    return effect(s, d, R_LBL, "A claim prevents twice as many shots as a punch", "Compared with not intervening on the same kind of ball",
                   [WIN, "Bars show 95% intervals over matches, coral if above zero."], 7.6, lambda r: f"{r.n:,} actions")
 
 
 def by_ball(s):
     d = eff[(eff["sample"] == "all") & (eff.by == "origin")].rename(columns={"group": "key"}).sort_values("est", ascending=False)
-    return effect(s, d, O_LBL, "Every second through ball taken is a shot prevented", "Compared with not intervening on the same kind of ball",
+    return effect(s, d, O_LBL, "What each type of ball is worth when the keeper takes it", "Compared with not intervening on the same kind of ball",
                   [WIN, "Bars show 95% intervals over matches, coral if above zero."], 9.2, lambda r: f"{r.taken:,} taken by keepers")
 
 
@@ -137,16 +136,16 @@ def keepers_career(s):
                  "xShots prevented above expected per 90, saves and passing excluded", NOTE, 9.8)
 
 
-F_LBL = {"crosses": "Crosses", "set_pieces": "Set pieces", "through_balls": "Through balls", "deep_forward_balls": "Deep forward balls", "ground_and_loose": "Other and loose"}
+F_LBL = {"crosses": "Crosses", "set_pieces": "Set pieces", "deep_forward_balls": "Deep forward balls", "ground_and_loose": "Other and loose"}
 
 
 def profiles(s):
     d = cur.sort_values("pae_shrunk", ascending=False)
     q = pd.DataFrame(rep["reliability"]).set_index("metric")
-    W, H = 14.6, 10.6
-    fig, ax, fx, fy = frame(s, "Eredivisie 2025/26 | Goalkeepers, 900+ minutes", "Where each keeper prevents his shots",
+    W, H = 12.2, 10.6
+    fig, ax, fx, fy = frame(s, "Eredivisie 2025/26 | Goalkeepers, 900+ minutes", "Where each keeper prevents shots",
                             "xShots prevented above expected per 90, by type of ball", W, H,
-                            ["Dot and bar: observed, with 95% interval, coral if above zero. The five parts add up to the total score. Keepers sorted by total.",
+                            ["Dot and bar: observed, with 95% interval, coral if above zero. The four parts add up to the total score. Keepers sorted by total.",
                              "Repeats: correlation with the same score a year later. Low values describe this season, they do not rate the keeper."])
     n, bot, h = len(d), 1.6, H - 1.6 - 2.6
     lo, hi = min(d[f"pae_{f}_p90_lo"].min() for f in F_LBL), max(d[f"pae_{f}_p90_hi"].max() for f in F_LBL)
@@ -199,7 +198,7 @@ def pitch_map(s):
 def repeats(s):
     q = pd.DataFrame(rep["reliability"]).set_index("metric")
     L = [("pae", "1.2  xShots prevented above expected"), ("pae_crosses", "1.2  Crosses"), ("pae_set_pieces", "1.2  Set pieces"),
-         ("pae_ground_and_loose", "1.2  Other and loose balls"), ("pae_through_balls", "1.2  Through balls"), ("pae_deep_forward_balls", "1.2  Deep forward balls"),
+         ("pae_ground_and_loose", "1.2  Other and loose balls"), ("pae_deep_forward_balls", "1.2  Deep forward balls"),
          ("v11_sae_shot", "1.1  Shot swing above expected"), ("v11_pae_xg", "1.1  xG prevented above expected"),
          ("v10_pae", "1.0  xG prevented above expected")]
     W, H = 12.0, 8.2
@@ -221,7 +220,7 @@ def repeats(s):
 
 
 def calibration(s):
-    P = [("e", "Keeper takes the ball"), ("mu0", "Shot, no intervention"), ("mu1", "Shot, after his action"),
+    P = [("e", "Keeper takes the ball"), ("mu0", "Shot, no intervention"), ("mu1", "Shot, after the action"),
          ("mb1", "Shot, action type unknown")]
     W, H = 13.0, 5.9
     n = pd.read_csv(D / "split.csv").test.sum()
@@ -238,34 +237,6 @@ def calibration(s):
         a.locator_params(nbins=4); a.tick_params(labelsize=8)
         bold(ax.text(fx(x0 - .25), fy(3.72), t, transform=ax.transAxes, fontsize=9, color=s.INK, family=s.SANS), .4)
         ax.text(fx(x0 - .25), fy(3.48), f"AUC {z['roc_auc']:.2f}  |  slope {z['cal_slope']:.2f}", transform=ax.transAxes, fontsize=8.2, color=s.MUTED, family=s.SANS)
-    return fig
-
-
-def through_map(s):
-    from mplsoccer import VerticalPitch
-    from matplotlib.colors import LinearSegmentedColormap
-    d = pd.read_parquet(D / "opportunity_scores.parquet", columns=["o_x", "y", "prevented", "took", "origin"])
-    d = d[d.origin == "through_ball"]
-    W, H = 9.0, 9.4
-    fig, ax, fx, fy = frame(s, SPAN, "The deeper the pass, the more the keeper takes", f"Share of {len(d):,} through balls taken by the keeper, by where they were played", W, H,
-                            ["Large number: share of through balls the keeper took. Small: number played, and xShots prevented in total.",
-                             "The keeper defends the goal at the top. Zones with fewer than 50 through balls are left blank."])
-    a = fig.add_axes([fx(.9), fy(1.3), fx(W - 1.8), fy(H - 1.3 - 1.75)]); a.set_facecolor(s.CANVAS)
-    p = VerticalPitch(pitch_type="opta", line_color=s.MUTED, linewidth=1, line_alpha=.45, pitch_color="none", line_zorder=3)
-    p.draw(ax=a)
-    f = lambda v, st: p.bin_statistic(d.o_x, d.y, values=v, statistic=st, bins=(8, 3))
-    n, pr, b = f(d.took, "count")["statistic"], f(d.prevented, "sum")["statistic"], f(d.took, "mean")
-    z = np.where(n >= 50, b["statistic"], np.nan)
-    m = np.nanmax(z)
-    cm = LinearSegmentedColormap.from_list("m", [s.CANVAS, s.CORAL])
-    p.heatmap(b | {"statistic": z}, ax=a, cmap=cm, vmin=0, vmax=m, zorder=1)
-    a.set_ylim(24, 101.5)
-    for i, j in np.argwhere(~np.isnan(z)):
-        cx, cy = b["cx"][i, j], b["cy"][i, j]
-        if cx > 25:
-            col = readable(s, cm(z[i, j] / m))
-            p.text(cx + 1.4, cy, f"{z[i, j]:.0%}", ax=a, ha="center", va="center", fontsize=14, color=col, family=s.SANS, zorder=5)
-            p.text(cx - 2.4, cy, f"{n[i, j]:,.0f} played | {pr[i, j]:.0f} prevented", ax=a, ha="center", va="center", fontsize=7.6, color=col, family=s.SANS, zorder=5)
     return fig
 
 
@@ -314,11 +285,9 @@ def replacement(kind, floor, eyebrow, title, sub):
 BY = "xShots prevented above expected per 90, "
 CHARTS = {"01_xshots_by_action": by_action, "02_xshots_by_ball": by_ball, "03_keepers_2025_26": keepers, "04_keepers_career": keepers_career,
           "05_profiles_2025_26": profiles, "06_what_repeats": repeats, "07_test_calibration": calibration, "08_where_on_the_pitch": pitch_map,
-          "09_through_ball_starts": through_map,
           "10_total_2026_27": leaderboard("2026-2027", "total", "xPrevention so far this season", BY + "matches up to 13 December 2026"),
           "11_crosses_2025_26": leaderboard(LAST, "crosses", "Crosses", BY + "open-play crosses and pull-backs"),
           "12_set_pieces_2025_26": leaderboard(LAST, "set_pieces", "Set pieces", BY + "corners, free kicks and throw-ins"),
-          "13_through_balls_2025_26": leaderboard(LAST, "through_balls", "Through balls", BY + "through balls only"),
           "14_deep_forward_balls_2025_26": leaderboard(LAST, "deep_forward_balls", "Deep forward balls", BY + "forward passes from outside the final third"),
           "15_other_and_loose_2025_26": leaderboard(LAST, "ground_and_loose", "Other and loose balls", BY + "other final-third passes, take-ons, loose touches"),
           "16_replacement_2025_26": replacement("season", 900, "Eredivisie 2025/26 | Goalkeepers, 900+ minutes", "Shots prevented above replacement", "Season total, saves and passing excluded"),

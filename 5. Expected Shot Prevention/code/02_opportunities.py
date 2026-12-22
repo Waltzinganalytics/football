@@ -136,12 +136,13 @@ def build(ev: pd.DataFrame) -> pd.DataFrame:
     s["aim_miss"] = np.where(s.aim_off < np.pi / 2, s.o_dist * np.sin(s.aim_off), s.o_dist)
     s.loc[s.dir_known == 0, "aim_miss"] = np.nan
     s["forward"] = np.cos(ang)
+    # Opta's through-ball tag (q_through) is not used anywhere: it appears to depend on what happened next (docs/decisions.md)
     s["origin"] = np.select(
         [(s.q_corner_taken == 1) | (s.q_fk_taken == 1), s.q_throwin == 1, s.q_pullback == 1, s.q_cross == 1,
-         s.q_through == 1, (s.x < CFG["eligibility"]["final_third_x"]) & is_pass, s.type_id == 3, s.type_id == 61],
+         (s.x < CFG["eligibility"]["final_third_x"]) & is_pass, s.type_id == 3, s.type_id == 61],
         ORIGINS[:-1], default="other")
     # eligibility: any ball from the final third, or a forward pass from deeper aimed towards the box
-    sent = (s.q_chipped == 1) | (s.q_launch == 1) | (s.q_through == 1) | (s.q_fk_taken == 1)
+    sent = (s.q_chipped == 1) | (s.q_launch == 1) | (s.q_fk_taken == 1)
     deep = is_pass & (s.forward > 0.5) & (s.aim_miss < 30) & (sent | (s.x >= 40))
     s = s[(s.x >= CFG["eligibility"]["final_third_x"]) | deep]
     sv = ev[ev.type_id.isin(SAVE)][["match_id", "period", "row", "t"]].rename(columns={"row": "v_row", "t": "v_t"})

@@ -30,8 +30,7 @@ from wa_providers import draw_provider_credit
 ROOT = Path(__file__).resolve().parent
 D, OUT = ROOT / "data", ROOT / "Pizza plots"
 NOW, POOL = "2026-2027", 1800
-CATS = {"total": "Total", "crosses": "Crosses", "set_pieces": "Set pieces", "through_balls": "Through balls",
-        "deep_forward_balls": "Deep forward\nballs", "ground_and_loose": "Other and\nloose balls"}
+CATS = {"total": "Total", "crosses": "Crosses", "set_pieces": "Set pieces", "deep_forward_balls": "Deep forward\nballs", "ground_and_loose": "Other and\nloose balls"}
 SHORT = {"Feyenoord Rotterdam": "Feyenoord", "PSV Eindhoven": "PSV", "AFC Ajax": "Ajax", "Excelsior Rotterdam": "Excelsior",
          "Telstar 1963": "Telstar"}
 
