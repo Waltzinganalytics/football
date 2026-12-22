@@ -1,0 +1,10 @@
+version: impect_1
+# IMPECT has no through-ball tag, so that Opta category does not exist here.
+origin: [corner, free_kick, throw_in, cross, deep_forward_ball, carry, other]
+# IMPECT event -> response. A GK_SAVE with no shot before it is a cross or pass the keeper got a hand to but did not hold.
+response: {catch_high: [], catch_low: [], punch_or_parry: [], regain: [], regain_and_clear: [], other_intervention: []}
+family:
+  crosses: [cross]
+  set_pieces: [corner, free_kick, throw_in]
+  deep_forward_balls: [deep_forward_ball]
+  ground_and_loose: [carry, other]
