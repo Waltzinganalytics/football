@@ -1,0 +1,93 @@
+{
+ "keeper_seasons": 42,
+ "split_half_n": 42,
+ "same_matches": {
+  "pae": [
+   0.84,
+   [
+    0.7,
+    0.92
+   ]
+  ],
+  "pae_crosses": [
+   0.78,
+   [
+    0.62,
+    0.87
+   ]
+  ],
+  "pae_set_pieces": [
+   0.87,
+   [
+    0.75,
+    0.95
+   ]
+  ],
+  "pae_deep": [
+   0.43,
+   [
+    0.1,
+    0.66
+   ]
+  ],
+  "pae_loose": [
+   0.44,
+   [
+    0.2,
+    0.66
+   ]
+  ],
+  "taken": [
+   0.96,
+   [
+    0.92,
+    0.98
+   ]
+  ],
+  "prevented": [
+   0.94,
+   [
+    0.88,
+    0.97
+   ]
+  ]
+ },
+ "split_half": {
+  "pae": {
+   "opta": 0.35,
+   "impect": 0.6,
+   "opta_to_impect": 0.43
+  },
+  "pae_crosses": {
+   "opta": 0.25,
+   "impect": 0.43,
+   "opta_to_impect": 0.29
+  },
+  "pae_set_pieces": {
+   "opta": 0.31,
+   "impect": 0.35,
+   "opta_to_impect": 0.33
+  },
+  "pae_deep": {
+   "opta": -0.14,
+   "impect": 0.31,
+   "opta_to_impect": 0.14
+  },
+  "pae_loose": {
+   "opta": 0.2,
+   "impect": 0.05,
+   "opta_to_impect": -0.01
+  },
+  "taken": {
+   "opta": 0.5,
+   "impect": 0.6,
+   "opta_to_impect": 0.54
+  },
+  "prevented": {
+   "opta": 0.41,
+   "impect": 0.6,
+   "opta_to_impect": 0.53
+  }
+ },
+ "both_above_or_below": 0.79
+}
