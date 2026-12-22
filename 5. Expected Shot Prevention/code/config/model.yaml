@@ -1,0 +1,38 @@
+# Values left null in the scaffold are filled here. Reasons are in docs/decisions.md.
+random_seed: 20261222
+
+split:
+  group: match_id
+  test_fraction: 0.20
+  cross_validation_folds: 5
+
+horizons:
+  shot_seconds: 10           # an opponent shot within this window after the ball, as in 1.0 and 1.1
+  sensitivity: [5, 10, 15]
+  period_boundary: true
+  penalty_lookback_seconds: 300   # a penalty is dated to the foul that caused it, in both arms
+
+eligibility:
+  final_third_x: 66          # any opponent ball played from here on
+  rebound_exclusion_seconds: 3
+
+common_reference:
+  policy: no_goalkeeper_intervention
+  estimand: overlap_weighted_average_treatment_effect
+
+overlap:
+  min_propensity: 0.01
+  max_propensity: 0.99
+
+models:
+  baseline: regularized_logistic_regression
+  candidate: lightgbm        # scaffold names catboost, which is not installed here
+  calibration: [none, sigmoid, isotonic]
+  selection_metric: cross_validated_log_loss
+
+uncertainty:
+  cluster: match_id
+  bootstrap_repetitions: 1000
+  report_interval: 0.95
+
+min_minutes: 900

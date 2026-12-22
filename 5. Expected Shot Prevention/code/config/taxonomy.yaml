@@ -1,0 +1,32 @@
+version: opta_1
+approval_status: mapped_to_opta_events
+
+# first match wins, evaluated top to bottom in 02_opportunities.py
+origin:
+  - set_piece_delivery     # corner or free kick
+  - throw_in               # added: not in the scaffold draft
+  - cutback                # pull-back qualifier 195
+  - cross
+  - through_ball
+  - direct_ball_in_behind  # forward pass aimed at the box from outside the final third (event data cannot show the defensive line)
+  - dribble_or_carry       # take-on
+  - rebound_or_loose_ball  # ball touch
+  - other                  # any other pass
+
+# Opta typeId -> observable response (never the quality of the response)
+response:
+  claim: [11]
+  punch: [41]
+  sweep: [59]
+  smother: [54, 7, 4]                 # going for the attacker; a foul is a failed challenge, not its own choice
+  controlled_collection: [52, 49]     # pick-up, recovery
+  clearance: [12]
+  other_intervention: [8, 74, 61]     # interception, blocked pass, ball touch
+
+# groups used in keeper profiles
+family:
+  crosses: [cross, cutback]
+  set_pieces: [set_piece_delivery, throw_in]
+  through_balls: [through_ball]                 # Opta through-ball qualifier, from anywhere on the pitch
+  deep_forward_balls: [direct_ball_in_behind]   # aimed at the box from outside the final third; may or may not get behind the line
+  ground_and_loose: [dribble_or_carry, rebound_or_loose_ball, other]
