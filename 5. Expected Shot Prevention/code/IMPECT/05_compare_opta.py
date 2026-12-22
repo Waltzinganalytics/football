@@ -22,8 +22,7 @@ def key(n):
 def load(folder, opta):
     g = pd.read_parquet(folder / "gk_match.parquet")
     g = g[g.season.isin(["2024-2025", "2025-2026"]) & (g.minutes > 0)].copy()
-    # Opta splits forward balls into through balls and other deep forward balls, IMPECT has no through-ball tag
-    g["pae_deep"] = g.pae_deep_forward_balls + (g.pae_through_balls if opta else 0)
+    g["pae_deep"] = g.pae_deep_forward_balls
     g["pae_loose"] = g.pae_ground_and_loose
     return g
 
