@@ -1,0 +1,111 @@
+# 5. Expected Shot Prevention
+
+How many shots does a goalkeeper prevent with everything except saves and passing? Expected Shot Prevention (xPrevention 1.2) puts a number on claims, punches, sweeps, smothers, pick-ups and clearances.
+
+    shots prevented   = chance of a shot within 10 seconds if the keeper leaves the ball
+                        minus the chance of a shot after what the keeper did
+    above expected    = shots prevented minus what an average keeper prevents on the same balls
+
+There is no xG in the target, the score or the inputs: a shot that never happened never had a quality.
+
+Built by Marc Lamberts / Waltzing Analytics on two data providers:
+
+| | Opta | IMPECT |
+|---|---|---|
+| Eredivisie seasons | 2016/17 to 2026/27 (to 13 December 2026) | 2024/25 and 2025/26 |
+| Matches | 3,170 | 612 |
+| Opponent balls | 1.26 million | 309,943 |
+| Taken by the keeper | 39,300 | 7,318 |
+
+![Opta and IMPECT compared](visuals/Fog/24_opta_vs_impect_fog.png)
+
+## Known issue: read this first
+
+**The current Opta model overvalues through balls.** It uses Opta's through-ball tag as an input, and that tag appears to be given partly because of what happened next: 74% of completed tagged balls are followed by a shot.
+
+| Shots prevented per 100 through balls taken | |
+|---|---|
+| Opta model in this folder | 51 |
+| IMPECT, same 366 balls | 16 |
+| Opta model refitted without the tag (all seasons) | 15 |
+
+- Do not use the through-ball values, or the action values for smothers (18 per 100 here, 12 without the tag) and sweeps (8 here, 1 without the tag).
+- Keeper scores barely move: per season they correlate at 0.96 with the refit.
+- The trained models and Opta results here still use the tag. Charts built on the affected values are left out.
+
+## Results
+
+- Keepers prevent about 12 (IMPECT) to 13 (Opta) shots per 100 balls taken. Without the tag, Opta gives 12.
+- Per 100 crosses taken: 15 in Opta, 14 in IMPECT.
+- A claim prevents 22 shots per 100, a punch 11, a clearance about 1 (Opta).
+- The same 42 keeper-seasons in both datasets correlate at 0.84 (95% interval 0.70 to 0.92).
+- Year to year (Opta, 99 pairs) the total repeats at 0.46, crosses at 0.51 and set pieces at 0.41. The other ball types are at 0.10 or lower: they describe a season, they do not rate a keeper.
+
+## What's in this folder
+
+| Path | What it holds |
+|---|---|
+| `code/` | The full Opta pipeline, the finished model (`xprevention.py`), charts, tests and `docs/decisions.md` |
+| `code/IMPECT/` | The same model on IMPECT events, and the comparison between the two |
+| `models/` | The four trained LightGBM models (Opta) and their calibration |
+| `results/opta/`, `results/impect/` | Keeper scores per season and overall, effects per action and ball type, model tests |
+| `visuals/` | 13 charts in seven colour themes |
+
+No raw Opta or IMPECT data is included, and no event or match level tables. You need your own feeds to rerun the pipeline.
+
+## How it works
+
+Four models, one row per opponent ball the keeper could have gone for:
+
+| Model | Question | Test AUC, Opta | Test AUC, IMPECT |
+|---|---|---|---|
+| `e` | Does the keeper take the ball? | 0.91 | 0.94 |
+| `mu0` | Is there a shot if the keeper leaves it? | 0.77 | 0.77 |
+| `mu1` | Is there a shot after the action, action known? | 0.93 | 0.95 |
+| `mb1` | Is there a shot after the action, action unknown? | 0.79 | 0.85 |
+
+    prevented      = mu0 - mu1, for balls the keeper took
+    expected       = e x (mu0 - mb1), for every ball
+    above expected = prevented - expected
+
+- Balls are chosen before looking at what the keeper did: any ball from the final third, or a deeper forward ball aimed near the goal.
+- Where the ball ended is never an input. For a ball the keeper takes, that is where it was taken.
+- Matches are split, not rows. 20% of matches are held out for testing.
+- Only balls with a 1% to 99% chance of being taken are scored.
+
+## Run it
+
+```bash
+cd code
+pip install -r requirements.txt
+export OPTA_ROOT=/path/to/opta        # <season>/Eredivisie/*.json
+python 01_parse_opta.py
+python 02_opportunities.py
+python 03_models.py e && python 03_models.py mu0 && python 03_models.py mu1 && python 03_models.py mb1
+python 03_models.py combine
+python 04_effects.py
+python 05_keepers.py
+python xprevention.py history
+python -m pytest
+```
+
+For IMPECT, set `IMPECT_ROOT` (`Eredivisie 2024-2025/*.json`, `Eredivisie 2025-2026/*.json`) and run `IMPECT/01` to `05`, with the same four `02_models.py` steps and `combine`. Step 05 needs the Opta results.
+
+The chart scripts (`06` to `08`, `IMPECT/06_chart.py`) use the Waltzing Analytics chart style, which is not included.
+
+## Results columns
+
+In `results/opta/xprevention_season.csv` and `xprevention_career.csv`: `above` is shots prevented above an average keeper, `above_p90` per 90 with a 95% interval (`lo`, `hi`), `adjusted` is pulled towards average by how noisy the score is, `repl` compares with a replacement keeper, and `use` says whether a category can rate a keeper or only describe a season. In the IMPECT files the same score is called `pae`.
+
+## Limitations
+
+- Event data has no positions for all players. A ball that was taken may have been easier than one that looks the same and was left, so shots prevented is an estimate, not proof.
+- Every shot counts the same, so a prevented tap-in is worth as much as a prevented long shot.
+- One league. IMPECT covers only two seasons.
+- Keepers under 900 minutes are mostly noise.
+
+## License
+
+The code is MIT licensed (see the repository root). Opta and IMPECT data are not covered by this license.
+
+Marc Lamberts, Waltzing Analytics
