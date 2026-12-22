@@ -15,31 +15,31 @@ Built by Marc Lamberts / Waltzing Analytics on two data providers:
 | Eredivisie seasons | 2016/17 to 2026/27 (to 13 December 2026) | 2024/25 and 2025/26 |
 | Matches | 3,170 | 612 |
 | Opponent balls | 1.26 million | 309,943 |
-| Taken by the keeper | 39,300 | 7,318 |
+| Taken by the keeper | 39,257 | 7,318 |
 
 ![Opta and IMPECT compared](visuals/Fog/24_opta_vs_impect_fog.png)
 
-## Known issue: read this first
+## Results
 
-**The current Opta model overvalues through balls.** It uses Opta's through-ball tag as an input, and that tag appears to be given partly because of what happened next: 74% of completed tagged balls are followed by a shot.
+- Keepers prevent about 12 shots per 100 balls taken, in both datasets.
+- Per 100 crosses taken: 15 in Opta, 14 in IMPECT.
+- A claim prevents 22 shots per 100, a smother 13, a pick-up 13, a punch 11 (Opta). Sweeps and clearances are worth about 1. Sweeps are undersold: event data does not show that an attacker was through on goal.
+- The same 42 keeper-seasons in both datasets correlate at 0.87 (95% interval 0.77 to 0.92).
+- Year to year (Opta, 99 pairs) the total repeats at 0.50, crosses at 0.50 and set pieces at 0.41. Deep forward balls (0.10) and other balls (0.05) describe a season, they do not rate a keeper.
+
+![Shots prevented by type of ball](visuals/Fog/02_xshots_by_ball_fog.png)
+
+## Why there is no through-ball category
+
+The first version used Opta's through-ball tag as an input. That tag appears to be given partly because of what happened next: 74% of completed tagged balls are followed by a shot. The model treated it as known beforehand and overvalued those balls.
 
 | Shots prevented per 100 through balls taken | |
 |---|---|
-| Opta model in this folder | 51 |
-| IMPECT, same 366 balls | 16 |
-| Opta model refitted without the tag (all seasons) | 15 |
+| First version, with the tag | 51 |
+| IMPECT, on the same balls | 16 |
+| This version, without the tag | 15 |
 
-- Do not use the through-ball values, or the action values for smothers (18 per 100 here, 12 without the tag) and sweeps (8 here, 1 without the tag).
-- Keeper scores barely move: per season they correlate at 0.96 with the refit.
-- The trained models and Opta results here still use the tag. Charts built on the affected values are left out.
-
-## Results
-
-- Keepers prevent about 12 (IMPECT) to 13 (Opta) shots per 100 balls taken. Without the tag, Opta gives 12.
-- Per 100 crosses taken: 15 in Opta, 14 in IMPECT.
-- A claim prevents 22 shots per 100, a punch 11, a clearance about 1 (Opta).
-- The same 42 keeper-seasons in both datasets correlate at 0.84 (95% interval 0.70 to 0.92).
-- Year to year (Opta, 99 pairs) the total repeats at 0.46, crosses at 0.51 and set pieces at 0.41. The other ball types are at 0.10 or lower: they describe a season, they do not rate a keeper.
+The tag was removed on 22 December 2026 and everything was refitted. Keeper scores barely moved (0.96 correlation), agreement with IMPECT went from 0.84 to 0.87, and the score now repeats better. Results downloaded before that date are out of date.
 
 ## What's in this folder
 
@@ -49,7 +49,7 @@ Built by Marc Lamberts / Waltzing Analytics on two data providers:
 | `code/IMPECT/` | The same model on IMPECT events, and the comparison between the two |
 | `models/` | The four trained LightGBM models (Opta) and their calibration |
 | `results/opta/`, `results/impect/` | Keeper scores per season and overall, effects per action and ball type, model tests |
-| `visuals/` | 13 charts in seven colour themes |
+| `visuals/` | 20 charts in seven colour themes |
 
 No raw Opta or IMPECT data is included, and no event or match level tables. You need your own feeds to rerun the pipeline.
 
