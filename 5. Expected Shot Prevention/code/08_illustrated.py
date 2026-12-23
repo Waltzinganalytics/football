@@ -6,6 +6,7 @@
 21_out_of_100_balls     what happens to 100 balls taken by keepers
 22_where_actions_happen where on the pitch each action is made
 23_keeper_territory     every ball one keeper took in a season
+29_stay_or_come         the method: one cross, two decisions
 
     python3 08_illustrated.py [name ...] [--fog]
     python3 08_illustrated.py --territory [keeper slug ...] [--fog]     23 for each pizza-plot keeper -> Territory maps/<Theme>/
@@ -296,8 +297,42 @@ def territory_list(floor=900):
     return out
 
 
+def stay_or_come(s):
+    d = balls(); r = d[d.row == EX["row"]].iloc[0]
+    W, H = 11.0, 9.3
+    fig, ax, fx, fy = frame(s, "How Expected Shot Prevention works", "One cross, two decisions", "What the same ball does to the score if the keeper stays or comes", W, H,
+                            ["Shots: how many times in 100 the model expects an opponent shot within 10 seconds of this cross.",
+                             f"An average keeper takes this ball {r.e:.0%} of the time. The keeper's position on the line is an illustration."])
+    lo, w, y0 = 74, 4.6, 5.05
+    for i, (name, sub, m, v) in enumerate((("The keeper stays", "The ball is left alone", r.mu0, -r.exp_prevented), ("The keeper comes", "The ball is claimed", r.mu1, r.pae))):
+        x0 = .6 + i * 5.2
+        a, p, h = pitch(fig, s, fx, fy, x0, y0, w, lo)
+        T = lambda x, y, u, **k: ax.text(fx(x0 + x), fy(y), u, transform=ax.transAxes, **{"family": s.SANS, **k})
+        gx, gy = (r.ax, r.ay) if i else (99.0, 50)
+        p.arrows(r.o_x, r.y, r.ax, r.ay, ax=a, color=s.INK, width=1.8, headwidth=5, headlength=5, zorder=4)
+        p.scatter(r.o_x, r.y, ax=a, s=90, color=s.INK, zorder=5)
+        if i:
+            p.scatter(gx, gy, ax=a, s=560, facecolor="none", edgecolor=s.CORAL, linewidth=1.6, zorder=6)
+        p.scatter(gx, gy, ax=a, s=190, color=s.CORAL, zorder=7)
+        bold(T(.02, y0 + h + .36, name, fontsize=14, color=s.INK), .6)
+        T(.02, y0 + h + .13, sub, fontsize=9.4, color=s.MUTED)
+        n = round(m * 100)
+        bold(T(.02, 4.62, f"{n} shot{'s' * (n != 1)} in 100", fontsize=12, color=s.INK), .5)
+        g = fig.add_axes([fx(x0), fy(3.05), fx(w), fy(w * 6 / 20)]); g.set_xlim(-.5, 19.5); g.set_ylim(-1, 5); g.axis("off")
+        for j in range(100):
+            x, y = j % 20, 4 - j // 20
+            if j < n:
+                ball(g, s, x, y, r=.41)
+            else:
+                g.add_patch(Circle((x, y), .41, facecolor="none", edgecolor=s.MUTED, lw=.8, alpha=.5))
+        T(.02, 2.05, f"{v:+.2f}".replace("-", "\u2212"), fontsize=44, family=s.SERIF, color=s.CORAL if v > 0 else s.INK)
+        T(1.75, 2.2, "shots prevented, compared\nwith an average keeper", fontsize=9.6, color=s.MUTED, linespacing=1.4)
+    return fig
+
+
 CHARTS = {"18_one_ball_explained": one_ball, "19_keeper_actions": actions, "20_four_types_of_ball": ball_types,
-          "21_out_of_100_balls": hundred, "22_where_actions_happen": where_actions, "23_keeper_territory": territory}
+          "21_out_of_100_balls": hundred, "22_where_actions_happen": where_actions, "23_keeper_territory": territory,
+          "29_stay_or_come": stay_or_come}
 if __name__ == "__main__":
     if "--territory" in sys.argv:           # one map per keeper -> Territory maps/<Theme>/
         pick = [q for q in sys.argv[1:] if not q.startswith("--")]
