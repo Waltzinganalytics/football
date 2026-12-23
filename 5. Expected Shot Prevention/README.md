@@ -6,6 +6,8 @@ How many shots does a goalkeeper prevent with everything except saves and passin
                         minus the chance of a shot after what the keeper did
     above expected    = shots prevented minus what an average keeper prevents on the same balls
 
+![One cross, two decisions](visuals/Fog/29_stay_or_come_fog.png)
+
 There is no xG in the target, the score or the inputs: a shot that never happened never had a quality.
 
 Built by Marc Lamberts / Waltzing Analytics on two data providers:
@@ -29,6 +31,18 @@ Built by Marc Lamberts / Waltzing Analytics on two data providers:
 
 ![Shots prevented by type of ball](visuals/Fog/02_xshots_by_ball_fog.png)
 
+![Shots per 100 balls, second by second](visuals/Fog/32_ten_seconds_fog.png)
+
+### Where and when
+
+- An average keeper takes 8% of the balls played from right in front of goal, and 1% to 2% of the balls played from around 30 metres out.
+- Left alone, a ball from the centre of the box is followed by a shot about one time in three.
+- In 2025/26 the middle distance to goal of a ball taken was 10.5 metres. Per keeper with 900+ minutes it ran from 7.6 to 15.0 metres.
+
+![When does a keeper come?](visuals/Fog/30_when_keepers_come_fog.png)
+
+![How far do they come?](visuals/Fog/49_how_far_they_come_fog.png)
+
 ## Why there is no through-ball category
 
 The first version used Opta's through-ball tag as an input. That tag appears to be given partly because of what happened next: 74% of completed tagged balls are followed by a shot. The model treated it as known beforehand and overvalued those balls.
@@ -38,6 +52,8 @@ The first version used Opta's through-ball tag as an input. That tag appears to 
 | First version, with the tag | 51 |
 | IMPECT, on the same balls | 16 |
 | This version, without the tag | 15 |
+
+![The through-ball trap](visuals/Fog/37_through_ball_trap_fog.png)
 
 The tag was removed on 22 December 2026 and everything was refitted. Keeper scores barely moved (0.96 correlation), agreement with IMPECT went from 0.84 to 0.87, and the score now repeats better. Results downloaded before that date are out of date.
 
@@ -49,7 +65,9 @@ The tag was removed on 22 December 2026 and everything was refitted. Keeper scor
 | `code/IMPECT/` | The same model on IMPECT events, and the comparison between the two |
 | `models/` | The four trained LightGBM models (Opta) and their calibration |
 | `results/opta/`, `results/impect/` | Keeper scores per season and overall, effects per action and ball type, model tests |
-| `visuals/` | 20 charts in seven colour themes |
+| `visuals/` | 40 charts in seven colour themes |
+
+The charts by number: `01` to `17` results, `19` to `22` and `29` to `36` how the model works, `24` and `43` Opta against IMPECT, `25` to `28` tables, `37` to `41`, `44` and `49` extra charts on the method, the results and the limits.
 
 No raw Opta or IMPECT data is included, and no event or match level tables. You need your own feeds to rerun the pipeline.
 
@@ -73,6 +91,8 @@ Four models, one row per opponent ball the keeper could have gone for:
 - Matches are split, not rows. 20% of matches are held out for testing.
 - Only balls with a 1% to 99% chance of being taken are scored.
 
+![The matches the model never saw](visuals/Fog/34_hidden_matches_fog.png)
+
 ## Run it
 
 ```bash
@@ -91,7 +111,7 @@ python -m pytest
 
 For IMPECT, set `IMPECT_ROOT` (`Eredivisie 2024-2025/*.json`, `Eredivisie 2025-2026/*.json`) and run `IMPECT/01` to `05`, with the same four `02_models.py` steps and `combine`. Step 05 needs the Opta results.
 
-The chart scripts (`06` to `08`, `IMPECT/06_chart.py`) use the Waltzing Analytics chart style, which is not included.
+The chart scripts (`06` to `13`, `IMPECT/06_chart.py`) use the Waltzing Analytics chart style, which is not included. Run `10_method_visuals.py --prepare` once before the other charts in that script. Charts of a single match or of named keepers on a pitch are in the code, but their images are not in this folder.
 
 ## Results columns
 
@@ -100,6 +120,9 @@ In `results/opta/xprevention_season.csv` and `xprevention_career.csv`: `above` i
 ## Limitations
 
 - Event data has no positions for all players. A ball that was taken may have been easier than one that looks the same and was left, so shots prevented is an estimate, not proof.
+
+![What the model cannot see](visuals/Fog/44_what_is_not_seen_fog.png)
+
 - Every shot counts the same, so a prevented tap-in is worth as much as a prevented long shot.
 - One league. IMPECT covers only two seasons.
 - Keepers under 900 minutes are mostly noise.
